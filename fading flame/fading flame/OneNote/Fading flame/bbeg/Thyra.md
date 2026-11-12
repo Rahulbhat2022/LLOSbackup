@@ -22,7 +22,7 @@ Where Ivor was a burning man, Thyra is something colder. He wanted justice. She 
 
 Thyra was not a revolutionary before the losses. She was a Markfolk-born physician — self-trained, brilliant, working out of the Ledge treating people the Committee's medical system had abandoned. She met Ivor through his early activist work, when he was still trying to change things through legitimate channels. She believed in him then. She believed in the cause.
 
-She had two children with him. Both are dead. The first — a daughter, Mira — was lost on the same failed expedition that broke Ivor and set him on his final path. The second — a son, Calder — died during one of Ivor's early ether test detonations, in an accident Ivor never fully forgave himself for.
+She had two children with him. Both are dead. The first — a daughter, Mira — was lost on the same failed expedition that broke Ivor and set him on his final path. The second the player if they choose the folk hero background. 
 
 And then Ivor died.
 

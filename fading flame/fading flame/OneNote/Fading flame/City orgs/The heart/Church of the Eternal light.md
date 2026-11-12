@@ -14,7 +14,9 @@ They believe the **Sister Sun must one day be extinguished**, and only then will
 The Church is an unshakable monolith, woven into the fabric of society, influencing politics, law, and daily life.  
 **Leadership**
 
-- **The Aurearch (Voice of the Sun)(devil)** – The supreme leader, seen as the earthly conduit of the Brother Sun’s will. His word is absolute. He is always surrounded by his scolars and moves in groups. VOICE NOTE: religious spaced. "we are all children of god" type shit
+- **The Aurearch (Voice of the Sun)(devil)** – The supreme leader, seen as the earthly conduit of the Brother Sun’s will. His word is absolute. He is always surrounded by his scolars and moves in groups. 
+- speaks softly, very spaced, refers to the player as child. 
+- He can see radiation, and sees a the lingering radiation around the player. refers to player as a child of light and sees the player as enlightened. 
 ![This may contain a group of people dressed in red ...](Exported%20image%2020251005092556-0.jpeg)- **High Solars** – The inner council of elite priests and inquisitors who maintain doctrine, interpret prophecy, and oversee major decisions.
 - **Dawnlords** – Regional leaders governing major cities and territories, ensuring all rulers follow the Church’s guidance.
  

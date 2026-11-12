@@ -41,20 +41,16 @@ He has connections to the _unspeakable_, to things lurking beneath the waves. It
 Old pirate voice, spellrive but older  
 **2. The Tidecaller’s Debt**
 
-|                           |                                                        |
-| ------------------------- | ------------------------------------------------------ |
-| **Current Influence**     | **3**                                                  |
-| **Current Power**         | **3**                                                  |
-| **Wealth**                | **1**                                                  |
-| **Membership Size**       | **6**                                                  |
-| **Leadership Strength**   | **1**                                                  |
-| **Territorial Control**   | **4(nobdy wants the terrritory)**                      |
-| **Espionage & Intel**     | **2**                                                  |
-| **Access to Magic Items** | **1**                                                  |
-| **Magical Capabilities**  | **2**                                                  |
-| **Public Perception**     | **1**                                                  |
-| **Goal**                  | **To survive, some seek revenge against the highborn** |
-| **Party Affinity**        | **3**                                                  |
+
+
+| **Current Power**        | **3** |
+| ------------------------ | ----- |
+| **Wealth**               | **1** |
+| **Membership Size**      | **6** |
+| **Magical Capabilities** | **1** |
+| **Public Perception**    | **1** |
+| **Player Affinity**      | **3** |
+| **Organisation unison**  | 5     |
  
 30
 

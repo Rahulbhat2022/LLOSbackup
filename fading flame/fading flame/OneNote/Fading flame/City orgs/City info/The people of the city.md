@@ -19,13 +19,13 @@ Most of the hearthfolk make up of servants for the few highborns of the city. Mo
  
 **Veilborn** 10%
 
-- A _spiral of stars_
- 
-**Ashenfolk** 30%
+- A _spiral of stars_(a brooch)
+ they live in the veils end. not much to say about them other than the fact that they mostly work in illicit work, drugs, wares, weapons, unlicenscied magical wares. 
+**Ashfolk** 30%
 
-- A _shovel crossed with a pickaxe_
+- A _shovel crossed with a pickaxe_(papers to identify themselves) you have notes for them
 
 **Gutterborn** 10%
-
+no certifcation live in sewers
 
 These certifactions and castes are checked at the [[checkpoints]]

@@ -5,7 +5,7 @@
 <meta name="viewport" content="width=device-width, initial-scale=1.0">
 <title>Last Light Of Solace - The Codex</title>
 <link rel="preconnect" href="https://fonts.googleapis.com">
-<link href="https://fonts.googleapis.com/css2?family=Cinzel+Decorative:wght@400;700&family=Cinzel:wght@400;500;600&family=Crimson+Pro:ital,wght@0,300;0,400;0,600;1,300;1,400;1,600&display=swap" rel="stylesheet">
+<link href="https://fonts.googleapis.com/css2?family=EB+Garamond:ital,wght@0,400;0,500;0,600;0,700;1,400;1,500&family=IM+Fell+English:ital@0;1&display=swap" rel="stylesheet">
 <script src="rules.js?v=1"></script>
 <script src="spells.js?v=1"></script>
 <script src="classes.js?v=1"></script>
@@ -20,7 +20,7 @@ html{scroll-behavior:smooth;font-size:16px}
   --txt:#c8b89a;--txt-b:#e4d4b8;--txt-m:#7a6a52;--txt-f:#4a3e30;
   --bdr:rgba(255,255,255,.06);--bdr-m:rgba(255,255,255,.1);
   --sw:260px;--hh:60px;
-  --fd:'Cinzel Decorative',serif;--ft:'Cinzel',serif;--fb:'Crimson Pro',Georgia,serif;
+  --fd:'IM Fell English',Georgia,serif;--ft:'EB Garamond',Georgia,serif;--fb:'EB Garamond',Georgia,serif;
 }
 ::-webkit-scrollbar{width:5px;height:5px}
 ::-webkit-scrollbar-track{background:var(--bg)}
@@ -63,7 +63,7 @@ body::after{content:'';position:fixed;inset:0;pointer-events:none;z-index:9999;b
 .nitem.active .nico{opacity:1}
 .nsub{overflow:hidden;max-height:0;transition:max-height .3s;padding-left:.75rem}
 .nsub.open{max-height:600px}
-.nsubitem{display:flex;align-items:center;gap:.5rem;padding:.28rem 1.25rem;font-size:.82rem;color:var(--txt-f);cursor:pointer;border:none;background:none;width:100%;text-align:left;border-left:1px solid transparent;transition:color .15s,border-color .15s}
+.nsubitem{display:flex;align-items:center;gap:.5rem;padding:.28rem 1.25rem;font-family:var(--fb);font-size:.82rem;color:var(--txt-f);cursor:pointer;border:none;background:none;width:100%;text-align:left;border-left:1px solid transparent;transition:color .15s,border-color .15s}
 .nsubitem:hover{color:var(--txt-m);border-left-color:var(--bdr-m)}
 .nsubitem.active{color:var(--ember-b);border-left-color:var(--ember)}
   .nsubitem::before{content:'-';font-size:.65rem;opacity:.4}
@@ -450,7 +450,7 @@ mark{background:rgba(212,80,12,.28);color:var(--txt-b);border-radius:1px;padding
   <button class="nitem" id="nav-spells"      onclick="showPage('spells');setSchool('all')"><span class="nico">◎</span>All Spells</button>
   <div class="nsub open" id="school-subnav"></div>
   <div class="nlabel" style="margin-top:.5rem">Combat</div>
-  <button class="nitem" id="nav-combatguide" onclick="showPage('combatguide')"><span class="nico">🜋</span>Combat Guide</button>
+  <button class="nitem" id="nav-combatguide" onclick="showPage('combatguide')"><span class="nico">⚑</span>Combat Guide</button>
   <button class="nitem" id="nav-actions"  onclick="showPage('actions')"><span class="nico">⬡</span>Actions</button>
   <button class="nitem" id="nav-wounds"   onclick="showPage('wounds')"><span class="nico">✕</span>Wounds</button>
   <div class="nlabel" style="margin-top:.5rem">Character</div>
@@ -484,7 +484,7 @@ mark{background:rgba(212,80,12,.28);color:var(--txt-b);border-radius:1px;padding
     <button class="nitem" onclick="mobNav('spells')"><span class="nico">◎</span>All Spells</button>
     <div style="padding-left:.75rem" id="mob-school-subnav"></div>
     <div class="nlabel" style="margin-top:.5rem">Combat</div>
-    <button class="nitem" onclick="mobNav('combatguide')"><span class="nico">🧭</span>Combat Guide</button>
+    <button class="nitem" onclick="mobNav('combatguide')"><span class="nico">⚑</span>Combat Guide</button>
     <button class="nitem" onclick="mobNav('actions')"><span class="nico">⬡</span>Actions</button>
     <button class="nitem" onclick="mobNav('wounds')"><span class="nico">✕</span>Wounds</button>
     <div class="nlabel" style="margin-top:.5rem">Character</div>
@@ -687,9 +687,9 @@ function buildIdx(){
   SKILLS.forEach(g=>g.skills.forEach(sk=>a.push({type:'Skill',pg:'stats',ico:'◈',name:sk,sub:g.stat,body:sk+' '+g.stat,go:()=>showPage('stats')})));
   ACTIONS.forEach(ac=>a.push({type:'Action',pg:'actions',ico:'⬡',name:ac.name,sub:'Actions',body:ac.desc+' '+(ac.note||''),go:()=>showPage('actions')}));
   if(typeof COMBAT_GUIDE!=='undefined'){
-    COMBAT_GUIDE.weaponPath.concat(COMBAT_GUIDE.spellPath).forEach(s=>a.push({type:'Combat Guide',pg:'combatguide',ico:'🧭',name:s.step,sub:'Combat Guide',body:s.desc,go:()=>showPage('combatguide')}));
-    COMBAT_GUIDE.resolution.forEach(s=>a.push({type:'Combat Guide',pg:'combatguide',ico:'🧭',name:s.name,sub:'Combat Guide',body:s.desc,go:()=>showPage('combatguide')}));
-    COMBAT_GUIDE.reactions.forEach(s=>a.push({type:'Combat Guide',pg:'combatguide',ico:'🧭',name:s.name,sub:'Reducing Damage',body:s.desc,go:()=>showPage('combatguide')}));
+    COMBAT_GUIDE.weaponPath.concat(COMBAT_GUIDE.spellPath).forEach(s=>a.push({type:'Combat Guide',pg:'combatguide',ico:'⚑',name:s.step,sub:'Combat Guide',body:s.desc,go:()=>showPage('combatguide')}));
+    COMBAT_GUIDE.resolution.forEach(s=>a.push({type:'Combat Guide',pg:'combatguide',ico:'⚑',name:s.name,sub:'Combat Guide',body:s.desc,go:()=>showPage('combatguide')}));
+    COMBAT_GUIDE.reactions.forEach(s=>a.push({type:'Combat Guide',pg:'combatguide',ico:'⚑',name:s.name,sub:'Reducing Damage',body:s.desc,go:()=>showPage('combatguide')}));
   }
   DEEP_WOUND_TABLE.forEach(w=>a.push({type:'Wound',pg:'wounds',ico:'✕',name:w.type,sub:'Roll '+w.roll,body:w.effect+' '+w.flavor,go:()=>showPage('wounds')}));
   MELEE_WEAPONS.forEach(w=>a.push({type:'Weapon',pg:'weapons',ico:'⚔',name:w.name,sub:w.ability,body:w.feature,go:()=>showPage('weapons')}));
@@ -739,7 +739,7 @@ function buildHome(){
     {i:'✦',t:'Magic Theory',  d:'The Source strings. Physics of spellcasting.',      pg:'magic'},
     {i:'⟳',t:'Spell Mechanics',d:'Auto-hit damage, threshold saves, concentration.',   pg:'spellrules'},
     {i:'◎',t:'Spells',         d:'Nine schools. Components, costs, and upcasting.',    pg:'spells'},
-    {i:'🧭',t:'Combat Guide',   d:'How a hit resolves, step by step, plus a flowchart.', pg:'combatguide'},
+    {i:'⚑',t:'Combat Guide',   d:'How a hit resolves, step by step, plus a flowchart.', pg:'combatguide'},
     {i:'⬡',t:'Actions',        d:'Actions, reactions, movement, flanking.',            pg:'actions'},
     {i:'✕',t:'Wounds',         d:'Surface, deep wounds, and the d10 wound table.',     pg:'wounds'},
     {i:'◈',t:'Stats & Skills', d:'Eight core attributes and their governing skills.',  pg:'stats'},

@@ -28,3 +28,6 @@ Though largely avoided by the people of Haven, the Hollow Reach is whispered abo
 - **Her Power:** She is **the master of manipulation, obsession, and surveillance**. Her web touches every corner of the forest — **nothing escapes her gaze**.
 
 ￼---￼￼
+domain 4
+
+the 

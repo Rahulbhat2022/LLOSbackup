@@ -1,4 +1,4 @@
-var SPELL_LEVEL_CAP = 5;
+var SPELL_LEVEL_CAP = 8 ;
 
 var SCHOOLS = [
   {

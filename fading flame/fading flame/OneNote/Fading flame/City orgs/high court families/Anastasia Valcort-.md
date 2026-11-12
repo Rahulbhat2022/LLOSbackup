@@ -5,7 +5,7 @@ Despite her noble blood, Anastasia walks the streets without escort, unafraid to
 Her parents were killed during their political campaign to govern a part of the city. She assumes that it was political rivals that wanted less competition. ￼￼**Embers affiliation**  
 She has strong ties to the embers, and is responsible for most of their funding. She wont take a leader role, as she finds it not her place. But ensure the revolutionists proceeds and gains traction.
  
-French af  
-**SECRET:****￼**anastasias family was murdered by assassin hired by aristide voss as a matter of fact. When learning this depedning on the situation she may choose to refreain from helping the embers and turn on them. She already finds some of their practices extreme.
+
+
    
 ![Exported image](Exported%20image%2020251005092612-0.jpeg)

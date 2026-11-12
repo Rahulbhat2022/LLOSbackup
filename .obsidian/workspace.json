@@ -4,24 +4,81 @@
     "type": "split",
     "children": [
       {
-        "id": "22d7fd3e243b5cfc",
+        "id": "08aa0727d24e7f73",
         "type": "tabs",
         "children": [
           {
-            "id": "ebbbf9e50b40d5cc",
+            "id": "94fba71ff26732aa",
             "type": "leaf",
             "state": {
               "type": "markdown",
               "state": {
-                "file": "fading flame/fading flame/OneNote/Fading flame/City orgs/The heart/Master Glint the loanshark.md",
+                "file": "fading flame/fading flame/OneNote/Fading flame/bbeg/Thyra.md",
                 "mode": "source",
                 "source": false
               },
               "icon": "lucide-file",
-              "title": "Master Glint the loanshark"
+              "title": "Thyra"
+            }
+          },
+          {
+            "id": "98fb2f0079d13478",
+            "type": "leaf",
+            "state": {
+              "type": "markdown",
+              "state": {
+                "file": "game/veils end.md",
+                "mode": "source",
+                "source": false
+              },
+              "icon": "lucide-file",
+              "title": "veils end"
+            }
+          },
+          {
+            "id": "224f36ce09d717fa",
+            "type": "leaf",
+            "state": {
+              "type": "markdown",
+              "state": {
+                "file": "fading flame/fading flame/OneNote/Fading flame/City orgs/high court families/The hollow crown.md",
+                "mode": "source",
+                "source": false
+              },
+              "icon": "lucide-file",
+              "title": "The hollow crown"
+            }
+          },
+          {
+            "id": "8958db25f6660408",
+            "type": "leaf",
+            "state": {
+              "type": "markdown",
+              "state": {
+                "file": "fading flame/fading flame/new ttrpg system/Linnea/Dhampir.md",
+                "mode": "source",
+                "source": false
+              },
+              "icon": "lucide-file",
+              "title": "Dhampir"
+            }
+          },
+          {
+            "id": "1e105ba8a7204b5c",
+            "type": "leaf",
+            "state": {
+              "type": "markdown",
+              "state": {
+                "file": "fading flame/fading flame/new ttrpg system/Saxby/The wolf inside.md",
+                "mode": "source",
+                "source": false
+              },
+              "icon": "lucide-file",
+              "title": "The wolf inside"
             }
           }
-        ]
+        ],
+        "currentTab": 2
       }
     ],
     "direction": "vertical"
@@ -55,7 +112,7 @@
             "state": {
               "type": "search",
               "state": {
-                "query": "",
+                "query": "cassian valeheart",
                 "matchingCase": false,
                 "explainSearch": false,
                 "collapseAll": false,
@@ -185,19 +242,40 @@
       "bases:Create new base": false
     }
   },
-  "active": "ebbbf9e50b40d5cc",
+  "active": "224f36ce09d717fa",
   "lastOpenFiles": [
+    "game/church of eternal light.md",
+    "fading flame/fading flame/OneNote/Fading flame/City orgs/high court families/The hollow crown.md",
     "fading flame/fading flame/OneNote/Fading flame/City orgs/The heart/Church of the Eternal light.md",
-    "fading flame/fading flame/OneNote/Fading flame/City orgs/The heart/Master Glint the loanshark.md",
-    "fading flame/fading flame/OneNote/Fading flame/City orgs/The heart/The art district.md",
-    "fading flame/fading flame/OneNote/Fading flame/City orgs/City info/The people of the city.md",
+    "fading flame/fading flame/OneNote/Fading flame/City orgs/City info/The hearth.md",
+    "game/The pit.md",
+    "game 1/veils end.md",
+    "game 1/the strand.md",
+    "game 1/prologue.md",
+    "game 1/lore.md",
+    "game 1/The sewers.md",
+    "game 1/The pit.md",
+    "game 1/The heart.md",
+    "game 1",
+    "game/prologue.md",
+    "game/The heart.md",
+    "game/the strand.md",
+    "game/The sewers.md",
+    "fading flame/fading flame/OneNote/Fading flame/City orgs/high court families/Cassian Valeheart and his Aetherium factory-.md",
+    "fading flame/fading flame/OneNote/Individual items/Valeheart Inc.md",
+    "fading flame/fading flame/OneNote/Fading flame/Quests/completed/The secrets of the emberhallow massacre.md",
     "fading flame/fading flame/OneNote/Fading flame/City orgs/City info/Location explanations.md",
-    "fading flame/fading flame/OneNote/Fading flame/City orgs/City info/Government.md",
     "fading flame/fading flame/OneNote/Fading flame/City orgs/City info/City locations list.md",
-    "fading flame/fading flame/OneNote/Fading flame/City orgs/City info/The scourge.md",
-    "fading flame/fading flame/OneNote/Fading flame/City orgs/The beast.md",
-    "fading flame/fading flame/OneNote/Fading flame/City orgs/Questline eternal light vs nights veil.md",
-    "fading flame/fading flame/OneNote/Fading flame/City orgs/Impartial Judiciary Committee.md",
-    "fading flame/fading flame/OneNote/Fading flame/City orgs/City info/checkpoints.md"
+    "game/veils end.md",
+    "game/lore.md",
+    "fading flame/fading flame/OneNote/Fading flame/Custom magic items and buffs/krissy.md",
+    "fading flame/fading flame/Sessions/session 26.md",
+    "Pasted image 20261104150756.png",
+    "Pasted image 20261104150626.png",
+    "Pasted image 20261104145415.png",
+    "Pasted image 20261104145357.png",
+    "fading flame/fading flame/new ttrpg system/Caspar/Gambler.md",
+    "game",
+    "fading flame/fading flame/OneNote/Individual items/Additional Containers.pdf"
   ]
 }

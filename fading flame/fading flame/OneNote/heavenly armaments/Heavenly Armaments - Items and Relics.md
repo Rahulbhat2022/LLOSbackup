@@ -193,10 +193,10 @@ tags:
 ## Feather of Ma'at
 *Egyptian — Represents truth, order, and cosmic balance.*
 
-| Feature | Description |
-|---------|-------------|
-| **Truth's Weight** | A creature holding the Feather cannot lie. They may refuse to answer, but cannot speak falsely while it is in their hand. |
-| **Judgment** | Once per day, place the Feather against a creature's chest. The GM secretly determines if the creature has committed acts of great cruelty or injustice. If they have, the Feather is heavy — the creature has +1 DC on all rolls until dawn. If not, the Feather is light — they recover 1 shallow wound. |
+| Feature            | Description                                                                                                                                                                                                                                                                                                |
+| ------------------ | ---------------------------------------------------------------------------------------------------------------------------------------------------------------------------------------------------------------------------------------------------------------------------------------------------------- |
+| **Truth's Weight** | A creature holding the Feather cannot lie. They may refuse to answer, but cannot speak falsely while it is in their hand.                                                                                                                                                                                  |
+| **Judgment**       | Once per day, place the Feather against a creature's chest. The GM secretly determines if the creature has committed acts of great cruelty or injustice. If they have, the Feather is heavy — the creature has +1 DC on all rolls until dawn. If not, the Feather is light — they recover 1 shallow wound. |
 
 ---
 
