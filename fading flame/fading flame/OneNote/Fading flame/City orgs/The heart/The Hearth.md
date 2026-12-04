@@ -47,16 +47,16 @@ Moving clockwise from the northern spoke:
 
 | District | Trade |
 |---|---|
-| [[The Furnace District]] | Forge, smithing, and central heating |
-| [[The Alchemy District]] | Potions, reagents, and experimental compounding |
-| [[The Bone and Needle Quarter]] | Medicine, surgery, and arcane body-work |
-| [[The Gilded Tongue]] | Trade licensing, moneylending, and commerce |
-| [[The Chimney Ward]] | Food guilds, cooking, and communal kitchens |
-| [[The Ink District]] | Scribes, contract-writing, and arcane tattooing |
-| [[The Weavers Quarter]] | Textiles, fashion, and caste-coded garments |
-| [[The Entertainer District]] | Performance, theatre, spectacle, and vice |
+| [[fading flame/fading flame/OneNote/Fading flame/City orgs/The heart/Districts/The Furnace District]] | Forge, smithing, and central heating |
+| [[fading flame/fading flame/OneNote/Fading flame/City orgs/The heart/Districts/The Alchemy District]] | Potions, reagents, and experimental compounding |
+| [[fading flame/fading flame/OneNote/Fading flame/City orgs/The heart/Districts/The Bone and Needle Quarter]] | Medicine, surgery, and arcane body-work |
+| [[fading flame/fading flame/OneNote/Fading flame/City orgs/The heart/Districts/The Gilded Tongue]] | Trade licensing, moneylending, and commerce |
+| [[fading flame/fading flame/OneNote/Fading flame/City orgs/The heart/Districts/The Chimney Ward]] | Food guilds, cooking, and communal kitchens |
+| [[fading flame/fading flame/OneNote/Fading flame/City orgs/The heart/Districts/The Ink District]] | Scribes, contract-writing, and arcane tattooing |
+| [[fading flame/fading flame/OneNote/Fading flame/City orgs/The heart/Districts/The Weavers Quarter]] | Textiles, fashion, and caste-coded garments |
+| [[fading flame/fading flame/OneNote/Fading flame/City orgs/The heart/Districts/The Entertainer District]] | Performance, theatre, spectacle, and vice |
 
-Below all of it — beneath the streets, beneath the spoke-roads, beneath the respectability — runs [[The Ring]].
+Below all of it — beneath the streets, beneath the spoke-roads, beneath the respectability — runs [[fading flame/fading flame/OneNote/Fading flame/City orgs/The heart/The ring]].
 
 ---
 
@@ -66,7 +66,7 @@ The Ring is the part of the Hearth that the Craft Council does not officially kn
 
 Its operation tunnels under the Plaza of Ambition itself — there is a grim irony in that which nobody discusses.
 
-→ See [[The Ring]] for full details.
+→ See [[fading flame/fading flame/OneNote/Fading flame/City orgs/The heart/The ring]] for full details.
 
 ---
 

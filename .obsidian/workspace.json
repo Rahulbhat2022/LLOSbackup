@@ -41,12 +41,26 @@
             "state": {
               "type": "markdown",
               "state": {
-                "file": "fading flame/fading flame/OneNote/Fading flame/City orgs/high court families/The hollow crown.md",
+                "file": "game/The heart/The ring.md",
                 "mode": "source",
                 "source": false
               },
               "icon": "lucide-file",
-              "title": "The hollow crown"
+              "title": "The ring"
+            }
+          },
+          {
+            "id": "cdb08002fd6f776c",
+            "type": "leaf",
+            "state": {
+              "type": "markdown",
+              "state": {
+                "file": "game/high court families 1/Retrieving the medicine for voss.md",
+                "mode": "source",
+                "source": false
+              },
+              "icon": "lucide-file",
+              "title": "Retrieving the medicine for voss"
             }
           },
           {
@@ -62,23 +76,9 @@
               "icon": "lucide-file",
               "title": "Dhampir"
             }
-          },
-          {
-            "id": "1e105ba8a7204b5c",
-            "type": "leaf",
-            "state": {
-              "type": "markdown",
-              "state": {
-                "file": "fading flame/fading flame/new ttrpg system/Saxby/The wolf inside.md",
-                "mode": "source",
-                "source": false
-              },
-              "icon": "lucide-file",
-              "title": "The wolf inside"
-            }
           }
         ],
-        "currentTab": 2
+        "currentTab": 3
       }
     ],
     "direction": "vertical"
@@ -112,7 +112,7 @@
             "state": {
               "type": "search",
               "state": {
-                "query": "cassian valeheart",
+                "query": "plans",
                 "matchingCase": false,
                 "explainSearch": false,
                 "collapseAll": false,
@@ -242,40 +242,53 @@
       "bases:Create new base": false
     }
   },
-  "active": "224f36ce09d717fa",
+  "active": "cdb08002fd6f776c",
   "lastOpenFiles": [
+    "fading flame/fading flame/OneNote/Fading flame/Features and rules/language.md",
+    "game/high court families 1/Retrieving the medicine for voss.md",
+    "game/high court families 1/Dannatum kemura.md",
+    "game/high court families 1/House Cerath.md",
+    "game/high court families 1/Cassian Valeheart and his Aetherium factory-.md",
+    "fading flame/fading flame/OneNote/Fading flame/underground orgs/Spore.md",
+    "game/high court families 1/Anastasia Valcort-.md",
+    "fading flame/fading flame/OneNote/Fading flame/City orgs/The seamstress.md",
+    "fading flame/fading flame/OneNote/Fading flame/City orgs/The unblinking.md",
+    "fading flame/fading flame/OneNote/Fading flame/City orgs/The sea.md",
+    "fading flame/fading flame/OneNote/Fading flame/City orgs/The hidden castle.md",
+    "fading flame/fading flame/OneNote/Fading flame/City orgs/The Iron Clutch.md",
+    "fading flame/fading flame/OneNote/Fading flame/City orgs/The Jesters.md",
+    "fading flame/fading flame/OneNote/Fading flame/City orgs/The order.md",
+    "game/high court families 1/House Kasmarir.md",
+    "game/high court families 1/House Duskra.md",
+    "game/high court families 1/The hollow crown.md",
+    "game/high court families 1/The Seraph.md",
     "game/church of eternal light.md",
-    "fading flame/fading flame/OneNote/Fading flame/City orgs/high court families/The hollow crown.md",
-    "fading flame/fading flame/OneNote/Fading flame/City orgs/The heart/Church of the Eternal light.md",
-    "fading flame/fading flame/OneNote/Fading flame/City orgs/City info/The hearth.md",
-    "game/The pit.md",
-    "game 1/veils end.md",
-    "game 1/the strand.md",
-    "game 1/prologue.md",
-    "game 1/lore.md",
-    "game 1/The sewers.md",
-    "game 1/The pit.md",
-    "game 1/The heart.md",
-    "game 1",
-    "game/prologue.md",
-    "game/The heart.md",
-    "game/the strand.md",
-    "game/The sewers.md",
-    "fading flame/fading flame/OneNote/Fading flame/City orgs/high court families/Cassian Valeheart and his Aetherium factory-.md",
-    "fading flame/fading flame/OneNote/Individual items/Valeheart Inc.md",
-    "fading flame/fading flame/OneNote/Fading flame/Quests/completed/The secrets of the emberhallow massacre.md",
-    "fading flame/fading flame/OneNote/Fading flame/City orgs/City info/Location explanations.md",
-    "fading flame/fading flame/OneNote/Fading flame/City orgs/City info/City locations list.md",
-    "game/veils end.md",
-    "game/lore.md",
-    "fading flame/fading flame/OneNote/Fading flame/Custom magic items and buffs/krissy.md",
-    "fading flame/fading flame/Sessions/session 26.md",
-    "Pasted image 20261104150756.png",
-    "Pasted image 20261104150626.png",
-    "Pasted image 20261104145415.png",
-    "Pasted image 20261104145357.png",
+    "game/high court families 1/Vivian Takahashi.md",
+    "game/high court families 1/Stillwell.md",
+    "game/high court families 1/Orisha Oshun.md",
+    "game/high court families 1/House Mourne.md",
+    "game/high court families 1",
     "fading flame/fading flame/new ttrpg system/Caspar/Gambler.md",
-    "game",
-    "fading flame/fading flame/OneNote/Individual items/Additional Containers.pdf"
+    "fading flame/fading flame/Sessions/Session 27.md",
+    "fading flame/fading flame/Sessions/session 26.md",
+    "Pasted image 20261118123330.png",
+    "Pasted image 20261118122933.png",
+    "Pasted image 20261118122914.png",
+    "Pasted image 20261118122912.png",
+    "Pasted image 20261118122857.png",
+    "fading flame/fading flame/OneNote/Fading flame/bbeg/Untitled.base",
+    "Pasted image 20261114200558.png",
+    "Pasted image 20261114192656.png",
+    "456029-Character_Sheet_BARBARIAN_FILLABLE.pdf",
+    "Pasted image 20261114191004.png",
+    "Ranger_EU A4.pdf",
+    "Pasted image 20261114190850.png",
+    "Pasted image 20261114190828.png",
+    "Sorcerer_EU A4.pdf",
+    "456029-Character_Sheet_PALADIN_FILLABLE.pdf",
+    "456029-Character_Sheet_CLERIC_FILLABLE 1.pdf",
+    "456029-Character_Sheet_CLERIC_FILLABLE.pdf",
+    "game/The heart/Districts",
+    "game/The heart"
   ]
 }

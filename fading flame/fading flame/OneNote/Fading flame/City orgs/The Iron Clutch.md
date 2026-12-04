@@ -53,7 +53,7 @@ The Citadel
 |**Goal**|**Money and power, controll larger part of the ctiy**|
 |**Party Affinity**|**2**|
 
-34
+
 
 **Problem:**  
 **Alyssa** , a high-ranking enforcer of the Iron Clutch, has grown paranoid and reclusive. Once a composed and effective operator, he now believes **Farron**, her trusted friend, is plotting to replace him.  

@@ -5,7 +5,7 @@ The eternal flame has split into 5 parts.
 currently, 
 
 [[The waxed wick]] has Shard of flame
-[[Church of the Eternal light]] has shard of life
-[[The monestary]] has shard of order
+[[fading flame/fading flame/OneNote/Fading flame/City orgs/The heart/Church of the Eternal light]] has shard of life
+[[fading flame/fading flame/OneNote/Fading flame/City orgs/The heart/The monestary]] has shard of order
 [[sanctuary of chronos]] has shard of stasis
 [[Church of the fading soul]] has  shard of death

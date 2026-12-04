@@ -102,7 +102,7 @@ For the ones that interest her, she begins the test. It is never announced. It m
 - **Expand N'yelthara's intelligence network into [[Haven]]** — she has threads in the Hollow Reach; she wants threads in every organ of power in the city
 - **Acquire Source-attuned materials** — N'yelthara believes the Source strings can be physically woven like silk, and has been directing the Pact to collect components for decades
 - **Keep the other two domains apart** — feed [[Mother Muckrot]] gossip, leave the [[The Antlered Sorrow|Antlered Sorrow's]] borders undisturbed
-- **Avoid [[The Hollow Crown]] at all costs** — N'yelthara cannot read it, and what she cannot read she fears
+- **Avoid [[fading flame/fading flame/OneNote/Fading flame/City orgs/high court families/The hollow crown]] at all costs** — N'yelthara cannot read it, and what she cannot read she fears
 
 ---
 
@@ -322,7 +322,7 @@ N'yelthara does not engage casually. The last time she did so in earnest was app
 |---|---|
 |[[The Bloatwood]] (Mother Muckrot)|Uneasy non-aggression. They do not share territory, do not share resources. Occasionally Muckrot's creatures drive lost men toward the Silkdeep rather than consuming them — a courtesy of sorts. N'yelthara has never asked why. She does not trust it.|
 |[[The Horngrave]] (The Antlered Sorrow)|Deliberate distance. He operates on instinct — a mind she cannot read. She gives his territory wide berth and does not send Spiderlings where he hunts.|
-|[[The Hollow Crown]]|Fear, dressed as contempt. She has lost three Spiderlings to the Crown's attention and still does not understand what it _is_. This is the one thing in the Hollow Reach she cannot read. She hates it.|
+|[[fading flame/fading flame/OneNote/Fading flame/City orgs/high court families/The hollow crown]]|Fear, dressed as contempt. She has lost three Spiderlings to the Crown's attention and still does not understand what it _is_. This is the one thing in the Hollow Reach she cannot read. She hates it.|
 |[[Haven]] (City)|Active but patient interest. Lissiveth spends time in the city not to gather intelligence but to **observe candidates** — men N'yelthara has flagged as potentially interesting based on rumour or circumstance. He watches them in their ordinary lives before deciding whether to guide them toward the Hollow Reach. Most are never approached. A thread touching [[The Iron Clutch]] through an intermediary she has never named.|
 
 ---

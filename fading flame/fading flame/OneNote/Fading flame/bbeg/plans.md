@@ -7,7 +7,7 @@ Target the main synthitic ether lines target the citadel and blow it up.
 last on of the three very rare grade Aether from the factory, infiltrate deep and harvest from morag thmeselves- sev
 Soulgold shell- Alexander Troy
 
-Voidglass amplifier- 
+Voidglass amplifier-
 
 furnace district lines, line voidglass amplifiers. in 1 and a half week. 
 

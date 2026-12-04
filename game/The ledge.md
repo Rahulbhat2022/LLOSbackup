@@ -1,0 +1,1 @@
+The ledge is a smaller area not 
