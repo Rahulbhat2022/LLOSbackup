@@ -1,0 +1,23 @@
+% The Codex: main file. Compile with XeLaTeX, or run: python3 build.py
+% Page size: a4paper, a5paper, letterpaper. Text size: 9pt, 10pt, 11pt.
+\documentclass[a4paper,10pt,twoside,openany]{memoir}
+\usepackage{codex}
+
+% Working notes are shown in the draft and hidden in the print version.
+% Rules taken from the drafts (rulenote) lose their box but stay in the text.
+\ifdefined\printversion
+  \commentson{draftnote}
+  \renewenvironment{rulenote}[1]{}{\par}
+\fi
+
+\makeindex
+\begin{document}
+\frontmatter
+\input{chapters/00-title}
+\tableofcontents*
+\mainmatter
+\input{chapters/all}
+\backmatter
+\renewcommand\indexname{Index of Spells}
+\printindex
+\end{document}

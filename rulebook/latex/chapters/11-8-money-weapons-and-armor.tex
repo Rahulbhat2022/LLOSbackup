@@ -1,0 +1,171 @@
+\chapter{Money, Weapons, and Armor}
+
+\section{Money}
+
+\begin{rulenote}{From the drafts}
+Solace uses \textbf{Solari coins}, a gold-silver alloy usually counted by weight.
+
+
+\begin{itemize}
+\item \textbf{Sun:} worth 10
+\item \textbf{Crescent:} worth 1
+\item \textbf{Shard:} worth 1/100
+
+\end{itemize}
+One crescent matches the “gp” used in the price lists.
+
+\end{rulenote}
+
+\begin{draftnote}{warning}{Gap M27: prices}
+There are no prices for weapons, armor, tools, or services, and no starting money.
+
+\end{draftnote}
+
+\section{Melee weapons}
+
+\textbf{Dice} are added to your damage pool. \textbf{Block} is how much the weapon raises an attacker’s DC.
+
+
+\begin{rulestable}{L{0.199}L{0.176}L{0.071}L{0.082}L{0.103}L{0.368}}{\textbf{Weapon} & \textbf{Attribute} & \textbf{Dice} & \textbf{Block} & \textbf{Range} & \textbf{Feature}}
+\textbf{Dagger} & Agility & 1 & 1 & Short & Thrown (10/30m). Hidden. DC for success −1 to hit. \\
+\textbf{Spear} & Str or Agi & 1 & 1 & Long & Thrown (10/30m). \\
+\textbf{Greatsword} & Strength & 3 & 1 & Short & DC for success when attacking +2 to hit. \\
+\textbf{Great Hammer} & Strength & 3 & 0 & Short & DC for success when attacking +2 to hit. \\
+\textbf{Greataxe} & Strength & 3 & 0 & Short & DC for success when attacking +2 to hit. \\
+\textbf{Glaive} & Str or Agi & 2 & 0 & Long & - \\
+\textbf{Rapier} & Agility & 1 & 1 & Long & DC for success −1 to hit. \\
+\textbf{Longsword} & Str or Agi & 2 & 2 & - & - \\
+\textbf{Halberd} & Strength & 1 & 2 & Long & - \\
+\textbf{Shield} & - & 0 & 2 & - & Free block action once per round. Can block ranged weapons. \\
+\textbf{Parrying Cloak / Dagger} & - & 0 & 2 & - & When blocking, next attack against that creature has DC −1. \\
+\end{rulestable}
+
+\begin{draftnote}{warning}{Conflict C5: short weapons}
+The website adds that attacking “a target at short range” gives them +1 DC on block, negated by a shield. The draft says “when attacking a creature who has short range they have +1 DC on block”. The likely meaning is that a defender with a \textbf{short} weapon is worse at blocking a longer one, unless they carry a shield.
+
+\end{draftnote}
+
+\begin{draftnote}{warning}{Conflict C10: weapon values}
+Several weapons have different dice or block values in the drafts. Great weapons had 4 dice and block 0, and the glaive had block 1. The website’s values are used here.
+
+\end{draftnote}
+
+\begin{draftnote}{warning}{Gap M16: damage types}
+Armor protects differently against slashing, bludgeoning, and piercing, but no weapon lists its damage type.
+
+\end{draftnote}
+
+\begin{draftnote}{todo}{Flavor: weapon descriptions}
+Two sentences for each weapon: who carries it, and what it is like to fight with. This is also the best chapter for illustrations.
+
+\end{draftnote}
+
+\section{Weapon classes}
+
+Every melee weapon belongs to one of three classes.
+
+
+\begin{rulestable}{L{0.094}L{0.256}L{0.650}}{\textbf{Class} & \textbf{Weapons} & \textbf{Rule}}
+\textbf{Heavy} & Greatsword, Great Hammer, Greataxe & Cannot be parried. Can only be blocked by a shield or an obstacle. Armor soaks 1 less. Cannot make Precision attacks. \\
+\textbf{Reach} & Glaive, Longsword, Halberd & Reaches one extra square. To move inside that reach, a creature your size or smaller must dodge as part of its movement, with successes equal to your proficiency in the weapon. If it fails, you can make an opportunity attack. \\
+\textbf{Light} & Dagger, Spear, Rapier, Parrying Dagger & Can be dual wielded, giving a Slight attack with the off hand. Cannot make Heavy attacks. \\
+\end{rulestable}
+
+Heavy beats light, light beats reach, and reach beats heavy. When two weapons meet, the one with the advantage has −1 DC, and the other has +1 DC.
+
+
+\begin{draftnote}{question}{Question: class names (C9)}
+The combat chapter now says “heavy” and “light” where the drafts said rock and scissor. This chapter follows that. \textbf{Reach} is a placeholder for paper, which had no new name. The spear and rapier also have Long range but count as light, and “square” needs a distance in meters.
+
+\end{draftnote}
+
+\begin{draftnote}{todo}{Example: heavy against light}
+Two duelists with a greataxe and a rapier. Show both DCs, since the triangle is hard to picture from the rule alone.
+
+\end{draftnote}
+
+\section{Handedness}
+
+\begin{rulenote}{From the drafts}
+\begin{itemize}
+\item \textbf{One-handed:} dagger, rapier, hand crossbow
+\item \textbf{One- or two-handed:} spear, longsword
+\item \textbf{Two-handed:} greatsword, great hammer, greataxe, glaive, halberd
+
+\end{itemize}
+A \textbf{rondel dagger} (Strength or Agility, 1 die, block 0) is a light weapon. Against a restrained, prone, paralyzed, or unconscious target, it ignores armor when rolling damage.
+
+\end{rulenote}
+
+\section{Ranged weapons}
+
+\begin{rulestable}{L{0.162}L{0.161}L{0.067}L{0.119}L{0.172}L{0.319}}{\textbf{Weapon} & \textbf{Attribute} & \textbf{Dice} & \textbf{Requires} & \textbf{Range} & \textbf{Feature}}
+\textbf{Shortbow} & Composure & 1 & - & Close 30 / Med 60 & Quick Aim: enemy Dodge DC +1 against this weapon. \\
+\textbf{Longbow} & Composure & 2 & Str 4 & Med 60 / Long 120 / Ext 180 & Penetrating: ignores 1 point of armor. \\
+\textbf{Composite Bow} & Composure & 2 & Str 3 & Med 50 / Long 100 / Ext 150 & - \\
+\textbf{Light Crossbow} & Composure & 2 & - & Med 60 / Long 120 & Precise: DC for success −1. \\
+\textbf{Heavy Crossbow} & Composure & 3 & Str 3 & Long 80 / Ext 160 & Reload: half action after each shot. Ignores 1 soak from armor. \\
+\textbf{Hand Crossbow} & Composure & 1 & - & Close 20 / Med 40 & Concealable. One-handed. \\
+\textbf{Sling} & Strength & 1 & - & Close 30 / Med 60 & Cheap ammunition. Silent. \\
+\textbf{Dart} & Composure & 0 & - & Close 15 / Med 30 & Light. Concealable. DC for success −1. \\
+\textbf{War Bow} & Composure & 3 & Str 5 & Long 100 / Ext 200 & Armor Piercing: ignores 2 points of armor. \\
+\end{rulestable}
+
+\begin{draftnote}{warning}{Conflict C12: what a bow rolls}
+The website’s attribute page says that a bow uses both Strength and Composure. The weapon table lists Composure alone, with Strength only as a requirement. This book follows the table.
+
+\end{draftnote}
+
+\subsection{Ammunition}
+
+\begin{rulenote}{From the drafts}
+\begin{itemize}
+\item \textbf{Arrows and bolts:} 50\% chance to recover each one that hits.
+\item \textbf{Sling stones:} practically free.
+\item \textbf{Thrown weapons:} must be picked up or replaced.
+\end{itemize}
+\end{rulenote}
+
+\section{Armor}
+
+Armor removes successes after the damage roll. The amount depends on the damage type.
+
+
+\begin{rulestable}{L{0.246}L{0.125}L{0.108}L{0.139}L{0.108}L{0.275}}{\textbf{Armor} & \textbf{Category} & \textbf{Slashing} & \textbf{Bludgeoning} & \textbf{Piercing} & \textbf{Features}}
+\textbf{Padded Gambeson} & Light & 1 & 1 & 0 & Alacrity, Art of Armor 1 \\
+\textbf{Studded Leather} & Light & 1 & 0 & 1 & Alacrity, Art of Armor 1 \\
+\textbf{Linothorax} & Light & 0 & 1 & 1 & Alacrity, Art of Armor 1 \\
+\textbf{Chain Hauberk + Gambeson} & Medium & 2 & 0 & 1 & Loud (1), Art of Armor 2 \\
+\textbf{Scale/Lamellar} & Medium & 1 & 1 & 2 & Loud (1), Art of Armor 2 \\
+\textbf{Breastplate+Mail} & Medium & 2 & 1 & 1 & Loud (2), Art of Armor 2 \\
+\textbf{Three Quarters Plate} & Heavy & 2 & 2 & 1 & Encumbersome, Loud (2), Art of Armor 3 \\
+\textbf{Full plate} & Heavy & 2 & 1 & 2 & Encumbersome, Loud (2), Art of Armor 3 \\
+\textbf{Field plate + Mail} & Heavy & 3 & 2 & 2 & Encumbersome, Loud (3), Strength 5, Art of Armor 4 \\
+\end{rulestable}
+
+\textbf{Art of Armor} in the features column is the number of points you need in that art to wear the armor.
+
+
+\begin{itemize}
+\item \textbf{Alacrity.} Once per turn, you can Dodge for free. Anyone wearing no armor also has this.
+\item \textbf{Loud (X).} The DC of your Stealth checks rises by X.
+\item \textbf{Encumbersome.} Athletics checks to sprint have +2 DC. Difficult terrain quarters your movement. Standing up from prone costs an action.
+
+\end{itemize}
+\begin{draftnote}{warning}{Gap M17: armor in play}
+The rules do not say what happens if you wear armor without the training, whether armor soaks spells, or how long it takes to put on. Minimum soak and stacking with a shield are also open.
+
+\end{draftnote}
+
+\begin{draftnote}{warning}{Conflict C11: armor values}
+Four armors have different numbers in the drafts. The website’s values are used here.
+
+\end{draftnote}
+
+\begin{draftnote}{todo}{Example: soaking a hit}
+The same 4 successes against an unarmored target, one in studded leather, and one in full plate, using one damage type. Write this once M16 is settled.
+
+\end{draftnote}
+
+
+

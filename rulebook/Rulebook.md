@@ -1,79 +1,139 @@
 ---
 title: The Codex - Core Rulebook
-status: working draft 1
+status: working draft 2
 ---
 
 # The Codex: Core Rulebook
 
 *Rules for the world of Solace, a city of ash and ambition, lit by a sun that may already be dying.*
 
-**Working draft 1.** This draft gathers every rule that is not tied to a class, subclass or background into one book.
-
 ## How to read this draft
 
-The website is the main source. Where it is silent, the older campaign drafts fill in. Nothing has been added quietly: every spot where the rules had to be interpreted carries one of these marks. Remove them all before printing.
+Everything in a colored box is a working note. The print version of the PDF hides the notes. Only the rules marked "From the drafts" stay, as ordinary text.
 
-> [!info] From the drafts
-> A rule taken from the campaign notes because the website does not cover it.
+> [!todo] Flavor or example to write
+> A place where the text needs room to breathe: a short story, a description, or a worked example. Each one says what would help.
 
-> [!question] Provisional
-> A rule that is written down nowhere. The text is a reconstruction from how other rules behave. Confirm or replace it.
+> [!question] Question
+> A rule that can be read in more than one way, or a detail that is still open.
 
 > [!warning] Conflict or gap
-> The sources disagree, or the rule is missing. The code (C or M) points to the matching entry in *Rules Audit.md*.
+> The rules disagree, or one is missing. The code (C or M) points to the matching entry in *Rules Audit.md*.
 
-Three small clean-ups were made throughout: "DM" became "GM", spelling was corrected, and duplicate explanations were merged. All numbers are unchanged.
+> [!info] From the drafts
+> A rule taken from the older campaign notes. Confirm it or remove it.
 
 ## Contents
 
-1. The Core Roll
-2. Attributes, Skills and Arts
-3. Time, Actions and Movement
-4. Combat
-5. Defending Yourself
-6. Wounds, Dying and Recovery
-7. Weapons
-8. Armor
+**Part One: The Basics**
+
+1. Introduction
+2. The Core Roll
+3. Your Character
+
+**Part Two: Action and Danger**
+
+4. Turns, Actions, and Movement
+5. Combat
+6. Wounds and Recovery
+7. Conditions
+
+**Part Three: Equipment**
+
+8. Money, Weapons, and Armor
+
+**Part Four: Magic**
+
 9. Magic
-10. Creature Types and Weapon Materials
-11. Crafting: Oils and Poisons
-12. Money
-13. Conditions
-14. Quick Reference
-15. Appendix: Spells
+
+**Part Five: The Hunt**
+
+10. Creatures and Weapon Materials
+11. Oils and Poisons
+
+**Appendices**
+
+- A. Spells
+- B. Quick Reference
 
 ---
 
-# 1. The Core Roll
+# Part One: The Basics
+
+> [!todo] Flavor: opening scene
+> Half a page of fiction before any rules. Show ordinary people taking a real risk, so the reader feels the tone before seeing a number.
+
+# 1. Introduction
+
+> [!todo] To write: what this game is
+> Two or three paragraphs for someone who has never played. What do the characters do? What does the GM do? What makes this game different? A good hook is already in the rules: wounds are few, and nobody gets a free defense.
+
+> [!todo] To write: what you need to play
+> A short list: about ten d10s for each player, a character sheet, a pencil, and one person as Game Master (GM).
+
+> [!todo] Example: a page of play
+> A short transcript with a GM and two players. Include one skill check and one attack, so every later chapter has something to point back to.
+
+# 2. The Core Roll
 
 Everything uncertain in this game is settled with a handful of ten-sided dice.
 
-> [!question] Provisional
-> The website never explains the basic roll. This chapter is rebuilt from the combat guide ("each die that meets the DC is a success"), the skills page ("roll dice from the relevant stat plus the skill modifier") and the DCs used across the rules. See M1.
+> [!todo] Flavor: when to roll
+> A few sentences on when dice come out: only when the outcome is uncertain and failure would be interesting. Contrast climbing a ladder with climbing it in a storm while someone shoots at you.
 
+## Making a check
 
+1. **Build your pool.** Take one d10 for each point in the attribute, plus one d10 for each point in the matching skill or art.
+2. **Find the DC.** The **Difficulty Class (DC)** is the number each die must reach. Unless a rule says otherwise, the DC is **6**.
+3. **Roll and count.** Every die that shows the DC or higher is one **success**.
+4. **Factor in 1s and 10s.** A 10 lets you roll another die, and a 1 takes a success away.
+5. **Compare.** Check your total against the number of **successes needed**. If no number is given, you need one.
 
-## Making checks, Two dials: DC and successes needed
+> **Example.** Flo has Agility 3 and Stealth 2. She rolls 5d10 at DC 6 and gets 1, 4, 6, 7, and 10. That is three successes. The 10 lets her roll another die, which shows a 7, for a fourth success. The 1 then takes one away, leaving her with three.
 
+## The two dials
 
+Two numbers decide how difficult a check is, and they do different jobs.
 
-- **DC** is how hard the conditions are. Darkness, wounds, haste and distance change the DC. Dc caps are set at 2 and 10. This means that a 1 is always a fail on that particular dice. And the dc can never be higher than 10.
-- **Diminishing ones** When you roll a 1 on one of the dice when making a roll. you subtract a success from the total successes. 
-- **Untouchable tens**. When you roll a 10 on a dice during when making a roll that success cannot be reduced by a diminishing one. 
-- **Exploding dice** is when you roll a 10 on a dice. You save that success and add another dice potentially getting another success(not this also means you can roll a 1 and potentially reduce your total aswell).
+- **DC** is how hard the conditions are. Darkness, wounds, haste, and distance change the DC.
 - **Successes needed** is how much has to be achieved. A complicated lock or a powerful spell asks for more successes.
-- **Degrees of success** determines how good your success is. Even if the amount of successes you rolled is not equal to the successes needed, some times you can fail forwards, making your next check easier, or even partially succeeding with the roll. Getting more successes than necessary can sometimes also lead to added bonuses if the situation allows. 
 
 A rule that says **+1 DC** makes the roll harder. A rule that says **−1 DC** makes it easier.
 
-| DC | Chance per die | Dice needed for one success on average |
-|---|---|---|
-| 5 | 60% | 1.7 |
-| **6** | **50%** | **2** |
-| 7 | 40% | 2.5 |
-| 8 | 30% | 3.3 |
-| 9 | 20% | 5 |
-| 10 | 10% | 10 |
+The DC can never go below 2 or above 10. This means that a 1 always fails, and 10 always succeeds. 
+
+> [!todo] Example: turning each dial
+> One lock, two situations. Picking a simple lock in the dark raises the DC. Picking a masterwork lock in good light raises the successes needed. Seeing them side by side makes the difference clear.
+
+## Tens and ones
+
+- **Exploding dice.** When you roll a 10, keep that success and roll another die. The new die can earn another success, but it can also show a 1 and reduce your total.
+- **Diminishing ones.** Each 1 you roll subtracts one success from your total.
+- **Untouchable tens.** A success from a 10 cannot be removed by a diminishing one.
+
+> [!question] Question: how far do these rules reach?
+> - Does a second 10 explode again? The table below assumes that it does.
+> - Can ones bring the total below zero? The table assumes that they cannot.
+> - Do tens and ones count on damage and defense rolls as well? Only initiative is stated as an exception, so this draft assumes that they do.
+
+| DC | Chance per die | Average successes with 5 dice | Chance of at least 1 success | Chance of at least 3 successes |
+|---|---|---|---|---|
+| 5 | 60% | 2.8 | 92% | 58% |
+| **6** | **50%** | **2.3** | **87%** | **43%** |
+| 7 | 40% | 1.8 | 81% | 30% |
+| 8 | 30% | 1.4 | 72% | 17% |
+| 9 | 20% | 0.9 | 59% | 8% |
+| 10 | 10% | 0.6 | 41% | 3% |
+
+## Degrees of success
+
+The number of successes also tells you how good the result is.
+
+- **Falling short.** Even if you roll fewer successes than you need, you can sometimes **fail forward**. You might succeed in part, or make your next check easier.
+- **Going beyond.** Rolling more successes than you need can bring an added bonus, if the situation allows it.
+
+> [!todo] Example: one check, three results
+> Take a single check that needs 3 successes, such as talking your way past a guard. Describe what happens with 1, 3, and 5 successes.
 
 ## Other changes to a roll
 
@@ -81,147 +141,154 @@ A rule that says **+1 DC** makes the roll harder. A rule that says **−1 DC** m
 - **Automatic successes** ("+1 success") are added to the total after you roll.
 - **Lost successes** are taken from the total after you roll.
 
+## Opposed checks
 
 > [!warning] Gap M3: opposed checks
-> Several rules call for "contested" or "opposed" rolls. Counterspell is the only one that explains itself: both sides roll and the higher number of successes wins. Ties are not covered.
+> Several rules call for "contested" or "opposed" rolls. Counterspell is the only one that explains itself: both sides roll, and the higher number of successes wins. Ties are not covered.
 
+> [!todo] Example: an opposed check
+> Once the rule is settled, show a sneaking character against an alert guard, including a tie.
 
----
+# 3. Your Character
 
-# 2. Attributes, Skills and Arts
+> [!todo] Flavor: who are you?
+> A short introduction to the kind of person who becomes a character in this world, before the numbers start.
 
 ## The eight attributes
 
-| Attribute     |     | What it covers                                                                                                                                                                   |
-| ------------- | --- | -------------------------------------------------------------------------------------------------------------------------------------------------------------------------------- |
-| **Strength**  | STR | Raw physical power: the ability to lift, break, and overpower. Used for melee attacks with heavy weapons, grappling, and feats of brute force.                                   |
-| **Agility**   | AGI | Speed, balance, and flexibility. Governs actions that rely on nimbleness rather than serving as a catch-all for finesse. Used for dodging, acrobatics, and light weapon attacks. |
-| **Composure** | CMP | Calm under pressure. Primarily used for ranged attacks: steady breathing and focus are crucial. Also combined with other abilities to reflect poise in tense situations.         |
-| **Fortitude** | FOR | Endurance, pain tolerance, and the will to push through exhaustion and injury. Determines your maximum wounds.                                                                   |
-| **Intellect** | INT | Knowledge, reasoning, and problem-solving. Governs arcane understanding and the capacity to learn complex systems like magic.                                                    |
-| **Resolve**   | RES | Mental strength, conviction, and fortitude. Determines your mental wound capacity. Spellcasting ability for devotees. Used to resist mental effects.                             |
-| **Wits**      | WIT | Quick thinking and fast reactions. Used for Perception and Insight checks. Distinguishes intuition from mental strength.                                                         |
-| **Presence**  | PRE | Personal aura: the power to influence, command, or inspire others whether through natural charm or supernatural force.                                                           |
+| Attribute | | What it covers |
+|---|---|---|
+| **Strength** | STR | Raw physical power: the ability to lift, break, and overpower. Used for melee attacks with heavy weapons, grappling, and feats of brute force. |
+| **Agility** | AGI | Speed, balance, and flexibility. Governs actions that rely on nimbleness rather than serving as a catch-all for finesse. Used for dodging, acrobatics, and light weapon attacks. |
+| **Composure** | CMP | Calm under pressure. Primarily used for ranged attacks: steady breathing and focus are crucial. Also combined with other abilities to reflect poise in tense situations. |
+| **Fortitude** | FOR | Endurance, pain tolerance, and the will to push through exhaustion and injury. Determines your maximum wounds. |
+| **Intellect** | INT | Knowledge, reasoning, and problem-solving. Governs arcane understanding and the capacity to learn complex systems like magic. |
+| **Resolve** | RES | Mental strength, conviction, and fortitude. Determines your mental wound capacity. Spellcasting ability for devotees. Used to resist mental effects. |
+| **Wits** | WIT | Quick thinking and fast reactions. Used for Perception and Insight checks. Distinguishes intuition from mental strength. |
+| **Presence** | PRE | Personal aura: the power to influence, command, or inspire others whether through natural charm or supernatural force. |
 
-Rules often combine attributes with skills from another attribute. Resisting a mental attack uses Resolve and Focus, for example, even though Focus is listed under Composure.
+> [!warning] Gap M4: starting values
+> The rules do not say how many points a new character has, what an average attribute is, or how high attributes and skills can go.
+
+> [!todo] Flavor: what the numbers mean
+> A scale from 1 to 5 or higher, with a person for each step. For example: Strength 1 is a sickly clerk, 3 is a dockworker, 5 is a champion wrestler. This helps players and the GM more than a definition does.
 
 ## Skills
 
-A skill check rolls the listed attribute plus your points in the skill. 
-When making a skill check you pair an attribute with a skill. For example Strength+athletics. 
+A skill check pairs an attribute with a skill, such as Strength + Athletics. Roll one die for each point in both.
 
-In this system skills are not directly correlated and fixed to certain attributes. Thus an athletics does not have to be Strength based in all scenarios for all characters. Characters will use the attribute that fits them the best, given that it makes sense. To sprint across a field someone could make an agility athletics. Or when trying to see if someone is lying they could make an intellect insight to try to decipher if what the person said logically makes sense. These decisions are made together with the GM to what makes sense and would work realistically. For example a less realistic use would be trying to perceive better using your Strength. 
+Skills are not tied to a fixed attribute. Athletics does not have to use Strength in every situation or for every character. Use the attribute that suits your character best, as long as it makes sense.
 
-Physical skills:
-Athletics
-Acrobatics
-Stealth
-Sleight of hand
-toughness
-brawling
+> **Example.** To sprint across a field, a character could roll Agility + Athletics. To judge whether someone is lying, a character could roll Intellect + Insight and work out whether the story holds together. Using Strength to notice something, on the other hand, would not make sense.
 
-Mental skills
-Arcana
-History
-nature
-Religion
-Investigation
-Focus
+The player and the GM decide together what is reasonable.
 
-Social skills
-Persuasion
-Deception
-intimidation
-Animal kin
-Insight
-Perception
+| Physical | Mental | Social |
+|---|---|---|
+| Athletics | Arcana | Persuasion |
+| Acrobatics | History | Deception |
+| Stealth | Nature | Intimidation |
+| Sleight of Hand | Religion | Animal Kin |
+| Toughness | Investigation | Insight |
+| Brawling | Focus | Perception |
 
+> [!question] Question: skills that other rules still use
+> - **Performance** is not in the list, but a Feint rolls it and the spell Biomorphic Adaptation improves it.
+> - **Medicine** is not in the list. It was the natural choice for treating wounds without magic (see M14).
+> - **Perception** is listed as social. If it should be mental, Distracted, Dazed, and Stunned will make it harder.
+> - Reactions and spells name fixed pairs, such as Fortitude + Toughness. Can a player swap the attribute there too?
 
-**Custom skills**
-There are blank rows that can be used to add custom skills. These are used for specific niche things that a certain character would like to specialise in. This can be for example if a character is particularly good at climbing(rather than just athletics or acrobatics). When making these niche checks the dc is lowered(usually by 1 or 2, given the context). 
-## Making a check(an example)
+### Custom skills
 
-1. **Build your pool.** Take one d10 for each point in the attribute, plus one d10 for each point in the matching skill or art.
-2. **Find the DC.** The **Difficulty Class (DC)** is the number each die must reach. Unless a rule says otherwise, the DC is **6**.
-3. **Roll and count.** Every die that shows the DC or higher is one **success**
-4. **Factor in 1s and 10s.**
+The character sheet has blank rows for custom skills. Use them for a specific talent that your character wants to specialize in. A character might be particularly good at climbing, for example, rather than at Athletics or Acrobatics in general.
 
-> **Example.** Flo has Agility 3 and Stealth 2. She rolls 5d10 at DC 6 and gets 1, 4, 6, 7 and 10. Since she rolled a 10 she rolls another dice and gets 7. she first gets 3 successes initially and then one additional from the 10 and then removes one from the 1. making her total back to 3. 
+When you make a check within that narrow specialty, the DC is lowered, usually by 1 or 2 depending on the situation.
 
-
+> [!todo] Flavor: one line for each skill
+> Each skill needs a sentence saying what it covers, with one unexpected attribute pairing. For example: "Intimidation. Presence for a cold stare, Strength for breaking the table."
 
 ## Arts
 
-Arts are complex disciplines that many spend their life perfecting: weapon families, defensive training and specialised tools. They work like skills. Arts can be custom made to specific characters. These are the general ones available to everyone. 
+Arts are complex disciplines that many people spend their lives perfecting: weapon families, defensive training, and specialized tools. They work like skills. When you attack, for example, you add dice for your points in that weapon's art.
+
+The arts below are open to everyone. Others can be made for a specific character.
+
 ### Weapon arts
 
-Every weapon family is its own art. Investing in an art reflects years spent mastering its weight, reach and rhythm.
+Every weapon family is its own art. Investing in an art reflects years spent mastering its weight, reach, and rhythm.
 
-| Art                          | Weapons                                       | Description                                                                           |
-| ---------------------------- | --------------------------------------------- | ------------------------------------------------------------------------------------- |
-| **Art of Daggers**           | Dagger, Parrying Cloak / Dagger               | Fast, concealable blades built for opportunistic strikes and off-hand work.           |
-| **Art of Swords**            | Rapier, Longsword, Greatsword                 | Balanced, versatile blades that reward technique over raw force.                      |
-| **Art of Spears & Polearms** | Spear, Glaive, Halberd                        | Reach weapons that control distance and threaten before an enemy can close.           |
-| **Art of Hammers & Axes**    | Great Hammer, Greataxe                        | Heavy, momentum-driven weapons that trade finesse for devastating force.              |
-| **Art of Bows**              | Shortbow, Longbow, Composite Bow, War Bow     | Drawn ranged weapons favoring sustained accuracy over raw stopping power.             |
-| **Art of Crossbows**         | Light Crossbow, Heavy Crossbow, Hand Crossbow | Mechanical ranged weapons: slower to reload, but consistent and often armor-piercing. |
-| **Art of Slings & Thrown**   | Sling, Dart                                   | Simple, inexpensive ranged options any adventurer can pick up and use effectively.    |
+| Art | Weapons | Description |
+|---|---|---|
+| **Art of Daggers** | Dagger, Parrying Cloak / Dagger | Fast, concealable blades built for opportunistic strikes and off-hand work. |
+| **Art of Swords** | Rapier, Longsword, Greatsword | Balanced, versatile blades that reward technique over raw force. |
+| **Art of Spears & Polearms** | Spear, Glaive, Halberd | Reach weapons that control distance and threaten before an enemy can close. |
+| **Art of Hammers & Axes** | Great Hammer, Greataxe | Heavy, momentum-driven weapons that trade finesse for devastating force. |
+| **Art of Bows** | Shortbow, Longbow, Composite Bow, War Bow | Drawn ranged weapons favoring sustained accuracy over raw stopping power. |
+| **Art of Crossbows** | Light Crossbow, Heavy Crossbow, Hand Crossbow | Mechanical ranged weapons: slower to reload, but consistent and often armor-piercing. |
+| **Art of Slings & Thrown** | Sling, Dart | Simple, inexpensive ranged options any adventurer can pick up and use effectively. |
 
 ### Defensive and utility arts
 
-- **Art of Dodge.** Dedicated training in evasive footwork, beyond raw Agility. Governs the effectiveness of the Dodge reaction: rolling to avoid incoming melee and ranged attacks entirely.
-- **Art of brace**. The ability to brace incoming damage. While not as effective as dodge, it can be used more often than dodge and can be combined with block for a robust defense. 
-- **Art of Armor.** Practical mastery of moving, fighting, and enduring in armor: light, medium, or heavy. Depending on points in proficiency in art of armor you are capable of donning heavier and heavier armors. See Armor for what each needs.
-- **Art of Shield.** The discipline of the shield-bearer. Governs the Block reaction and a shield's passive free block.
-- **Art of Spellcasting Focus.** The discipline of channeling magic through a focus: wand, orb, tome, or other anchor. Governs how effectively a caster's focus amplifies, stabilizes, or infuses Source strings.
-- **Art of Tools.** Mastery of a specialized toolkit beyond a simple skill check: poisoner's tools, disguise kits, thieves' tools, and forgery kits are examples, not an exhaustive list. Each toolkit is its own art; mastering one grants no proficiency with the others.
+- **Art of Dodge.** Dedicated training in evasive footwork, beyond raw Agility. It is rolled for the Dodge reaction.
+- **Art of Brace.** The ability to withstand incoming damage. Bracing is less effective than dodging, but you can do it more often and combine it with Block for a robust defense.
+- **Art of Armor.** Practical mastery of moving, fighting, and enduring in armor. The more points you have, the heavier the armor you can wear.
+- **Art of Shield.** The discipline of the shield-bearer. It governs blocking with a shield, including against spells.
+- **Art of Spellcasting Focus.** The discipline of channeling magic through a focus: a wand, orb, tome, or other anchor. It governs how effectively your focus amplifies, stabilizes, or infuses Source strings.
+- **Art of Tools.** Mastery of a specialized toolkit, such as poisoner's tools, disguise kits, thieves' tools, or forgery kits. Each toolkit is its own art. Mastering one gives no proficiency with the others.
 
+> [!todo] Flavor: a master of each art
+> One or two sentences on a named master or school for each weapon art. This is an easy place to bring the world into the rules.
 
+## Advancement
 
+At the end of each session, the GM grants **proficiency points (PP)**. You can save them, or spend them on attributes, skills, and arts.
 
+| Buying a point in | Cost |
+|---|---|
+| **Attribute** | (new level)² |
+| **Skill** | new level × 2 |
+| **Art** | new level × 3 |
 
-Proficiency points or PP, are granted at the end of each session. The player can then choose wether to save those points or spend the points in attributes arts or skills. 
+**Buy one step at a time.** You cannot skip directly to the level you want. You pay for every step on the way.
 
-**Iterative buying**: This means that when buying a point you buy one point at a time. you don't directly skip to the point you want. You have to spend points for each step. 
-## Buying proficiency
-You can spend proficiency points according to the follwoing table
+> **Example: an attribute.** Talion has Agility 2 and has saved up to raise it to 5. The third point costs 3 × 3 = 9, the fourth costs 4 × 4 = 16, and the fifth costs 5 × 5 = 25. The total is 9 + 16 + 25 = 50 PP.
 
+> **Example: a skill.** Flo has 2 points in Persuasion and wants 4. The third point costs 3 × 2 = 6 and the fourth costs 4 × 2 = 8. The total is 6 + 8 = 14 PP.
 
+> **Example: an art.** Zephrine has 3 points in Art of Swords and wants 5. The fourth point costs 4 × 3 = 12 and the fifth costs 5 × 3 = 15. The total is 12 + 15 = 27 PP.
 
+| New level | Attribute | Skill | Art |
+|---|---|---|---|
+| 1 | 1 | 2 | 3 |
+| 2 | 4 | 4 | 6 |
+| 3 | 9 | 6 | 9 |
+| 4 | 16 | 8 | 12 |
+| 5 | 25 | 10 | 15 |
 
-|          | cost per point |
-| -------- | -------------- |
-| atribute | (point)²       |
-| skill    | point x 2      |
-| art      | point x 3      |
-Example(attribute)
+> [!warning] Gap M5: advancement
+> How many PP does a session grant? The table above only makes sense next to that number. How characters gain class levels, and what a feat is, are also open.
 
-Talion has 2 in Agility. He has saved points for a time and wants to increase his agility all the way to 5. 
-First he ups his agility to 3. it costs (point)² thus 3 times 3 = 9
-then he buys the fourth  point it cost 4 times 4 =16
-finally he buys the fifth which costs 5 times 5=25
+---
 
-his total cost then becomes 9+16+25=50. to increase his agility from 2 to 5. 
+# Part Two: Action and Danger
 
-Example skill
-Flo has 2 points in persuasion. She wants to reach 4 points. 
-First she buys the third point for point x 2 thus 3 times 2=6
-then she buys the fourth point, it costs 4 times 2=8
-total cost is 6+8=14
+> [!todo] Flavor: a fight goes wrong
+> A short scene in which someone is wounded badly and early. It should teach the main lesson of this part: do nothing, and you take the full hit.
 
-example for art
-Zephrine buys has 3 points in insight she wants 5. 
-First she buys the fourth point for point x 3, thus 4 times 3=12
-then she buys the fifth point, it costs 5 times 3=15
-total cost is 12+15=27
-# 3. Time, Actions and Movement
+# 4. Turns, Actions, and Movement
 
-> [!warning] Gap M6: rounds and turn order
-> No source defines a round, its length, or how initiative works. Abilities do refer to an initiative roll and to a surprise round, so both exist at the table.
+## Rounds and initiative
 
-A round counts as 6 seconds, during which each character in initiative takes their turn using their total amount of action points. 
+A round lasts about 6 seconds. During a round, each character in the initiative order takes one turn and can spend all of their action points.
 
-Initiative is rolled by rolling 2d10+agility, flat addition of numbers no explosion no diminishing. 
+To set the order, everyone rolls **2d10 + Agility**. Add the numbers together for a total. This is a flat sum, not a dice pool, so tens do not explode and ones do not diminish. The highest total goes first.
+
+> [!question] Question: ties and surprise
+> Who goes first on a tie? Some abilities also mention a surprise round, which has no rule yet.
+
+> [!todo] Example: rolling initiative
+> Three characters roll. This is the only roll in the game that adds the dice together, so it needs an example.
+
 ## Action points
 
 You do not gain more attacks per action as you improve. You gain more actions. Costs are counted in **action points (AP)**:
@@ -231,181 +298,201 @@ You do not gain more attacks per action as you improve. You gain more actions. C
 
 An action can always be split into two half actions. When a feature halves a cost, it divides down into half actions too.
 
-## What you have each turn
+## Your turn
 
-Every character starts with **1 action, 1 half action, movement and 1 interact** each turn. Class levels, backgrounds and race can improve this.
-While the first use of movement is free, you can spend additional action points to move further.
-
-## Types of action
+Every character starts with **1 action, 1 half action, 1 movement, and 1 interact** each turn. Class levels, backgrounds, and race can improve this.
 
 - **Action (1 AP).** Your main unit of activity: attack, use a feature, or work on a spell. Some spells take several actions. Skilled casters can cast in one action what takes others two.
-- **Half action (0.5 AP).** Used for movement, quick spells and many reactions.
-- **Reaction.** Taken outside your turn. You are not limited to one. You can take however many reactions as you want, however each reaction has its own cost, which is **taken from your next turn**. Example, taking the dodge reaction costs half an action. meaning next turn you have a half action point less during your turn. You cannot exceed the cost in total you have on your next turn. 
-- **Free action.** Costs nothing, and is usually a one-off: a surprise attack on an unaware creature, or a few words to an ally, or a quick skill check. The GM decides what qualifies. Free actions cannot be stacked or repeated freely.
-- **Interact.** Draw a weapon, grab a shield or pick up an object. You can also use it for a basic skill check, such as a Perception check of your surroundings or a quick Deception feint. You have one per turn by default.
+- **Half action (0.5 AP).** Used for extra movement, quick spells, and many reactions.
+- **Movement.** Your first movement each turn is free. You can spend half actions to move further.
+- **Interact.** Draw a weapon, grab a shield, or pick up an object. You can also use it for a basic skill check, such as a Perception check of your surroundings. You have one per turn by default.
+- **Free action.** Costs nothing and is usually a one-off: a surprise attack on an unaware creature, a few words to an ally, or a quick skill check. The GM decides what qualifies. Free actions cannot be stacked or repeated freely.
 
-> **Example.** You dodge one attack between turns. Your next turn starts with 1 AP instead of 1.5.
+> [!question] Question: three ways to make a skill check
+> A check can be a free action ("quick"), an interact ("basic"), or a full action. What separates them? One example of each would settle it.
 
+## Common actions
+
+Each of these costs **1 action**.
+
+- **Hide.** You need at least cover level 1.
+- **Help.** One ally can help with a skill check by adding their points in that skill to the roll.
+- **Skill check.** Make a skill check of your choice.
+
+> [!question] Question: Help and Hide
+> - Does Help add its points as extra **dice**, or as automatic **successes**? A success is worth more than two dice.
+> - What does Hide roll, and against what? What does being hidden give you?
+
+## Reactions
+
+A reaction is taken outside your turn. You can take as many as you want, but each has its own cost, which is **taken from your next turn**. You can never spend more on reactions than the AP you will have on that turn.
+
+> **Example.** You dodge one attack between turns. A Dodge costs half an action, so your next turn starts with 1 AP instead of 1.5.
+
+> [!todo] Example: spending it all
+> Follow one character through a full round. They dodge twice, start their turn with 0.5 AP, and must choose what to do with it. This shows the heart of the action economy.
 
 ## Movement
 
-Moving more  costs a half action. You can spend several half actions on movement in one turn. Most characters base movement is 10 meters. 
+Most characters have a base movement of **10 meters**. Your first movement each turn is free, and each further movement costs a half action.
 
-|                      | Distance              | Effect                                                                                                                                                   |
-| -------------------- | --------------------- | -------------------------------------------------------------------------------------------------------------------------------------------------------- |
-| **Careful movement** | Up to half your speed | No penalties. Leaving an enemy's reach this way does not provoke an opportunity attack.                                                                  |
-| **Fast movement**    | Up to your full speed | +1 DC when blocking an attack, −1 DC when dodging. All your spell DCs rise by 1 if you cast while moving. These do not stack if you move more than once. |
+| | Distance | Effect |
+|---|---|---|
+| **Careful movement** | Up to half your speed | No penalties. Leaving an enemy's reach this way does not provoke an opportunity attack. |
+| **Fast movement** | Up to your full speed | +1 DC when blocking an attack, −1 DC when dodging. All your spell DCs rise by 1 if you cast while moving. These do not stack if you move more than once. |
 
-terrain related
-lightly obscured: dim light, fog, cover level 1
-heavily obscured: cover 3, dark.
+> [!question] Question: blocking while moving fast
+> Block has no roll of its own, so "+1 DC when blocking" has nothing to apply to. Should your block value be 1 lower instead?
 
-Cover 1: +1 dc to hit on ranged attacks
-Cover 2 +2 dc to hit on ranged attacks
-Cover 3 +3 dc to hit on ranged attacks
-full cover cant be hit by ranged. 
+## Cover and visibility
 
-actions:(all cost one action point)
-hide, need atleast  cover 1.
-help : one ally may help a skill check by adding their points in the skill ontop of the roll.
-skill check: make a skill check that you want to do. 
+| Cover | Effect on ranged attacks against you |
+|---|---|
+| **Level 1** | +1 DC to hit |
+| **Level 2** | +2 DC to hit |
+| **Level 3** | +3 DC to hit |
+| **Full cover** | You cannot be hit |
 
+- **Lightly obscured:** dim light or fog. Counts as cover level 1.
+- **Heavily obscured:** darkness. Counts as cover level 3.
 
+> [!todo] Flavor: what cover looks like
+> One object for each level, such as a chair, a low wall, and an arrow slit. An illustration would work well here.
 
----
+# 5. Combat
 
-# 4. Combat
+Every attack, by sword or spell, follows the same shape. The attacker finds out how well it lands, then builds a pool of wound successes. **Nobody gets a free defensive roll.** Reacting is the only way to reduce a hit. Do nothing, and you take the full total.
 
-Every attack, sword or spell, follows the same shape. The attacker finds out how hard it lands, then builds a pool of wound successes. **Nobody gets a free defensive roll.** Reacting is the only way to cut a hit down. Do nothing, and you take the full total.
-
-Wound capacity is small. Controlling how much of an attack connects matters more than out-damaging your opponent.
+You can only take a few wounds. Controlling how much of an attack connects matters more than out-damaging your opponent.
 
 ## Weapon attacks, step by step
 
-1. **To hit.** Roll the weapon's attribute plus your points in its art. Each die that meets the DC is a success.
-2. **The defender reacts.** The defender may **Block**, which raises the attacker's DC, or **Dodge**, which removes successes. If no successes are left, the attack misses.
-3. **Damage.** Build a new pool: one die for each remaining success, plus the weapon's dice, plus any bonus dice from features, enchantments or effects. Roll it and count successes.
-4. **Brace and soak.** A defender who did not Dodge may **Brace** to remove successes. Then subtract armor and other resistances.
-5. **Wounds.** Whatever is left lands. Every 2 successes are one deep wound, and an odd success is one shallow wound.
+1. **Declare.** The attacker declares an attack. Before the dice are rolled, the defender decides whether to **Dodge** or **Block**.
+2. **Roll to hit.** Roll the weapon's attribute plus your points in its art. A Block raises the DC of this roll. A Dodge removes successes from it. If no successes are left, the attack misses.
+3. **Roll damage.** Build a new pool: one die for each remaining success, plus the weapon's dice, plus any bonus dice from features, enchantments, or effects. Roll it and count successes.
+4. **Brace and soak.** A defender who did not Dodge can now **Brace** to remove successes. This is the last line of defense. Then subtract armor and other resistances.
+5. **Take wounds.** Every 2 successes that remain are one deep wound. An odd success is one shallow wound.
 
-> **Example.** Daria attacks with a rapier: Agility 3 + Art of Swords 3, at DC 5 because the rapier gives −1. She rolls 6 dice and gets 4 successes. Her target dodges and removes 1, leaving 3. Damage is 3 dice + 1 weapon die = 4d10, which gives 2 successes. The target wears no armor and takes 1 deep wound.
+Damage rolls and defensive rolls are made at **DC 6**. Very few things change this, such as fast movement and some individual features.
 
-The dc for damage rolls and defensive rolls is 6. Very few things change this, like fast movement, some individual features may impact this. 
+> **Example.** Daria attacks with a rapier. She has Agility 3 and Art of Swords 3, and the rapier lowers her DC to 5. Her target declares a Dodge. She rolls 6 dice and gets 4 successes, and the Dodge removes 1, leaving 3. Her damage pool is 3 dice + 1 weapon die = 4d10, which gives 2 successes. The target wears no armor and takes 1 deep wound.
 
-When a attacker declares an attack the defender must declare dodge or block when they are about to roll to hit. brace is declared after damage is rolled as it is the last line of defence. 
+> [!todo] Example: the same attack, three defenses
+> Repeat Daria's attack against a target who Dodges, one who Blocks with a longsword and Braces, and one who does nothing. A three-column layout would show the trade-offs at a glance.
 
 ## Ways to attack
 
-| Attack               | AP  | Effect                                                                                                                                                                                                                                         |
-| -------------------- | --- | ---------------------------------------------------------------------------------------------------------------------------------------------------------------------------------------------------------------------------------------------- |
-| **Normal attack**    | 1   | One attack against a target within range.                                                                                                                                                                                                      |
-| **Slight attack**    | 0.5 | A quicker attack made with half as many dice to hit. Same amount of dice for damage.                                                                                                                                                           |
-| **Heavy attack**     | 1.5 | Ignores the DC increase from weapon block. If the weapon already ignores it (heavy weapons), gain +2 weapon dice instead. light weapons cannot make Heavy attacks.                                                                             |
-| **Precision attack** | 1.5 | An enemy who dodges this attack has +1 DC on the dodge. Heavy weapons cannot make Precision attacks.                                                                                                                                           |
-| **Feint**            | 0.5 | Make an attack roll that does not harm the target, roll weapon attribute+performance needing successes equal to the amount of points the enemy has in the insight skill. On success the enemy cannot take a reaction against your next attack. |
+| Attack | AP | Effect |
+|---|---|---|
+| **Normal attack** | 1 | One attack against a target within range. |
+| **Slight attack** | 0.5 | A quicker attack made with half as many dice to hit. Damage dice stay the same. |
+| **Heavy attack** | 1.5 | Ignores the DC increase from weapon block. If the weapon already ignores it (heavy weapons), gain +2 weapon dice instead. Light weapons cannot make Heavy attacks. |
+| **Precision attack** | 1.5 | An enemy who dodges this attack has +1 DC on the Dodge. Heavy weapons cannot make Precision attacks. |
+| **Feint** | 0.5 | A false attack that does no harm. Roll the weapon's attribute + Performance. You need successes equal to the target's points in Insight. If you succeed, the target cannot take a reaction against your next attack. |
 
+> [!question] Question: Feint and Slight attack
+> - What does a Feint need against a target with no points in Insight? One success is the natural minimum.
+> - Do you round up or down when halving an odd pool?
 
-
-
+> [!todo] Flavor: what each attack looks like
+> One vivid line for each attack type, so players can describe what they do.
 
 ## Opportunity attacks (0.5 AP)
 
-You may make a Slight attack as a reaction when an opponent within your melee reach:
+You can make a Slight attack as a reaction when an opponent within your melee reach:
 
-- voluntarily leaves your reach without using careful movement,
-- attempts a ranged attack, or casts magic.
+- voluntarily leaves your reach without using careful movement, or
+- attempts a ranged attack or casts magic.
 
 ## Flanking
 
-When a creature has two or more enemies in direct melee:
-- It counts as **Distracted**.
+A creature with two or more enemies in direct melee is **Distracted** (see Conditions).
 
-**Conditions:**
-Distracted: +1 dc to hit enemies, -1 dc to get hit. +1 dc to all mental skill checks
-Dazed: +2 dc to hit enemies, -2 dc to get hit. +2 dc to all mental skill checks, movement is halved. half less action point per turn. 
-Stunned: +3 dc to hit enemies, -3 dc to get hit. +3 dc to all mental skill checks, Cannot move, 1 less action point per turn. Cannot take reactions. 
-Paralyzed: -4 dc to get hit, cannot take any actions. Any hit within melee deals all the successes as flat deep wounds(ie 3 successes on damage become 3 deep wounds instead of 1 deep wound and a shallow wound).
-## Cover, distance and aim
+> [!todo] Example: a flanking diagram
+> A small picture of two attackers and one defender, showing the DCs on both sides.
 
-| Situation | Effect on the attacker's DC |
+## Distance and aim
+
+These change the attacker's DC.
+
+| Situation | DC |
 |---|---|
-| Close range | None |
+| Close range | No change |
 | Medium range | +1 |
 | Long range | +2 |
 | Extreme range (some weapons only) | +3 |
-| Target behind cover | +1 per level of cover |
+| Target behind cover | +1 for each level of cover |
 | Target moved on its last turn | +1 (ranged attacks) |
 | Aim: spend a half action first | −1 on your next ranged attack |
 
 > [!info] From the drafts
-> Making a **ranged attack against a target in melee** has +2 DC. On the website this line reads "Melee vs Short Range target: +2 DC (negated by shield)", which seems to have merged with another rule (see C5).
+> Making a **ranged attack against a target in melee** has +2 DC.
 
-> [!warning] Gap M11: cover levels
-> Cover is measured in levels "(partial, full, etc.)" but the levels are not defined.
+> [!warning] Conflict C5: ranged attacks into melee
+> On the website this line reads "Melee vs Short Range target: +2 DC (negated by shield)", which seems to have been merged with another rule.
 
----
+## Defending yourself
 
-# 5. Defending Yourself
+| Reaction | Cost | Roll | What it does | Combines with |
+|---|---|---|---|---|
+| **Dodge** | 0.5 AP | Agility + Art of Dodge | Removes one success per success rolled | Nothing |
+| **Block** | 0.5 AP | None against weapons. Fortitude + Art of Shield against spells | Raises the attacker's DC by your block value, or reduces spell damage | Brace, Strengthen Psyche |
+| **Brace** | 0 AP | Fortitude | Removes one success per success rolled | Block |
+| **Strengthen Psyche** | 0.5 AP | Resolve + Focus | Removes one mental wound success per success rolled | Block |
 
-| Reaction              | Cost   | Roll            | What it does                                        | Combines with            |
-| --------------------- | ------ | --------------- | --------------------------------------------------- | ------------------------ |
-| **Dodge**             | 0.5 AP | Agility + Dodge | Removes one success per success rolled              | Nothing                  |
-| **Block**             | 0.5 AP | None            | Raises the attacker's DC by your block value        | Brace, Strengthen Psyche |
-| **Brace**             | 0 AP   | Fortitude       | Removes one success per success rolled              | Block                    |
-| **Strengthen Psyche** | 0.5 AP | Resolve + Focus | Removes one mental wound success per success rolled | Block                    |
+### Dodge (0.5 AP)
 
+Roll Agility + Art of Dodge. Against a weapon, your successes cancel the attacker's to-hit successes. Against a spell that you could plausibly evade, they cancel wound successes. You must take this reaction separately for each attack. It gives the best reduction, but drains your next turn fastest.
 
-## Dodge (0.5 AP)
+### Block (0.5 AP)
 
-Roll Agility + Dodge. Against a weapon, your successes cancel the attacker's to-hit successes. Against a spell you could plausibly evade, they cancel wound successes. You must take this reaction separately for each individual attack. It gives the best reduction and drains your next turn fastest.
+Use a shield, a weapon, or something similar to stop one creature's melee attacks. The attacker's DC rises by your block value. With a shield or something similar, you can block ranged attacks as well.
 
+You cannot Block while restrained, and you must be able to perceive the attack.
 
-## Block (0.5 AP)
+**Blocking spells with a shield.** Against a spell or large effect that a shield could plausibly stop, roll Fortitude + Art of Shield to reduce the incoming damage. You can do this instead of a Dodge or similar reaction.
 
-Use a shield, weapon or something similar, to stop one creature's melee attacks. If you wield a shield or something similar you can block ranged attacks as well. The attacker's DC rises by your block value. You cannot block while restrained, and you must be able to perceive the attack.
-
-Shield specific:
-Against a spell or large effect that a shield could plausibly stop, Block allows you to make a fortitude+points in shield art, to reduce the incoming damage, instead of having to roll a dodge or similar. 
-
-
-## Brace (0 AP)
+### Brace (0 AP)
 
 Roll Fortitude and reduce the damage by your successes. This is your default answer to physical and elemental harm: free, but weaker than getting out of the way.
 
-- You can Brace a number of times per turn
-- equal to your points in Art of Brace.
+- You can Brace a number of times per turn equal to your points in Art of Brace.
 - You cannot Brace against something you dodged.
 - You cannot Brace while unaware or restrained.
 
-## Strengthen Psyche (0.5 AP)
+> [!question] Question: Brace
+> - Does "per turn" mean once per round, until your next turn starts? Otherwise the uses return on every creature's turn.
+> - Brace rolls Fortitude alone. Is that intended, with the art only setting the number of uses?
 
-The mind's counterpart to Brace. Roll Resolve + Focus and reduce the mental wound successes you take. It works against mental, psychic and fear effects, where physical toughness does nothing. You cannot use it on something you dodged, or while unaware, restrained or otherwise unable to focus.
+### Strengthen Psyche (0.5 AP)
 
+This is the mind's counterpart to Brace. Roll Resolve + Focus and reduce the mental wound successes you take. It works against mental, psychic, and fear effects, where physical toughness does nothing. You cannot use it on something you dodged, or while unaware, restrained, or otherwise unable to focus.
 
-# Defensive Stance (all AP)
+### Defensive Stance (all AP)
 
 This takes your whole turn. You cannot spend AP on anything else, before or after. Until your next turn:
 
 - Opportunity attacks cost you 0 AP.
 - Block costs you 0 AP.
-- You can dodge as normal.
+- You can Dodge as normal.
 
+> [!todo] Example: a full round of combat
+> The most important example in the book, and worth a full page. Two characters against two enemies, one complete round. Include initiative, a Feint, a Dodge that costs the next turn, a Block with Brace, flanking, and one deep wound. Put the rule being used in the margin beside each step.
 
+# 6. Wounds and Recovery
 
----
+There are no hit points. You have **shallow wounds**, **deep wounds**, and **mental wounds**, and very few of each.
 
-# 6. Wounds, Dying and Recovery
-
-There are no hit points. You have **shallow wounds**, **deep wounds** and **mental wounds**, and very few of each.
+> [!todo] Flavor: what a wound means
+> A paragraph describing one shallow, one deep, and one mental wound. Players coming from other games need to feel why three deep wounds is a lot.
 
 ## How many wounds can you take?
 
 > [!warning] Conflict C1: wound capacity
-> This must be settled first, because every damage number depends on it.
-> - The wounds page says your maximum **shallow** wounds equal Fortitude, with deep wound slots counted separately but never given a number.
-> - The starting resources (website and drafts) say your **total** wounds equal Fortitude, half deep and half shallow.
->
-> The monster stat blocks in the campaign notes use a third version: shallow = Fortitude, deep = half of Fortitude rounded down. This is the suggested ruling.
+> This must be settled first, because every damage number depends on it. There are three versions:
+> - The wounds page: your maximum **shallow** wounds equal Fortitude. Deep wound slots are counted separately, but never given a number.
+> - The starting resources: your **total** wounds equal Fortitude, half deep and half shallow.
+> - The monster stat blocks in the campaign notes: shallow wounds equal Fortitude, and deep wounds equal half of that, rounded down. This is the suggested ruling.
 
 Your mental wound slots equal your **Resolve**.
 
@@ -413,15 +500,20 @@ Your mental wound slots equal your **Resolve**.
 
 Divide the successes that got through by 2. Take that many **deep wounds**, and one **shallow wound** if there is a remainder.
 
-An **unconscious or paralyzed** creature does not divide. It takes deep wounds equal to the full number of successes.
+An **unconscious** creature does not divide. It takes deep wounds equal to the full number of successes. The same is true of a **paralyzed** creature that is hit in melee.
 
-### Shallow wounds
+> **Example.** Five successes get through. That is 2 deep wounds and 1 shallow wound. Against an unconscious target, it would be 5 deep wounds.
 
-Cuts, fractures and bruises that you can power through without penalty. Accumulate too many and they turn into a deep wound.
+## Shallow wounds
 
-### Deep wounds
+Shallow wounds are cuts, fractures, and bruises that you can power through without penalty. Accumulate too many, and they turn into a deep wound.
 
-Stabs, gashes and anything else that puts your life in danger. When you take a deep wound:
+> [!warning] Gap M13: shallow wounds and dropping
+> "Too many" shallow wounds is not given as a number, and no rule says when a character falls unconscious. Other rules speak of being "reduced to 0 wounds", which counts in the other direction.
+
+## Deep wounds
+
+Deep wounds are stabs, gashes, and anything else that puts your life in danger. When you take one:
 
 1. Roll on the deep wound table.
 2. Start a countdown of turns equal to your **Fortitude**.
@@ -443,19 +535,19 @@ If all your deep wound slots are full and the time runs out again, you die.
 | 10 | **Lucky Strike**. *Armor deflected most damage.* | No bleeding. Counts as shallow wound. No mechanical penalties: pure luck saved you from worse. |
 
 > [!warning] Conflict C3: Deep Stab Wound
-> Both sources print "−1 DC", which would make the injured limb *better*. It is almost certainly meant to be +1 DC.
+> The table says "−1 DC", which would make the injured limb *better*. It is almost certainly meant to be +1 DC.
 
-> [!warning] Gap M13: shallow wounds and dropping
-> "Too many" shallow wounds is not given as a number, and no rule says when a character falls unconscious. Other rules also speak of being "reduced to 0 wounds", which counts in the other direction.
+> [!todo] Example: bleeding out
+> Follow one deep wound turn by turn: the table roll, the countdown, and an ally securing it with one turn left. Write this once M14 is settled.
 
-## Stabilising a deep wound
+## Stabilizing a deep wound
 
-A stabilised wound stops counting down, and its drawback is suppressed. The wound itself remains.
+A stabilized wound stops counting down, and its drawback is suppressed. The wound itself remains.
 
-If you are wounded again near the same place, roll **Fortitude + Toughness**. The DC is 6, +1 for every deep wound you have. You need 2 successes, +1 for every deep wound you have. On a failure the drawback returns.
+If you are wounded again near the same place, roll **Fortitude + Toughness**. The DC is 6, +1 for every deep wound you have. You need 2 successes, +1 for every deep wound you have. On a failure, the drawback returns.
 
 > [!warning] Gap M14: how to treat a wound
-> The rules never say how a wound is secured without magic: who can do it, which roll, how long it takes, or with what tools. Medicine is the obvious skill. This is the most urgent missing rule after wound capacity.
+> The rules never say how a wound is secured without magic: who can do it, which roll it takes, how long it takes, or what tools are needed. This is the most urgent missing rule after wound capacity.
 
 ## Mental wounds
 
@@ -464,18 +556,86 @@ Mental wounds come mostly from spells and magic. There is no shallow version: ev
 Mental wounds are easier to recover from in combat than deep wounds.
 
 > [!warning] Conflict C19: is mental damage halved?
-> The combat guide halves all remaining successes. The wound rules say each mental wound is taken directly.
+> The combat rules halve all remaining successes. The wound rules say that each mental wound is taken directly.
+
+## Rest and recovery
 
 > [!warning] Gap M15: rest and recovery
-> Short rests, long rests, natural healing, and recovering mental wounds are used by dozens of abilities but never defined.
+> Dozens of abilities use short rests, long rests, natural healing, and recovery from mental wounds, but none of these are defined.
+
+> [!todo] Flavor: the night after
+> Once the rest rules exist, add a short scene around a campfire. After several pages of injuries, the reader needs a pause.
+
+# 7. Conditions
+
+A condition changes what a creature can do until it ends.
+
+## Losing control
+
+These four conditions form a ladder, from a moment's distraction to complete helplessness. The DC changes apply to the affected creature's own attacks, to attacks made against it, and to its mental skill checks.
+
+| Condition | Its attacks | Attacks against it | Its mental skill checks | Other effects |
+|---|---|---|---|---|
+| **Distracted** | +1 DC | −1 DC | +1 DC | Opens it to abilities that need a distracted target. Caused by flanking. |
+| **Dazed** | +2 DC | −2 DC | +2 DC | Movement is halved. 0.5 less AP per turn. |
+| **Stunned** | +3 DC | −3 DC | +3 DC | Cannot move or take reactions. 1 less AP per turn. |
+| **Paralyzed** | - | −4 DC | - | Cannot take any actions. Every success from a melee hit is a deep wound. Ends concentration. |
+
+> **Example.** Three damage successes hit a paralyzed creature in melee. It takes 3 deep wounds, instead of 1 deep wound and 1 shallow wound.
+
+> [!question] Question: paralyzed and unconscious
+> Paralysis now counts full deep wounds only in melee. Should the same limit apply to unconscious creatures?
+
+## Other conditions
+
+> [!warning] Gap M28: undefined conditions
+> The rules use many more conditions. This table collects what can be proven from the text. Everything marked "Not defined" needs a rule.
+
+| Condition | What the rules say |
+|---|---|
+| **Blinded** | Not defined |
+| **Confused** | Not defined |
+| **Deafened** | Not defined |
+| **Exhausted** | Not defined. Used both as levels and as a single state. |
+| **Frightened** | Does not end concentration by itself. Otherwise not defined. |
+| **Frozen** | Movement 0, no reactions, +2 DC on all actions until you pass Fortitude + Toughness at the end of your turn (Cone of Cold). |
+| **Hidden / Invisible** | Not defined |
+| **Petrified** | Turned to stone. Aware, but cannot move, act, or be killed (Petrify). |
+| **Poisoned** | Not defined |
+| **Prone** | Standing up costs an action in encumbersome armor. Otherwise not defined. |
+| **Restrained** | Cannot Block, Brace, or Strengthen Psyche. Otherwise not defined. |
+| **Unaware** | Cannot Brace or Strengthen Psyche. Can be attacked as a free action. |
+| **Unconscious** | Successes against you are not halved. Ends concentration. |
+
+> [!todo] Flavor: conditions in play
+> A short line for each finished condition, describing how it feels: "Dazed. Your ears ring, and the floor will not stay still."
 
 ---
 
-# 7. Weapons
+# Part Three: Equipment
 
-**Dice** are added to your damage pool. **Block** is how much the weapon raises an attacker's DC.
+> [!todo] Flavor: a shop, a smith, a price
+> A short scene of buying or repairing gear. It can introduce the coins without a lecture.
+
+# 8. Money, Weapons, and Armor
+
+## Money
+
+> [!info] From the drafts
+> Solace uses **Solari coins**, a gold-silver alloy usually counted by weight.
+>
+> - **Sun:** worth 10
+> - **Crescent:** worth 1
+> - **Shard:** worth 1/100
+>
+> One crescent matches the "gp" used in the price lists.
+
+> [!warning] Gap M27: prices
+> There are no prices for weapons, armor, tools, or services, and no starting money.
 
 ## Melee weapons
+
+**Dice** are added to your damage pool. **Block** is how much the weapon raises an attacker's DC.
 
 | Weapon | Attribute | Dice | Block | Range | Feature |
 |---|---|---|---|---|---|
@@ -492,29 +652,34 @@ Mental wounds are easier to recover from in combat than deep wounds.
 | **Parrying Cloak / Dagger** | - | 0 | 2 | - | When blocking, next attack against that creature has DC −1. |
 
 > [!warning] Conflict C5: short weapons
-> The website adds that attacking "a target at short range" gives them +1 DC on block, negated by a shield. The draft says "when attacking a creature who has short range they have +1 DC on block". The likely meaning: a defender with a **short** weapon is worse at blocking a longer one, unless they carry a shield.
+> The website adds that attacking "a target at short range" gives them +1 DC on block, negated by a shield. The draft says "when attacking a creature who has short range they have +1 DC on block". The likely meaning is that a defender with a **short** weapon is worse at blocking a longer one, unless they carry a shield.
 
 > [!warning] Conflict C10: weapon values
-> Several weapons have different dice or block values in the drafts: great weapons had 4 dice and block 0, the glaive had block 1. The website's values are used here.
+> Several weapons have different dice or block values in the drafts. Great weapons had 4 dice and block 0, and the glaive had block 1. The website's values are used here.
 
 > [!warning] Gap M16: damage types
-> Armor protects differently against slashing, bludgeoning and piercing, but no weapon lists its damage type.
+> Armor protects differently against slashing, bludgeoning, and piercing, but no weapon lists its damage type.
 
-## Weapon attributes: rock, paper, scissor
+> [!todo] Flavor: weapon descriptions
+> Two sentences for each weapon: who carries it, and what it is like to fight with. This is also the best chapter for illustrations.
 
-> [!info] From the drafts
-> The website's combat actions refer to rock and scissor weapons, but the website no longer explains them. These are the draft rules.
+## Weapon classes
 
-| Attribute | Weapons | Rule |
+Every melee weapon belongs to one of three classes.
+
+| Class | Weapons | Rule |
 |---|---|---|
-| **Rock** | Greatsword, Great Hammer, Greataxe | Cannot be parried. Can only be blocked by a shield or an obstacle. Armor soaks 1 less. Cannot Riposte or make Precision attacks. |
-| **Paper** | Glaive, Longsword, Halberd | Has reach: one extra square. To move inside it, a creature your size or smaller must dodge as part of its movement, with successes equal to your proficiency in the weapon. If it fails, you may make an opportunity attack. |
-| **Scissor** | Dagger, Spear, Rapier, Parrying Dagger | Can dual wield, giving a Slight attack with the off hand. Cannot make Heavy attacks. |
+| **Heavy** | Greatsword, Great Hammer, Greataxe | Cannot be parried. Can only be blocked by a shield or an obstacle. Armor soaks 1 less. Cannot make Precision attacks. |
+| **Reach** | Glaive, Longsword, Halberd | Reaches one extra square. To move inside that reach, a creature your size or smaller must dodge as part of its movement, with successes equal to your proficiency in the weapon. If it fails, you can make an opportunity attack. |
+| **Light** | Dagger, Spear, Rapier, Parrying Dagger | Can be dual wielded, giving a Slight attack with the off hand. Cannot make Heavy attacks. |
 
-Rock beats scissor, scissor beats paper, and paper beats rock. When two weapons meet, the one with the advantage has −1 DC and the other has +1 DC.
+Heavy beats light, light beats reach, and reach beats heavy. When two weapons meet, the one with the advantage has −1 DC, and the other has +1 DC.
 
-> [!warning] Conflict C9: weapon attributes
-> The website's Range column (Short / Long) may have been meant to replace paper's reach. The spear and rapier are Long on the website but scissor in the drafts. Decide whether attributes stay, then list one for every weapon.
+> [!question] Question: class names (C9)
+> The combat chapter now says "heavy" and "light" where the drafts said rock and scissor. This chapter follows that. **Reach** is a placeholder for paper, which had no new name. The spear and rapier also have Long range but count as light, and "square" needs a distance in meters.
+
+> [!todo] Example: heavy against light
+> Two duelists with a greataxe and a rapier. Show both DCs, since the triangle is hard to picture from the rule alone.
 
 ## Handedness
 
@@ -523,7 +688,7 @@ Rock beats scissor, scissor beats paper, and paper beats rock. When two weapons 
 > - **One- or two-handed:** spear, longsword
 > - **Two-handed:** greatsword, great hammer, greataxe, glaive, halberd
 >
-> The drafts also list a **rondel dagger** (Strength or Agility, 1 die, block 0, scissor). Against a restrained, prone, paralyzed or unconscious target it ignores armor when rolling damage.
+> A **rondel dagger** (Strength or Agility, 1 die, block 0) is a light weapon. Against a restrained, prone, paralyzed, or unconscious target, it ignores armor when rolling damage.
 
 ## Ranged weapons
 
@@ -540,18 +705,16 @@ Rock beats scissor, scissor beats paper, and paper beats rock. When two weapons 
 | **War Bow** | Composure | 3 | Str 5 | Long 100 / Ext 200 | Armor Piercing: ignores 2 points of armor. |
 
 > [!warning] Conflict C12: what a bow rolls
-> The website's attribute page says a bow uses both Strength and Composure. The weapon table lists Composure alone, with Strength only as a requirement. This book follows the table.
+> The website's attribute page says that a bow uses both Strength and Composure. The weapon table lists Composure alone, with Strength only as a requirement. This book follows the table.
 
-## Ammunition
+### Ammunition
 
 > [!info] From the drafts
 > - **Arrows and bolts:** 50% chance to recover each one that hits.
 > - **Sling stones:** practically free.
 > - **Thrown weapons:** must be picked up or replaced.
 
----
-
-# 8. Armor
+## Armor
 
 Armor removes successes after the damage roll. The amount depends on the damage type.
 
@@ -569,7 +732,7 @@ Armor removes successes after the damage roll. The amount depends on the damage 
 
 **Art of Armor** in the features column is the number of points you need in that art to wear the armor.
 
-- **Alacrity.** Once per turn you may Dodge for free. Anyone wearing no armor also has this.
+- **Alacrity.** Once per turn, you can Dodge for free. Anyone wearing no armor also has this.
 - **Loud (X).** The DC of your Stealth checks rises by X.
 - **Encumbersome.** Athletics checks to sprint have +2 DC. Difficult terrain quarters your movement. Standing up from prone costs an action.
 
@@ -579,7 +742,15 @@ Armor removes successes after the damage roll. The amount depends on the damage 
 > [!warning] Conflict C11: armor values
 > Four armors have different numbers in the drafts. The website's values are used here.
 
+> [!todo] Example: soaking a hit
+> The same 4 successes against an unarmored target, one in studded leather, and one in full plate, using one damage type. Write this once M16 is settled.
+
 ---
+
+# Part Four: Magic
+
+> [!todo] Flavor: the first time you see the strings
+> A caster describes opening their eyes to the Source. Magic here is unusual enough to deserve a full page of atmosphere before any rules.
 
 # 9. Magic
 
@@ -587,13 +758,13 @@ Armor removes successes after the damage roll. The amount depends on the damage 
 
 **The Source.** Magic originates from the Source: a second sun, a celestial anomaly that emits quantum particles of light stretched into strings. These filaments behave like photons but are elongated and entangled, forming a web of potential energy that permeates the world. Only those with magical sight can perceive them: glowing threads woven through reality.
 
-**Wave-Particle Duality.** Like photons, Source strings exhibit both wave-like and particle-like behavior. This allows them to be physically plucked (Somatic component) or tuned by frequency (Vocal component).
+**Wave-Particle Duality.** Like photons, Source strings exhibit both wave-like and particle-like behavior. This allows them to be physically plucked (Somatic component) or tuned by frequency (Verbal component).
 
 **Superposition.** A single string can exist in multiple states until observed or manipulated. Chronophotometry studies the possibilities of which state particles will enter when they collapse under observation.
 
 **Entanglement.** Strings can be linked across space and time: manipulating one affects another. This enables teleportation, remote sensing, and simultaneous casting across distances.
 
-**Vocal Component: Resonance.** Producing specific frequencies with the voice to resonate with the strings. Each school has a unique harmonic signature. Matching the frequency activates latent energy. Akin to tuning an instrument: precision required to avoid destabilizing the string.
+**Verbal Component: Resonance.** Producing specific frequencies with the voice to resonate with the strings. Each school has a unique harmonic signature. Matching the frequency activates latent energy. Akin to tuning an instrument: precision required to avoid destabilizing the string.
 
 **Somatic Component: Weaving.** Physical manipulation of the strings. Gestures pluck and weave filaments into constellations: geometric patterns that define a spell's structure. Not symbolic but functional: you literally draw and pull on the Source strings.
 
@@ -613,49 +784,47 @@ Armor removes successes after the damage roll. The amount depends on the damage 
 | **Aegistry** | Magic of protection and reinforcement |
 | **Chronophotometry** | Magic of potential futures and uncollapsed timelines |
 
-## Learning a spell
-
-You need the right skill tree point for that spell's level and class. When you find a scroll or inscription, make an Arcana check:
-
-- **DC:** 6 + the spell's level
-- **Successes needed:** the spell's level squared
-- **Time:** 1 hour per attempt
-
-> [!warning] Conflict C13: impossible to learn
-> A d10 cannot reach the DC for spells of level 5 and up (DC 11+). A level 4 spell needs 16 successes at DC 10. It is not stated whether successes carry over between attempts.
+> [!todo] Flavor: nine schools, nine people
+> A short portrait of a typical practitioner of each school, a few lines long, with a hint of how the others see them.
 
 ## Spell points
 
 You have spell points equal to **twice your spellcasting level**. Each spell lists its cost. You can spend more to **upcast** it for the effect listed.
 
 > [!warning] Gap M18: regaining spell points
-> No source says when spell points return or how to count spellcasting level.
+> No source says when spell points return, or how to count spellcasting level.
 
 ## Casting a spell
 
-Each spell lists one or more components: **Somatic (S)**, **Verbal (V)** and **Material (M)**. Each has its own casting time and its own number of successes needed. Attempt them one at a time. When the last one is complete, the spell is cast.
+Each spell lists one or more components: **Somatic (S)**, **Verbal (V)**, and **Material (M)**. Each has its own casting time and its own number of successes needed. Attempt them one at a time. When the last one is complete, the spell is cast.
 
-> [!question] Provisional
-> The casting roll is never spelled out. The best fit with the other rules is **spellcasting attribute + Art of Spellcasting Focus, at DC 6**. What happens to your points and time when a component fails is also unwritten. See M19.
+> [!question] Provisional (M19)
+> The casting roll is never spelled out. The best fit with the other rules is **spellcasting attribute + Art of Spellcasting Focus, at DC 6**. What happens to your points and time when a component fails is also unwritten.
 
 ### Locking in components
 
 A completed component is **locked in** and does not need to be repeated. It stays for 1 round. If you do not attempt another component in that time, the magic dissipates, and you lose every locked component and any points already spent.
 
-**Holding on longer.** As a free action at the end of your turn, roll Focus + spellcasting attribute at DC 6. You need successes equal to the number of locked components. On a success they hold for another round. On a failure they dissipate and the points are lost.
+**Holding on longer.** As a free action at the end of your turn, roll Focus + spellcasting attribute at DC 6. You need successes equal to the number of locked components. On a success, they hold for another round. On a failure, they dissipate and the points are lost.
+
+> [!todo] Example: casting over two turns
+> A caster starts a Fireball, locks in one component, is attacked, and holds on for the next turn. This is the least familiar rule in the chapter and needs a full walkthrough.
 
 ## How spells land
 
 Spells work in one of two ways.
 
-**Damage spells auto-hit.** There is no roll to see if they land. Roll the spell's damage dice, and each success is one wound success. The target can reduce them only by reacting.
+**Damage spells hit automatically.** There is no roll to see if they land. Roll the spell's damage dice. Each success is one wound success. The target can reduce them only by reacting.
 
-**Pass-fail spells use a threshold save.** Paralysis, charm, petrification, instant death and movement locks work this way. The target rolls to resist, and this roll is automatic: it costs no reaction, and reactions do not affect it. It needs successes equal to **the caster's points in their spellcasting focus skill**, unless the spell gives a number. If it falls short, the full effect applies.
+**Pass-fail spells use a threshold save.** Paralysis, charm, petrification, instant death, and movement locks work this way. The target rolls to resist. This roll is automatic: it costs no reaction, and reactions do not affect it. It needs successes equal to **the caster's points in their spellcasting focus skill**, unless the spell gives a number. If it falls short, the full effect applies.
 
-**A spell with both** resolves each part its own way in the same instant.
+**A spell with both** resolves each part in its own way at the same instant.
 
 > [!warning] Gap M20: threshold DC
 > The DC of the save itself is not stated. A few spells give their own (6 to 10). "Spellcasting focus skill" could mean the Art of Spellcasting Focus or the Focus skill. This book reads it as the art.
+
+> [!todo] Example: one of each
+> Resolve a damage spell and a threshold save against the same target, side by side.
 
 ### Reducing spell damage
 
@@ -670,7 +839,7 @@ Spells work in one of two ways.
 | Fear | Strengthen Psyche |
 | "No reduction possible" | Nothing helps |
 
-Dodge and Block can also help when the GM agrees that footwork or a shield would plausibly matter. You can sidestep a bolt of force, but not a pulse of fear. Dodge cannot be combined with any other reaction.
+Dodge and Block can also help when the GM agrees that footwork or a shield would plausibly matter. You can sidestep a bolt of force, but not a pulse of fear. Blocking a spell uses Fortitude + Art of Shield (see Combat). Dodge cannot be combined with any other reaction.
 
 ### Which save to roll
 
@@ -680,22 +849,27 @@ Dodge and Block can also help when the GM agrees that footwork or a shield would
 | Mind and spirit: charm, fear | Resolve + Focus |
 | Getting clear: area effects, being restrained or buried | Agility + Acrobatics |
 
-Some spells name a different pair, such as Strength + Athletics against being pulled or held. The spell always wins.
+Some spells name a different pair, such as Strength + Athletics against being pulled or held. The spell always takes priority.
 
 ### Opposing magic with magic
 
-Any mage connected to the Source can fight a spell instead of dodging, bracing or strengthening their psyche. Spend as many spell points as the enemy caster spent, then roll spellcasting attribute + Focus to reduce the spell's successes. You must reasonably be able to do it. If you do not know what the spell is or where its caster stands, you cannot.
+Any mage connected to the Source can fight a spell instead of dodging, bracing, or strengthening their psyche. Spend as many spell points as the enemy caster spent, then roll spellcasting attribute + Focus to reduce the spell's successes. You must reasonably be able to do it. If you do not know what the spell is or where its caster stands, you cannot.
 
 > [!warning] Gap M21: cost of opposing
-> No AP cost is listed, although it replaces reactions that have one.
+> No AP cost is listed, although this replaces reactions that have one.
 
 ## Concentration
 
 You can concentrate on **any number of spells at once**. At the start of your turn, pay spell points equal to each spell's level to keep it going. No action is needed. If you cannot or will not pay, the spell ends.
 
+You can drop any spell as a free action on your turn. You do not pay its upkeep that turn.
+
+> [!warning] Conflict C14: upkeep
+> Some spells print their own upkeep (Shifting Step: 1 point per turn) or a long concentration time (Scrying Eye: up to 1 hour). Under the general rule, the long ones cost far more points than any caster has. Decide whether upkeep applies outside combat.
+
 ### Being wounded
 
-Roll Focus + spellcasting attribute for each spell you are sustaining. Check once per spell for each wounding instance, not for each wound.
+Roll Focus + spellcasting attribute for each spell you are sustaining. Check once per spell for each time you are wounded, not for each wound.
 
 | You take | DC | Successes needed |
 |---|---|---|
@@ -706,18 +880,30 @@ On a failure, that spell ends. Anything that helps or hurts your focus can chang
 
 ### Losing concentration at once
 
-Concentration ends with no check if you fall unconscious, are fully paralyzed, lose control of your actions, or can no longer think clearly. Being knocked prone, pushed, frightened or distracted does not end it, unless you are also wounded.
+Concentration ends with no check if you fall unconscious, are fully paralyzed, lose control of your actions, or can no longer think clearly. Being knocked prone, pushed, frightened, or distracted does not end it, unless you are also wounded.
 
-### Letting go
+## Learning a spell
 
-You can drop any spell as a free action on your turn. You do not pay its upkeep that turn.
+You need the right skill tree point for that spell's level and class. When you find a scroll or inscription, make an Arcana check:
 
-> [!warning] Conflict C14: upkeep
-> Some spells print their own upkeep (Shifting Step: 1 point per turn) or a long concentration time (Scrying Eye: up to 1 hour). With the general rule, the long ones cost far more points than any caster has. Decide whether upkeep applies outside combat.
+- **DC:** 6 + the spell's level
+- **Successes needed:** the spell's level squared
+- **Time:** 1 hour per attempt
+
+> [!warning] Conflict C13: impossible to learn
+> The core rules now cap every DC at 10, so spells of level 4 and up all use DC 10. A level 4 spell then needs 16 successes, and a level 5 spell needs 25, with an average of about 0.1 for each die. The rules do not say whether successes carry over between attempts.
+
+> [!todo] Flavor: the scroll
+> A few lines on what studying an unknown spell looks and feels like.
 
 ---
 
-# 10. Creature Types and Weapon Materials
+# Part Five: The Hunt
+
+> [!todo] Flavor: reading the tracks
+> Hunters work out what they are facing from the signs it left behind, then prepare. This links the creature types to the materials and oils that follow.
+
+# 10. Creatures and Weapon Materials
 
 The right preparation before a hunt is half the battle. Every creature belongs to one of fourteen types, and each type has its own weaknesses.
 
@@ -737,6 +923,12 @@ The right preparation before a hunt is half the battle. Every creature belongs t
 | **Chimeras** | Unnatural fusions created by twisted Source manipulation and alchemical experiments. | None | Chimera Oil |
 | **Aberrants** | Void-touched horrors, reality-benders, and entities warped by Source corruption. | Red Meteorite | Aberrant Oil |
 | **Shamblers** | Fungal colonies, moss-walkers, and ambulatory plant networks. | None | Shambler Oil |
+
+> [!warning] Gap M23: creatures
+> There are no stat blocks and no guidance for building or balancing enemies.
+
+> [!todo] To write: three sample creatures
+> One weak, one standard, and one dangerous creature, each with a description, a stat block, and a note on how it fights. The domain stat blocks in the campaign notes are a good model.
 
 ## Weapon materials
 
@@ -765,20 +957,21 @@ Insectoids, Chimeras, and Shamblers have no material advantage. They require oil
 > [!warning] Gap M22: what "+2 damage" means
 > Materials, oils and poisons all add "damage". It is never said whether that means extra **dice** in the damage pool or automatic **successes**. An automatic success is worth twice as much, and two of them are a deep wound.
 
-> [!info] From the drafts
+> [!question] Question: unique materials
 > The campaign notes also contain unique materials, **Bones of Jormungandr** and **Beast Metal**. They are campaign rewards with long rules of their own and are left out of the core book.
 
 > [!warning] Gap M23: creatures
 > There are no stat blocks and no guidance for building or balancing enemies.
 
----
+# 11. Oils and Poisons
 
-# 11. Crafting: Oils and Poisons
-
-Oils are for monsters. Poisons are for mortals. Both are applied to weapons, and both need the listed components, time, and a successful crafting check. The DC column shows the DC, then the successes needed.
+Oils are for monsters. Poisons are for mortals. Both are applied to weapons, and both need the listed components, time, and a successful crafting check. The DC column shows the DC, followed by the successes needed.
 
 > [!warning] Gap M24: the crafting check
-> The roll is not named. Attribute + Art of Tools (with the matching kit) is the natural choice. Failure, batch size, and the time needed to apply a coating are also unwritten.
+> The roll is not named. Attribute + Art of Tools, with the matching kit, is the natural choice. Failure, batch size, and the time needed to apply a coating are also unwritten.
+
+> [!todo] Example: brewing Beast Oil
+> One complete craft from start to finish: gathering, the roll, applying the oil, and the first attack with it.
 
 ## Oil components
 
@@ -787,7 +980,7 @@ Oils are for monsters. Poisons are for mortals. Both are applied to weapons, and
   - **Cursed Salt**: blessed salt infused with protective wards
   - **Wraith Dust**: ethereal residue from spectral encounters
   - **Dragon Marrow**: rare extract from draconid bone
-- **Stabilisers**
+- **Stabilizers**
   - **Refined Oil**: weapon coating base
   - **Distilled Spirits**: alcohol preservative
   - **Crushed Meteorite**: meteoric iron powder
@@ -967,88 +1160,12 @@ These come from class features but are listed with the crafting rules on the web
 | **Poison Expertise** | +1 success when crafting any oil | +1 success when crafting any poison |
 | **Venom Mastery** | Oils last 1 additional application on weapons | Poisons last 1 additional application on weapons |
 
----
+# Appendix A: Spells
 
-# 12. Money
-
-> [!info] From the drafts
-> Solace uses **Solari coins**, a gold-silver alloy usually counted by weight.
->
-> | Coin | Worth |
-> |---|---|
-> | **Sun** | 10 |
-> | **Crescent** | 1 |
-> | **Shard** | 1/100 |
->
-> One crescent matches the "gp" used in the price lists.
-
-> [!warning] Gap M27: prices
-> There are no prices for weapons, armor, tools, or services, and no starting money.
-
----
-
-# 13. Conditions
-
-> [!warning] Gap M28: conditions
-> The rules use many conditions and define almost none. This table collects what can be proven from the text. Everything marked "not defined" needs a rule.
-
-| Condition | What the rules say |
-|---|---|
-| **Blinded** | Not defined |
-| **Confused** | Not defined |
-| **Deafened** | Not defined |
-| **Distracted** | Caused by flanking. Opens you to abilities that need a distracted target. No effect of its own is given. |
-| **Exhausted** | Not defined. Used both as levels and as a single state. |
-| **Frightened** | Does not end concentration by itself. Otherwise not defined. |
-| **Frozen** | Movement 0, no reactions, +2 DC on all actions until you pass Fortitude + Toughness at the end of your turn (Cone of Cold). |
-| **Hidden / Invisible** | Not defined |
-| **Paralyzed** | Cannot move, speak or act (Soul Fetter). Successes against you are not halved: each is a deep wound. Ends concentration. |
-| **Petrified** | Turned to stone. Aware, but cannot move, act or be killed (Petrify). |
-| **Poisoned** | Not defined |
-| **Prone** | Standing up costs an action in encumbersome armor. Otherwise not defined. |
-| **Restrained** | Cannot Block, Brace or Strengthen Psyche. Otherwise not defined. |
-| **Stunned** | Not defined |
-| **Unaware** | Cannot Brace or Strengthen Psyche. Can be attacked as a free action. |
-| **Unconscious** | Successes against you are not halved. Ends concentration. |
-
----
-
-# 14. Quick Reference
-
-**The roll:** attribute + skill or art in d10s. Each die at or above the DC (usually 6) is a success.
-
-**Your turn:** 1 action (1 AP), 1 half action (0.5 AP), 1 interact.
-
-| Do this | AP |
-|---|---|
-| Move | 0.5 |
-| Slight attack | 0.5 |
-| Aim | 0.5 |
-| Normal attack | 1 |
-| Feint | 1 |
-| Heavy or Precision attack | 1.5 |
-| Defensive Stance | All |
-| Opportunity attack (reaction) | 0.5 |
-| Dodge, Block or Strengthen Psyche (reaction) | 0.5 |
-| Brace (reaction) | 0 |
-| Riposte (reaction) | 1 |
-
-**Weapon attack:** to hit → Block or Dodge → damage (successes + weapon dice) → Brace → armor → wounds.
-
-**Damage spell:** cast each component → roll damage → Brace, Strengthen Psyche, Dodge or Block → wounds.
-
-**Wounds:** 2 successes = 1 deep. An odd success = 1 shallow. Paralyzed or unconscious: every success = 1 deep.
-
-**Deep wound:** roll on the table and start a countdown of Fortitude turns.
-
----
-
-# 15. Appendix: Spells
-
-All 153 spells from the website, by school and level. **Successes** is the number needed for each component.
+All 153 spells, by school and level. The number after each component is the **successes needed**.
 
 > [!warning] Conflict C18: level 9 spells
-> The website contains nine level 9 spells but hides them with a level cap of 8. They are included here and marked. Decide whether they belong in the printed book.
+> The website hides the nine level 9 spells behind a level cap of 8. They are included here. Decide whether they belong in the printed book.
 
 ## Kinetics
 
@@ -1065,7 +1182,7 @@ All 153 spells from the website, by school and level. **Successes** is the numbe
 | Somatic | Half action | 2 |
 | Material | Half action | 2 |
 
-You launch a projectile weighing up to 5 kg up to 15 meters. Roll dice equal to your spell attack, spell damage is 3d10 bludgeoning.
+You launch a projectile weighing up to 5 kg over a distance of up to 15 meters. Roll dice equal to your spell attack. The spell deals 3d10 bludgeoning damage.
 
 **Upcast:** Every 2 spell points: weight limit +5 kg, damage +2d10, Somatic casting time +half action.
 
@@ -1129,7 +1246,7 @@ You extend a persistent telekinetic presence: not a force of violence but a hand
 |---|---|---|
 | Somatic | Reaction (half action cost) | 2 |
 
-You catch an incoming motion: an arrow, a falling object, a shove, and deflect part of its path through controlled tension redirection. You reduce successes rolled on 5 dice.
+You catch an incoming motion (an arrow, a falling object, a shove) and deflect part of its path through controlled tension redirection. Roll 5 dice and reduce the incoming successes by the successes you roll.
 
 **Upcast:** Each additional spell point adds one die to the reduction pool.
 
@@ -1144,13 +1261,13 @@ You catch an incoming motion: an arrow, a falling object, a shove, and deflect p
 | Somatic | Action | 5 |
 | Material | Half action | 4 |
 
-You seize the kinetic thread of a moving creature and hold it. Target's movement drops to 0 and they cannot take reactions. On their turn as an action or as a reaction(cost 1 action)they may make a threshold save (Strength + Athletics or Fortitude toughness) to break free: on failure they remain held; on success they are flung 3m in their last direction of travel. You may release as a free action, launching the target up to 10m in any direction and dealing bludgeoning damage equal to successes on 4d10 on impact.
+You seize the kinetic thread of a moving creature and hold it. The target's movement drops to 0 and they cannot take reactions. On their turn as an action, or as a reaction (costing 1 action), they may make a threshold save (Strength + Athletics or Fortitude + Toughness) to break free. On a failure, they remain held. On a success, they are flung 3m in their last direction of travel. You may release as a free action, launching the target up to 10m in any direction and dealing bludgeoning damage equal to successes on 4d10 on impact.
 
 **Upcast:** Every 2 spell points: target one additional creature. Each adds an action to Somatic.
 
 #### Ritual of Safe Passage
 
-**Cost:** 5 pts · **Range:** Self and up to 6 companions · **Duration:** 8 hours(no concentration)
+**Cost:** 5 pts · **Range:** Self and up to 6 companions · **Duration:** 8 hours (no concentration)
 
 | Component | Time | Successes |
 |---|---|---|
@@ -1158,7 +1275,7 @@ You seize the kinetic thread of a moving creature and hold it. Target's movement
 | Verbal | 4 Actions | 4 |
 | Material | 2 Actions | 3 |
 
-A lengthy ritual performed before a journey across dangerous terrain. Over the casting period you attune the kinetic strings of your group to the terrain ahead, creating a persistent field of subtle correction. For the duration: the group cannot be surprised by terrain hazards (rockslides, collapsing floors, unstable ice); fall damage for any member is halved; Athletics and Acrobatics rolls made to traverse difficult terrain have DC reduced by 2; and the group moves through natural difficult terrain at full speed.
+A lengthy ritual performed before a journey across dangerous terrain. Over the casting period you attune the kinetic strings of your group to the terrain ahead, creating a persistent field of subtle correction. For the duration: the group cannot be surprised by terrain hazards (rockslides, collapsing floors, unstable ice); fall damage for any member is halved; Athletics and Acrobatics rolls made to traverse difficult terrain have their DC reduced by 2; and the group moves through natural difficult terrain at full speed.
 
 **Upcast:** Cannot be upcast.
 
@@ -1187,7 +1304,7 @@ You release a violent pulse of kinetic force outward from your body. Every creat
 | Verbal | Action | 5 |
 | Material | Half action | 4 |
 
-You designate a 5m radius point and invert the kinetic strings around it, creating crushing gravitational pull. Creatures within 15m make a threshold save (Strength + Athletics) each turn or be pulled 5m toward the centre. Creatures within 5m have movement halved and take 6d10 wound successes of force damage each turn. Structures take double wounds.
+You designate a 5m radius point and invert the kinetic strings around it, creating crushing gravitational pull. Creatures within 15m must make a threshold save (Strength + Athletics) each turn or be pulled 5m toward the center. Creatures within 5m have movement halved and take 6d10 wound successes of force damage each turn. Structures take double wounds.
 
 **Upcast:** Every 3 spell points: pull range +5m or damage +2d10.
 
@@ -1245,7 +1362,7 @@ You invert gravitational strings within a 15m radius sphere. Everything within b
 | Verbal | Action | 7 |
 | Material | Action | 6 |
 
-You seize the kinetic strings of everything within a 20m radius sphere and hold them perfectly still. Time does not stop, breath continues, hearts beat, minds race, but nothing can move. Every creature within the sphere is frozen in place and cannot take any action requiring physical movement. Spells with only Vocal components may still be cast. This is a threshold save (Strength + Athletics): creatures may attempt to break free as a reaction(1 action cost). You may exclude up to 4 creatures when you cast.
+You seize the kinetic strings of everything within a 20m radius sphere and hold them perfectly still. Time does not stop: breath continues, hearts beat, and minds race, but nothing can move. Every creature within the sphere is frozen in place and cannot take any action requiring physical movement. Spells with only Verbal components may still be cast. This is a threshold save (Strength + Athletics): creatures may attempt to break free as a reaction (1 action cost). You may exclude up to 4 creatures when you cast.
 
 **Upcast:** Cannot be upcast.
 
@@ -1261,7 +1378,7 @@ You seize the kinetic strings of everything within a 20m radius sphere and hold 
 | Verbal | Action | 7 |
 | Material | Action | 7 |
 
-You create a point of absolute gravitational hunger at a location you can see. The effect begins 2 rounds after casting. Once active: all creatures within 40m make a threshold save (Strength + Athletics) at the start of each turn or be pulled 10m toward the centre. Within 10m, movement is impossible and creatures take 10d10 wound successes per turn. Structures within 20m begin collapsing inward. At the start of your third concentration round you may release it, the compressed strings explode outward and every creature within 60m takes 22d10 wound successes. After releasing you cannot cast Kinetics spells until a long rest.
+You create a point of absolute gravitational hunger at a location you can see. The effect begins 2 rounds after casting. Once active: all creatures within 40m must make a threshold save (Strength + Athletics) at the start of each turn or be pulled 10m toward the center. Within 10m, movement is impossible and creatures take 10d10 wound successes per turn. Structures within 20m begin collapsing inward. At the start of your third concentration round you may release it: the compressed strings explode outward, and every creature within 60m takes 22d10 wound successes. After releasing you cannot cast Kinetics spells until a long rest.
 
 **Upcast:** Cannot be upcast.
 
@@ -1281,7 +1398,7 @@ You accelerate an object of up to 2 tonnes from height directly above the target
 
 **Upcast:** Cannot be upcast.
 
-### Kinetics, level 9 (hidden on the website)
+### Kinetics, level 9
 
 #### Separation
 
@@ -1293,7 +1410,7 @@ You accelerate an object of up to 2 tonnes from height directly above the target
 | Verbal | 2 Actions | 10 |
 | Material | Action | 9 |
 
-You place both hands on a target and unravel every bond holding it together simultaneously. This is a threshold save (Fortitude + Toughness), needing 6 successes. On failure: the creature dies instantly and cannot be resurrected by any spell below level 9. On success: they take 32d10 wound successes and are thrown 20m away. Against non-living matter of any size, Separation simply works: walls dissolve, locks cease to exist, fortifications crumble. Casting this spell ages the caster visibly. Cannot be cast more than once per year.
+You place both hands on a target and unravel every bond holding it together simultaneously. This is a threshold save (Fortitude + Toughness), needing 6 successes. On a failure, the creature dies instantly and cannot be resurrected by any spell below level 9. On a success, they take 32d10 wound successes and are thrown 20m away. Against non-living matter of any size, Separation simply works: walls dissolve, locks cease to exist, fortifications crumble. Casting this spell ages the caster visibly. Cannot be cast more than once per year.
 
 **Upcast:** Cannot be upcast.
 
@@ -1323,7 +1440,7 @@ You unleash a blinding burst of light in a 5m radius around you. This is a thres
 |---|---|---|
 | Verbal | Free action | 1 |
 
-You touch an object and infuse it with a mote of captured photons it sheds steady light in a 10m radius for 1 hour without needing your attention. The light is cool, clean, and does not flicker. It can be any colour you choose. Touching the object again extinguishes it early. Multiple objects can be lit simultaneously. This costs no spell points and counts as a free action: it is the most basic expression of Luministry.
+You touch an object and infuse it with a mote of captured photons. It sheds steady light in a 10m radius for 1 hour without needing your attention. The light is cool, clean, and does not flicker. It can be any color you choose. Touching the object again extinguishes it early. Multiple objects can be lit simultaneously. This costs no spell points and counts as a free action: it is the most basic expression of Luministry.
 
 **Upcast:** Cannot be upcast.
 
@@ -1408,7 +1525,7 @@ You focus three seconds of casting time into a single point of pure high-energy 
 | Verbal | 4 Actions | 4 |
 | Material | 3 Actions | 4 |
 
-A lengthy ritual version of Phantom Image that requires no ongoing concentration. The illusion you construct: visual, auditory, thermal, and olfactory: is anchored in place permanently and plays on a loop you script at casting. You may give it up to 3 scripted responses to physical interaction (a door that appears to open when touched, a guard that seems to turn its head when approached). Physical contact combined with a successful Perception check reveals the illusion but does not dispel it. The illusion persists until a Metametrics Counterspell or Spellbreaker of level 3 or higher unmakes it.
+A lengthy ritual version of Phantom Image that requires no ongoing concentration. The illusion you construct (visual, auditory, thermal, and olfactory) is anchored in place permanently and plays on a loop you script at casting. You may give it up to 3 scripted responses to physical interaction (a door that appears to open when touched, a guard that seems to turn its head when approached). Physical contact combined with a successful Perception check reveals the illusion but does not dispel it. The illusion persists until a Metametrics Counterspell or Spellbreaker of level 3 or higher unmakes it.
 
 **Upcast:** Cannot be upcast.
 
@@ -1422,7 +1539,7 @@ A lengthy ritual version of Phantom Image that requires no ongoing concentration
 | Verbal | Action | 4 |
 | Material | Half action | 3 |
 
-You construct a fully three-dimensional illusion within a 10m cube: includes sound, smell, and temperature. Creatures that physically interact with the illusion may attempt a threshold save (Wits + Perception) to see through it entirely. Move it 10m per turn and alter sounds as a free action while concentrating.
+You construct a fully three-dimensional illusion within a 10m cube, including sound, smell, and temperature. Creatures that physically interact with the illusion may attempt a threshold save (Wits + Perception) to see through it entirely. Move it 10m per turn and alter sounds as a free action while concentrating.
 
 **Upcast:** Every 2 spell points: illusion gains scripted responses to interaction without requiring concentration to direct.
 
@@ -1435,7 +1552,7 @@ You construct a fully three-dimensional illusion within a 10m cube: includes sou
 | Somatic | Action | 5 |
 | Verbal | Half action | 4 |
 
-UV compressed into a branching arc that leaps between targets. Primary target takes 8d10 wound successes. The arc then leaps to up to 2 additional targets within 10m of the first taking 6d10 wound successes each.
+You compress UV into a branching arc that leaps between targets. The primary target takes 8d10 wound successes. The arc then leaps to up to 2 additional targets within 10m of the first, which take 6d10 wound successes each.
 
 **Upcast:** Every 2 spell points: arc leaps to one additional target. Each additional leap adds a half action to Somatic.
 
@@ -1459,13 +1576,13 @@ You blot out all light within a 20m radius sphere: actively consuming it. No lig
 
 #### Revelation
 
-**Cost:** 8 pts · **Range:** 30m radius · **Duration:** Instantaneous
+**Cost:** 8 pts · **Range:** 30m radius · **Duration:** Instant
 
 | Component | Time | Successes |
 |---|---|---|
 | Somatic | Action | 6 |
 
-You collapse all magical illusions, concealments, invisibilities, and disguises of level 4 or below, within 30m simultaneously. All such features are dropped for 1 round. Every creature in the area also sees the Source strings of every other creature for that round, allowing spellcasters to identify every active concentration effect and magical condition on any creature present.
+You collapse all magical illusions, concealments, invisibilities, and disguises of level 4 or below within 30m simultaneously. All such features are dropped for 1 round. Every creature in the area also sees the Source strings of every other creature for that round, allowing spellcasters to identify every active concentration effect and magical condition on any creature present.
 
 **Upcast:** Cannot be upcast.
 
@@ -1478,7 +1595,7 @@ You collapse all magical illusions, concealments, invisibilities, and disguises 
 | Somatic | Action | 6 |
 | Material | Action | 5 |
 
-You bend every photon around yourself so completely that you become undetectable to every sense that relies on any form of radiation: including darkvision, magical sight, and detection auras. You cast no shadow and have no heat signature. Tremorsense still detects movement. While active you cannot attack or cast spells without breaking concentration, but you may move freely and observe. If you do attack or cast, the veil collapses at the end of your turn.
+You bend every photon around yourself so completely that you become undetectable to every sense that relies on any form of radiation, including darkvision, magical sight, and detection auras. You cast no shadow and have no heat signature. Tremorsense still detects movement. While active you cannot attack or cast spells without breaking concentration, but you may move freely and observe. If you do attack or cast, the veil collapses at the end of your turn.
 
 **Upcast:** Every 3 pts: extend to one additional touched creature.
 
@@ -1508,7 +1625,7 @@ You suspend a stable miniature star 200m overhead, visible for 5 km and illumina
 | Verbal | Action | 7 |
 | Material | Action | 6 |
 
-You become a vessel for unfiltered stellar radiation. You shed blinding light in a 30m radius. Any creature starting its turn within 15m takes 8d10 wound successes from radiation with no reduction possible. Any creature looking directly at you makes a threshold save (Fortitude + Toughness) or be permanently blinded until magically treated. Your own attacks deal an additional 5d10 wound successes as radiant energy. When the spell ends you are blinded for 1 hour.
+You become a vessel for unfiltered stellar radiation. You shed blinding light in a 30m radius. Any creature starting its turn within 15m takes 8d10 wound successes from radiation with no reduction possible. Any creature looking directly at you must make a threshold save (Fortitude + Toughness) or be permanently blinded until magically treated. Your own attacks deal an additional 5d10 wound successes as radiant energy. When the spell ends you are blinded for 1 hour.
 
 **Upcast:** Cannot be upcast.
 
@@ -1544,7 +1661,7 @@ You unleash a wave of light so total and so perfectly wrong that it severs the c
 
 **Upcast:** Cannot be upcast.
 
-### Luministry, level 9 (hidden on the website)
+### Luministry, level 9
 
 #### Sol Invictus
 
@@ -1575,9 +1692,9 @@ You anchor a second sun in the sky above the target region. It burns for 1d10 ye
 | Verbal | Half action | 2 |
 | Material | Action + Half action | 4 |
 
-Rust and flesh-covered chains rush from the ground to grasp a target. The creature must spend an action attempting escape: needing successes equal to your spellcasting threshold: or remain restrained.
+Rust and flesh-covered chains rush from the ground to grasp a target. The creature must spend an action attempting to escape, needing successes equal to your spellcasting threshold, or remain restrained.
 
-**Upcast:** Every 2 points: bind an additional creature or add another escape action requirement. Material +action per 2 points.
+**Upcast:** Every 2 points: bind an additional creature or add another escape action requirement. Material casting time +action per 2 points.
 
 #### Speak with Dead
 
@@ -1601,24 +1718,24 @@ You reach into the spiritual residue still clinging to a corpse and coax it into
 | Somatic | Half action | 2 |
 | Material | Half action | 2 |
 
-You collapse the fragile bonds in a small patch of organic material on touch, causing rapid decay. Spend at least 1 spell point. Roll 4d10, take wounds equal to successes
+You collapse the fragile bonds in a small patch of organic material on touch, causing rapid decay. Spend at least 1 spell point. Roll 4d10. The target takes wounds equal to the successes.
 
-**Upcast:** Every 2 points beyond the first: Somatic +half action +2d10.
+**Upcast:** Every 2 points beyond the first: Somatic +half action, damage +2d10.
 
 ### Thanaturgy, level 2
 
 #### Animate Remains
 
-**Cost:** 4 pts · **Range:** Touch · **Duration:** concentration up to an 1 hour
+**Cost:** 4 pts · **Range:** Touch · **Duration:** Concentration, up to 1 hour
 
 | Component | Time | Successes |
 |---|---|---|
 | Somatic | Action | 4 |
 | Material | Action | 4 |
 
-You tap into the spiritual residue of a deceased creature, animating its corpse as an undead servant. Stats/2, no proficiencies, acts on your turn with 1 action. The degree of tasks it can accomplish is dependent on the attributes it has.
+You tap into the spiritual residue of a deceased creature, animating its corpse as an undead servant. It has stats/2 and no proficiencies, and acts on your turn with 1 action. The tasks it can accomplish depend on its attributes.
 
-**Upcast:** Every 2 points: add +1 to all attributes and +1 to 1 point of proficiency of your choice.
+**Upcast:** Every 2 points: add +1 to all attributes, and +1 to 1 proficiency of your choice.
 
 #### Death Ward
 
@@ -1630,7 +1747,7 @@ You tap into the spiritual residue of a deceased creature, animating its corpse 
 | Verbal | 3 Actions | 3 |
 | Material | 2 Actions | 3 |
 
-You inscribe a ward into a willing creature's vital strings that activates only at the moment of death. If the warded creature would die while the ward is active, it immediately triggers: they fall to unconscious as if they took only shallow wounds instead, the death blow is nullified, and the ward is consumed. This can only prevent death once. The ward protects creatures from falling to death saves and immediately stabilises them. Creatures under this ward feel slightly colder to the touch and can sense the ward as a faint pressure behind the sternum. It does not bring you back up. It stabilises your deep wounds when you fall unconscious, so you do not bleed out.
+You inscribe a ward into a willing creature's vital strings that activates only at the moment of death. If the warded creature would die while the ward is active, it immediately triggers: they fall unconscious as if they had taken only shallow wounds, the death blow is nullified, and the ward is consumed. This can only prevent death once. The ward protects creatures from falling to death saves and immediately stabilizes them. Creatures under this ward feel slightly colder to the touch and can sense the ward as a faint pressure behind the sternum. It does not bring you back up. It stabilizes your deep wounds when you fall unconscious, so you do not bleed out.
 
 **Upcast:** Every 2 pts: affect one additional creature.
 
@@ -1658,9 +1775,9 @@ You accelerate the natural decay of organic matter: not living tissue, but dead 
 | Somatic | Action | 4 |
 | Material | Action | 5 |
 
-Animate up to three corpses simultaneously as independent undead servants. Each acts on your initiative count: issue standing orders as a free action each turn. Stats/2, no proficiencies, 1 action/turn. Collapse when the duration ends or you are incapacitated.
+Animate up to three corpses simultaneously as independent undead servants. Each acts on your initiative count. You can issue standing orders as a free action each turn. They have stats/2, no proficiencies, and 1 action per turn. They collapse when the duration ends or you are incapacitated.
 
-**Upcast:** Every 3 pts: +2 corpse, + half action to material.
+**Upcast:** Every 3 pts: +2 corpses, Material +half action.
 
 #### Ritual of Passage
 
@@ -1672,7 +1789,7 @@ Animate up to three corpses simultaneously as independent undead servants. Each 
 | Material | 5 Actions | 4 |
 | Somatic | 3 Actions | 3 |
 
-You perform the last rites for a dead creature, properly severing their remaining vital strings and guiding the spiritual residue to dissolution. After this ritual: the creature cannot be animated as undead by any means; Speak with Dead cast on them will receive no answer; they will not become a ghost, revenant, or haunt; and any curse or compulsion keeping their spirit earthbound is broken. For undead that have already risen, performing this ritual at the location they are bound to forces a threshold save (Resolve + Focus): on failure they are immediately destroyed as their spiritual anchor is removed.
+You perform the last rites for a dead creature, properly severing their remaining vital strings and guiding the spiritual residue to dissolution. After this ritual: the creature cannot be animated as undead by any means; Speak with Dead cast on them will receive no answer; they will not become a ghost, revenant, or haunt; and any curse or compulsion keeping their spirit earthbound is broken. For undead that have already risen, performing this ritual at the location they are bound to forces a threshold save (Resolve + Focus). On a failure, they are immediately destroyed as their spiritual anchor is removed.
 
 **Upcast:** Cannot be upcast.
 
@@ -1685,7 +1802,7 @@ You perform the last rites for a dead creature, properly severing their remainin
 | Somatic | Action | 5 |
 | Verbal | Half action | 4 |
 
-You collapse the vital strings within a living creature, accelerating the decay present in all flesh. The spell deals 5d10 wound successes. Any creature that rolls fewer than 3 successes on their reaction roll also suffers the Wither curse: until healed or long rest, any shallow wounds they receive count as deep wounds instead.
+You collapse the vital strings within a living creature, accelerating the decay present in all flesh. The spell deals 5d10 wound successes. Any creature that rolls fewer than 3 successes on their reaction roll also suffers the Wither curse: until they are healed or take a long rest, any shallow wounds they receive count as deep wounds instead.
 
 **Upcast:** Every 2 spell points: +1d10 initial damage.
 
@@ -1701,7 +1818,7 @@ You collapse the vital strings within a living creature, accelerating the decay 
 | Verbal | Action | 5 |
 | Material | Half action | 5 |
 
-You reach into the vital thread connecting a creature to its life force and clench. This is a threshold save (Resolve + Toughness): on failure the target is paralysed and cannot move, speak, or act. They repeat the threshold save each turn to break free. While fettered, you may spend your action to deal 3d10 necrotic wound successes to the paralysed target: no save to reduce the damage. Creatures who die while fettered cannot be resurrected for 1 hour.
+You reach into the vital thread connecting a creature to its life force and clench. This is a threshold save (Resolve + Toughness). On a failure, the target is paralyzed and cannot move, speak, or act. They repeat the threshold save each turn to break free. While fettered, you may spend your action to deal 3d10 necrotic wound successes to the paralyzed target: no save to reduce the damage. Creatures who die while fettered cannot be resurrected for 1 hour.
 
 **Upcast:** Every 2 pts: +1 additional target, each adding an action to both Somatic and Verbal.
 
@@ -1760,7 +1877,7 @@ Every corpse, bone fragment, and skeletal remain within 50m rises simultaneously
 | Material | 2 Actions | 8 |
 | Somatic | Action | 6 |
 
-You recite the Descent Rite over a 30m radius area. Every living creature within makes a threshold save (Resolve + Focus): on failure they are subjected to the Seven Gates. At the start of each of their turns they lose one of the following in order: their reaction, their half action, their action, their movement, their ability to speak, their ability to perceive beyond 2m, and finally their consciousness. Each loss is permanent until they leave the area and rest for 1 hour. Creatures may repeat the threshold save each turn to resist the next gate. You and designated creatures are immune.
+You recite the Descent Rite over a 30m radius area. Every living creature within makes a threshold save (Resolve + Focus). On a failure, they are subjected to the Seven Gates. At the start of each of their turns they lose one of the following in order: their reaction, their half action, their action, their movement, their ability to speak, their ability to perceive beyond 2m, and finally their consciousness. Each loss is permanent until they leave the area and rest for 1 hour. Creatures may repeat the threshold save each turn to resist the next gate. You and designated creatures are immune.
 
 **Upcast:** Cannot be upcast.
 
@@ -1776,7 +1893,7 @@ You recite the Descent Rite over a 30m radius area. Every living creature within
 | Verbal | Action | 8 |
 | Material | Action | 7 |
 
-You target a single creature you can see. This is a threshold save (Fortitude + Toughness), needing 5 successes. On failure: they die instantly and painlessly: their vital strings simply extinguished. On success: they take 22d10 wound successes and are stunned until the end of their next turn. Against creatures that are immortal or divine by nature, the spell instead deals 22d10 wound successes regardless of the save outcome.
+You target a single creature you can see. This is a threshold save (Fortitude + Toughness), needing 5 successes. On a failure, they die instantly and painlessly: their vital strings simply extinguished. On a success, they take 22d10 wound successes and are stunned until the end of their next turn. Against creatures that are immortal or divine by nature, the spell instead deals 22d10 wound successes regardless of the save outcome.
 
 **Upcast:** Cannot be upcast.
 
@@ -1792,11 +1909,11 @@ You target a single creature you can see. This is a threshold save (Fortitude + 
 | Verbal | 2 Actions | 9 |
 | Material | 2 Actions | 8 |
 
-A wave of necromantic dissolution spreads from your position outward at 100m per round for 5 rounds, then holds for the remaining duration. Every living creature within takes 10d10 wound successes each round. Every creature that dies within the area immediately rises as an undead servant under your control at full stats. You can control a number equal to twice your spellcasting level. The wave is visible as a grey luminescence at its boundary. Fuelling this wave requires you to sacrifice a creature of significant power as a material component before casting.
+A wave of necromantic dissolution spreads from your position outward at 100m per round for 5 rounds, then holds for the remaining duration. Every living creature within takes 10d10 wound successes each round. Every creature that dies within the area immediately rises as an undead servant under your control at full stats. You can control a number equal to twice your spellcasting level. The wave is visible as a gray luminescence at its boundary. Fueling this wave requires you to sacrifice a creature of significant power as a material component before casting.
 
 **Upcast:** Cannot be upcast.
 
-### Thanaturgy, level 9 (hidden on the website)
+### Thanaturgy, level 9
 
 #### Entropy
 
@@ -1808,7 +1925,7 @@ A wave of necromantic dissolution spreads from your position outward at 100m per
 | Verbal | 3 Actions | 11 |
 | Material | 2 Actions | 10 |
 
-You introduce absolute thermodynamic dissolution into a target's vital or structural strings. This is a threshold save (Fortitude + Toughness), needing 5 successes. On failure the creature begins unravelling at the cellular level: every long rest they make another threshold save at DC 10. On failure their maximum deep wounds decrease by 1 permanently. When this reaches 0 they die and cannot be resurrected. On success the process slows but does not stop. No spell below level 9 can reverse Entropy. On a structure (a fortress, a ship, a monument), Entropy causes it to crumble over 1d6 weeks. Casting Entropy permanently reduces the caster's own maximum deep wounds by 1.
+You introduce absolute thermodynamic dissolution into a target's vital or structural strings. This is a threshold save (Fortitude + Toughness), needing 5 successes. On a failure, the creature begins unraveling at the cellular level: every long rest they make another threshold save at DC 10. On a failure, their maximum deep wounds decrease by 1 permanently. When this reaches 0 they die and cannot be resurrected. On a success, the process slows but does not stop. No spell below level 9 can reverse Entropy. On a structure (a fortress, a ship, a monument), Entropy causes it to crumble over 1d6 weeks. Casting Entropy permanently reduces the caster's own maximum deep wounds by 1.
 
 **Upcast:** Cannot be upcast.
 
@@ -1827,7 +1944,7 @@ You introduce absolute thermodynamic dissolution into a target's vital or struct
 | Verbal | 3 Actions | 2 |
 | Material | 2 Actions | 2 |
 
-You touch a willing small animal: a bird, a rat, a cat, and whisper a message of up to 1 minute in length along with a description of a recipient and a destination. The animal becomes a reliable messenger, travelling by the most direct safe route it can navigate. Upon reaching a creature matching your description it will approach them, wait to be acknowledged, and play back your message as a whispered mimicry. The animal behaves normally along the way: it will avoid danger, rest, and eat. It cannot pass through magically sealed areas. If the animal dies in transit the message is lost.
+You touch a willing small animal (a bird, a rat, a cat) and whisper a message of up to 1 minute in length along with a description of a recipient and a destination. The animal becomes a reliable messenger, traveling by the most direct safe route it can navigate. Upon reaching a creature matching your description it will approach them, wait to be acknowledged, and play back your message as a whispered mimicry. The animal behaves normally along the way: it will avoid danger, rest, and eat. It cannot pass through magically sealed areas. If the animal dies in transit the message is lost.
 
 **Upcast:** Every 2 pts: the animal moves at twice its natural speed, or the message duration doubles.
 
@@ -1853,7 +1970,7 @@ You extend a thread of life connection to a nearby animal. It becomes aware of y
 | Verbal | 3 Actions | 2 |
 | Material | 2 Actions | 2 |
 
-You coax the vital strings of organic matter to expel anything hostile to life: poison, disease spores, rot, parasites, contamination. Up to 1 cubic meter of food or water per casting is rendered completely safe to consume. Works on food that has begun to spoil but not fully rotted. Works on water tainted by most mundane sources. Does not remove magical curses from food or alchemical poisons applied with intent: only naturally occurring or accidental contamination. A staple of healers, travellers, and anyone moving through blighted land.
+You coax the vital strings of organic matter to expel anything hostile to life: poison, disease spores, rot, parasites, contamination. Up to 1 cubic meter of food or water per casting is rendered completely safe to consume. Works on food that has begun to spoil but not fully rotted. Works on water tainted by most mundane sources. Does not remove magical curses from food or alchemical poisons applied with intent: only naturally occurring or accidental contamination. A staple of healers, travelers, and anyone moving through blighted land.
 
 **Upcast:** Every 2 pts: volume +1 cubic meter or remove one specific magical contamination per additional 3 pts.
 
@@ -1895,7 +2012,7 @@ You sit and open your awareness into the living network of the surrounding ecosy
 | Material | Action | 4 |
 | Verbal | Half action | 3 |
 
-A burst of aggressive, thorny vines erupts in a 10m radius. The area becomes difficult terrain. Creatures entering or starting their turn inside make a threshold save (Agility + Acrobatics) or become restrained. A restrained creature can spend an action making a threshold save (Strength + Athletics) to break free.
+A burst of aggressive, thorny vines erupts in a 10m radius. The area becomes difficult terrain. Creatures entering or starting their turn inside must make a threshold save (Agility + Acrobatics) or become restrained. A restrained creature can spend an action making a threshold save (Strength + Athletics) to break free.
 
 **Upcast:** Every 2 spell points: radius +5m.
 
@@ -1910,7 +2027,7 @@ A burst of aggressive, thorny vines erupts in a 10m radius. The area becomes dif
 | Material | 5 Actions | 4 |
 | Verbal | 4 Actions | 3 |
 
-You spend the ritual period cultivating a specific species of fungus and coaxing its spore production with Verdancy. The spores are invisible and odourless. Any creature entering the prepared area must make Fortitude + Toughness vs DC 6 or begin experiencing vivid, controllable hallucinations: the nature and content of which you determine during the ritual preparation. The hallucinations can be pleasant or terrifying, and cause the affected creature to believe they are somewhere or with someone entirely different. The effect lasts for 1 hour after leaving the area. The spores disperse naturally after 8 hours.
+You spend the ritual period cultivating a specific species of fungus and coaxing its spore production with Verdancy. The spores are invisible and odorless. Any creature entering the prepared area must roll Fortitude + Toughness vs DC 6 or begin experiencing vivid, controllable hallucinations, the nature and content of which you determine during the ritual preparation. The hallucinations can be pleasant or terrifying, and cause the affected creature to believe they are somewhere or with someone entirely different. The effect lasts for 1 hour after leaving the area. The spores disperse naturally after 8 hours.
 
 **Upcast:** Cannot be upcast.
 
@@ -1924,7 +2041,7 @@ You spend the ritual period cultivating a specific species of fungus and coaxing
 | Verbal | Action | 4 |
 | Somatic | Half action | 3 |
 
-Aggressive plant growth erupts around and through a single target. This is a threshold save (Agility + Acrobatics): on failure the target is restrained and takes 3d10 wound successes at the start of each of their turns. They may spend an action making a threshold save (Strength + Athletics) to tear free. If they escape, vines reorient and attempt to seize them again next turn unless they move more than 25m from the origin.
+Aggressive plant growth erupts around and through a single target. This is a threshold save (Agility + Acrobatics). On a failure, the target is restrained and takes 3d10 wound successes at the start of each of their turns. They may spend an action making a threshold save (Strength + Athletics) to tear free. If they escape, vines reorient and attempt to seize them again next turn unless they move more than 25m from the origin.
 
 **Upcast:** Every 2 pts: +1d10 damage or designate one additional target.
 
@@ -1940,7 +2057,7 @@ Aggressive plant growth erupts around and through a single target. This is a thr
 | Verbal | Action | 5 |
 | Somatic | Action | 5 |
 
-A 4-meter tall construct of living plant matter rises under your direction. 3 to all physical stats and 1 to all mental. It has 5 hp. Slam attack: 2 points, 2d10 damage dice, reach 3m. Speed: 5m/turn. Acts on your initiative, costs half action to command. Collapses beyond 40m range or if concentration lapses. You may cast Verdancy spells through it for positioning.
+A 4-meter tall construct of living plant matter rises under your direction. It has 3 in all physical stats and 1 in all mental stats. It has 5 hp. Slam attack: 2 points, 2d10 damage dice, reach 3m. Speed: 5m/turn. Acts on your initiative, costs half action to command. Collapses beyond 40m range or if concentration lapses. You may cast Verdancy spells through it for positioning.
 
 **Upcast:** Every 3 pts: +1 deep wound or gains a second attack per turn.
 
@@ -1955,7 +2072,7 @@ A 4-meter tall construct of living plant matter rises under your direction. 3 to
 | Material | Action | 6 |
 | Verbal | Action | 5 |
 
-You summon a living storm of insects that fills a 15m radius area. The swarm moves up to 20m per round as a free action. Any creature in the swarm's area has all DCs increased by 2 and takes 5d10 wound successes at the start of their turns as insects infiltrate armour, eyes, and mouth. The swarm blocks line of sight for all creatures within it. It cannot be harmed by conventional attacks: only fire, extreme cold, or area-of-effect magic. Any crops, wood, rope, leather, or organic material in the area is destroyed in 1 minute.
+You summon a living storm of insects that fills a 15m radius area. The swarm moves up to 20m per round as a free action. Any creature in the swarm's area has all DCs increased by 2 and takes 5d10 wound successes at the start of their turns as insects infiltrate armor, eyes, and mouth. The swarm blocks line of sight for all creatures within it. It cannot be harmed by conventional attacks: only fire, extreme cold, or area-of-effect magic. Any crops, wood, rope, leather, or organic material in the area is destroyed in 1 minute.
 
 **Upcast:** Every 2 pts: radius +5m.
 
@@ -2015,7 +2132,7 @@ You plant a seed of impossible growth that erupts over 1 round into a tree 60m t
 | Verbal | Action | 8 |
 | Somatic | Action | 7 |
 
-The deep memory of forests rises at your call. All plant life within 200m becomes aggressive and mobile. Trees uproot and move at 8m per round, vines lash outward with 10m reach dealing 10d10 wounds on hit. Every creature on the ground not designated by you makes a threshold save (Agility + Acrobatics) each round or become restrained, taking 6d10 wound successes at the start of their turns. The terrain becomes impassable without a successful threshold save (Strength + Athletics) each turn. Structures take 8d10 wound successes each round as roots tear through them.
+The deep memory of forests rises at your call. All plant life within 200m becomes aggressive and mobile. Trees uproot and move at 8m per round, and vines lash outward with a 10m reach, dealing 10d10 wounds on a hit. Every creature on the ground not designated by you must make a threshold save (Agility + Acrobatics) each round or become restrained, taking 6d10 wound successes at the start of their turns. The terrain becomes impassable without a successful threshold save (Strength + Athletics) each turn. Structures take 8d10 wound successes each round as roots tear through them.
 
 **Upcast:** Cannot be upcast.
 
@@ -2035,7 +2152,7 @@ You seed an entire region with living memory. Every barren, salted, or magically
 
 **Upcast:** Cannot be upcast.
 
-### Verdancy, level 9 (hidden on the website)
+### Verdancy, level 9
 
 #### Samsara
 
@@ -2047,7 +2164,7 @@ You seed an entire region with living memory. Every barren, salted, or magically
 | Verbal | 3 Actions | 11 |
 | Somatic | 2 Actions | 10 |
 
-You touch a dead creature and reintroduce their vital strings into the living world. They return not as themselves but as something new: born into a random living creature gestating nearby (GM determines the species), retaining no memories but carrying the deepest patterns of their soul: their skills at half value, their core stat array shifted but recognisable, and a single wordless conviction that is the last echo of who they were. If cast simultaneously with Resurrection Pulse, the two spells in concert achieve true resurrection with no restrictions, no time limit, and no exhaustion cost. Samsara alone is continuation, not resurrection. Can only be cast under open sky on living soil. Casting causes the caster to weep tears of blood for 3 days.
+You touch a dead creature and reintroduce their vital strings into the living world. They return not as themselves but as something new: born into a random living creature gestating nearby (GM determines the species), retaining no memories but carrying the deepest patterns of their soul: their skills at half value, their core stat array shifted but recognizable, and a single wordless conviction that is the last echo of who they were. If cast simultaneously with Resurrection Pulse, the two spells in concert achieve true resurrection with no restrictions, no time limit, and no exhaustion cost. Samsara alone is continuation, not resurrection. Can only be cast under open sky on living soil. Casting causes the caster to weep tears of blood for 3 days.
 
 **Upcast:** Cannot be upcast.
 
@@ -2079,7 +2196,7 @@ A focused gust pushes or pulls one unanchored creature or object 5m in a directi
 | Somatic | Half action | 2 |
 | Verbal | Half action | 2 |
 
-Choose one effect: Warmth: touch an object, it emanates gentle heat, dries clothes, warms drinks, sheds dim light 2m radius. Chill: touch a creature, they make a threshold save (Fortitude + Toughness) or the DC for their next Agility-based check increases by 1. Can be sustained by expending 1 spell point to slowly raise or lower temperature.
+Choose one effect: Warmth: touch an object. It emanates gentle heat, dries clothes, warms drinks, and sheds dim light in a 2m radius. Chill: touch a creature. They make a threshold save (Fortitude + Toughness) or the DC for their next Agility-based check increases by 1. Can be sustained by expending 1 spell point to slowly raise or lower temperature.
 
 **Upcast:** Cannot be upcast.
 
@@ -2092,7 +2209,7 @@ Choose one effect: Warmth: touch an object, it emanates gentle heat, dries cloth
 | Verbal | 2 Actions | 1 |
 | Somatic | 2 Actions | 1 |
 
-You thread a gentle constant heat through a willing creature's thermal strings. For the duration they do not feel cold regardless of ambient temperature and cannot suffer harm from natural cold exposure. They remain comfortable in freezing conditions, blizzards, and icy water indefinitely. Their body temperature remains perfectly stable. A winter traveller's essential spell. Can be applied to objects instead: a tent, a sleeping roll, a blanket: warming everything inside it.
+You thread a gentle constant heat through a willing creature's thermal strings. For the duration they do not feel cold regardless of ambient temperature and cannot suffer harm from natural cold exposure. They remain comfortable in freezing conditions, blizzards, and icy water indefinitely. Their body temperature remains perfectly stable. A winter traveler's essential spell. Can be applied to objects instead (a tent, a sleeping roll, a blanket), warming everything inside it.
 
 **Upcast:** Every 2 pts: affect one additional creature or object.
 
@@ -2194,7 +2311,7 @@ A long ritual that attunes the thermal strings of you and your companions to the
 | Verbal | Action | 5 |
 | Material | Action | 5 |
 
-A line up to 20m long and 3m wide erupts with molten rock. Creatures in the line take 8d10 wound successes. Any creature that rolls fewer than 3 successes on their reaction roll also falls in and becomes restrained; escaping requires a threshold save (Strength + Athletics) as an action. Creatures in the fissure or restrained by the fissure take 3d10 wound successes per turn. After the spell ends, jagged obsidian difficult terrain remains, creating difficult terrain.
+A line up to 20m long and 3m wide erupts with molten rock. Creatures in the line take 8d10 wound successes. Any creature that rolls fewer than 3 successes on their reaction roll also falls in and becomes restrained; escaping requires a threshold save (Strength + Athletics) as an action. Creatures in the fissure or restrained by the fissure take 3d10 wound successes per turn. After the spell ends, jagged obsidian remains, creating difficult terrain.
 
 **Upcast:** Every 3 pts: fissure length +5m.
 
@@ -2210,9 +2327,9 @@ A line up to 20m long and 3m wide erupts with molten rock. Creatures in the line
 | Verbal | Action | 5 |
 | Material | Half action | 5 |
 
-You generate a massive electrostatic discharge. The primary target takes 12d10 wound successes. The bolt then leaps to the nearest other creature within 15m for 10d10, then 8d10, then 6d10, then 4d10. The chain continues until there are no creatures within 15m of the last struck target or the dice would fall below 2d10. A creature cannot be struck twice by the same casting. Metal armour increases damage by 2d10 against the wearer. Each struck creature has a 50% chance to be stunned until the end of their next turn.
+You generate a massive electrostatic discharge. The primary target takes 12d10 wound successes. The bolt then leaps to the nearest other creature within 15m for 10d10, then 8d10, then 6d10, then 4d10. The chain continues until there are no creatures within 15m of the last struck target or the dice would fall below 2d10. A creature cannot be struck twice by the same casting. Metal armor increases damage by 2d10 against the wearer. Each struck creature has a 50% chance to be stunned until the end of their next turn.
 
-**Upcast:** Every 2 pts: primary target +2d10 (the whole chain scales accordingly), + half action.
+**Upcast:** Every 2 pts: primary target +2d10 (the whole chain scales accordingly), +half action.
 
 #### Cone of Cold
 
@@ -2239,7 +2356,7 @@ You release a blast of arctic air in a 15m cone. Every creature in the area take
 | Verbal | Action | 7 |
 | Material | Action | 6 |
 
-You compress thermal energy above a target point for 1 round. On round 2 the compression reaches critical mass: a column of plasma 10m wide and 50m tall erupts. Every creature within takes 16d10 wound successes (Agility + Acrobatics, half on success). Terrain is melted: stone becomes lava, wood is vaporised, metal runs like water. On round 3 if you maintain concentration the column expands to 20m wide and deals 10d10 to the outer 10m ring additionally. The caster must succeed on Resolve + Focus DC 7 (3 successes) each round or lose concentration from thermal feedback.
+You compress thermal energy above a target point for 1 round. On round 2 the compression reaches critical mass: a column of plasma 10m wide and 50m tall erupts. Every creature within takes 16d10 wound successes (Agility + Acrobatics, half on success). Terrain is melted: stone becomes lava, wood is vaporized, metal runs like water. On round 3, if you maintain concentration, the column expands to 20m wide and deals 10d10 to the outer 10m ring additionally. The caster must succeed on Resolve + Focus DC 7 (3 successes) each round or lose concentration from thermal feedback.
 
 **Upcast:** Cannot be upcast.
 
@@ -2253,7 +2370,7 @@ You compress thermal energy above a target point for 1 round. On round 2 the com
 | Verbal | Action | 6 |
 | Material | Action | 5 |
 
-You superheat and flash-freeze iron particles in the upper atmosphere above a 20m radius area, precipitating them as needle-sharp metal hail. Every round any creature in the area takes 10d10 wound successes. Metal armour provides no protection against this reaction roll. Structures take 8d10 each round. Anyone moving through the area outside the storm still takes 2d10 from ground-level shrapnel.
+You superheat and flash-freeze iron particles in the upper atmosphere above a 20m radius area, precipitating them as needle-sharp metal hail. Every round any creature in the area takes 10d10 wound successes. Metal armor provides no protection against this reaction roll. Structures take 8d10 each round. Anyone moving through the area outside the storm still takes 2d10 from ground-level shrapnel.
 
 **Upcast:** Every 2 pts: +1 round duration.
 
@@ -2269,7 +2386,7 @@ You superheat and flash-freeze iron particles in the upper atmosphere above a 20
 | Verbal | Action | 7 |
 | Material | Action | 6 |
 
-You call a real thermodynamic weather event nucleated at a point you designate. Wind speeds reach 200 km/h within 300m. Unattended objects are thrown. Medium or smaller creatures must make Strength + Athletics vs DC 8 each turn or be flung 2d10 × 3m. Lightning strikes a random creature or structure in the storm zone every round for 12d10 wound successes: you may spend a reaction (half action cost) to redirect a strike to a chosen target. Rain halves all fire damage in the area. You stand in perfect calm at the eye and may move it up to 50m per round as a free action.
+You call a real thermodynamic weather event nucleated at a point you designate. Wind speeds reach 200 km/h within 300m. Unattended objects are thrown. Medium or smaller creatures must roll Strength + Athletics vs DC 8 each turn or be flung 2d10 × 3m. Lightning strikes a random creature or structure in the storm zone every round for 12d10 wound successes: you may spend a reaction (half action cost) to redirect a strike to a chosen target. Rain halves all fire damage in the area. You stand in perfect calm at the eye and may move it up to 50m per round as a free action.
 
 **Upcast:** Cannot be upcast.
 
@@ -2289,7 +2406,7 @@ You call down four blazing meteors from the upper atmosphere, each striking a po
 
 **Upcast:** Cannot be upcast.
 
-### Thermaturgy, level 9 (hidden on the website)
+### Thermaturgy, level 9
 
 #### Ragnarok
 
@@ -2374,7 +2491,7 @@ You touch a non-magical object and temporarily soften its physical structure. An
 | Verbal | 4 Actions | 3 |
 | Material | 3 Actions | 3 |
 
-A ritual that restructures the molecular configuration of a closeable object: door, chest, gate, book: so that it becomes permanently sealed except to those you designate. Anyone attempting to force, pick, or break through the sealed object finds the difficulty increased by 3 successes and the DC increased by 2. Knock spells and Metametrics spells of lower level than this one fail to open it. Those you designate can open and close it normally with no effort. The ritual leaves a faint geometric pattern on the object's surface visible to magical sight.
+A ritual that restructures the molecular configuration of a closeable object (door, chest, gate, book) so that it becomes permanently sealed except to those you designate. Anyone attempting to force, pick, or break through the sealed object finds the difficulty increased by 3 successes and the DC increased by 2. Knock spells and Metametrics spells of lower level than this one fail to open it. Those you designate can open and close it normally with no effort. The ritual leaves a faint geometric pattern on the object's surface visible to magical sight.
 
 **Upcast:** Every 2 pts: the difficulty increase rises by 1 and the DC by 1.
 
@@ -2399,7 +2516,7 @@ You rewrite the structural strings of your own body. Choose one effect: Adaptive
 |---|---|---|
 | Somatic | Reaction (half action cost) | 4 |
 
-When a creature you can see attacks with a non-magical weapon, you rewrite its structure for a crucial moment. The attacker makes a threshold save (Resolve + Focus). On failure: the weapon turns to useless material: the attack automatically fails.
+When a creature you can see attacks with a non-magical weapon, you rewrite its structure for a crucial moment. The attacker makes a threshold save (Resolve + Focus). On a failure, the weapon turns to useless material and the attack automatically fails.
 
 **Upcast:** Every 2 pts: DC of target's Resolve + Focus check +1.
 
@@ -2413,7 +2530,7 @@ When a creature you can see attacks with a non-magical weapon, you rewrite its s
 |---|---|---|
 | Somatic | Reaction (Action cost) | 5 |
 
-When a creature you can see begins casting a spell, you unravel it. Make a contested spellcasting roll: both roll dice equal to your spellcasting focus proficiency. More successes: spell fails, spell points wasted. Caster wins: spell proceeds. If the countered spell is higher level than your highest known spell, your DC to counterspell increases by 1 for each level above.
+When a creature you can see begins casting a spell, you unravel it. Make a contested spellcasting roll: both roll dice equal to your spellcasting focus proficiency. If you roll more successes, the spell fails and its spell points are wasted. If the caster wins, the spell proceeds. If the countered spell is higher level than your highest known spell, your DC to counterspell increases by 1 for each level above.
 
 **Upcast:** Every 2 pts: +2 dice to your contested roll.
 
@@ -2439,7 +2556,7 @@ A careful ritual examination of a magical object or creature. After the ritual y
 | Somatic | 2 Actions | 5 |
 | Material | 2 Actions | 5 |
 
-You take control of the structural strings of a large volume of non-living matter and reshape it deliberately: walls, bridges, stairs, barriers, emplacements. Up to a 10m cube. Material retains its original properties. If concentration lapses, matter returns to original shape over 1 minute.
+You take control of the structural strings of a large volume of non-living matter and reshape it deliberately: walls, bridges, stairs, barriers, emplacements. Up to a 10m cube. Material retains its original properties. If concentration lapses, the matter returns to its original shape over 1 minute.
 
 **Upcast:** Every 2 pts: cube size +5m on one side.
 
@@ -2455,7 +2572,7 @@ You take control of the structural strings of a large volume of non-living matte
 | Verbal | Action | 5 |
 | Material | Action | 5 |
 
-You dissolve the structural strings of a non-magical object or construct up to Huge size. Roll 8d10: take wounds equal to successes. Reduced to 0: disintegrated to fine powder. Cast on a magical object: suppresses its properties for 24 hours on a successful roll. Magical objects make a contested roll using the creator's original spellcasting focus proficiency.
+You dissolve the structural strings of a non-magical object or construct up to Huge size. Roll 8d10: the target takes wounds equal to the successes. If reduced to 0, it disintegrates into fine powder. Cast on a magical object: suppresses its properties for 24 hours on a successful roll. Magical objects make a contested roll using the creator's original spellcasting focus proficiency.
 
 **Upcast:** Every 3 pts: +2d10 wound dice.
 
@@ -2483,7 +2600,7 @@ You fire a thin green ray that unmakes whatever it touches at the molecular leve
 | Somatic | Action | 6 |
 | Material | Action | 6 |
 
-You rewrite the structural configuration of a living creature's organic material to stone. This is a threshold save (Fortitude + Toughness), needing 4 successes. On failure: they are turned entirely to stone: aware but unable to move or act, and cannot be killed while petrified. Only a Metametrics spell of level 5 or higher reverses it. On success: they take 12d10 wound successes and their movement is halved for 1 hour.
+You rewrite the structural configuration of a living creature's organic material to stone. This is a threshold save (Fortitude + Toughness), needing 4 successes. On a failure, they are turned entirely to stone: aware but unable to move or act, and cannot be killed while petrified. Only a Metametrics spell of level 5 or higher reverses it. On a success, they take 12d10 wound successes and their movement is halved for 1 hour.
 
 **Upcast:** Cannot be upcast.
 
@@ -2499,7 +2616,7 @@ You rewrite the structural configuration of a living creature's organic material
 | Verbal | Action | 7 |
 | Material | 2 Actions | 7 |
 
-You inscribe a law of reality onto a surface. The law is stated in plain language and may describe any physical condition and consequence: examples: 'No blood shall be spilled within these walls', 'No weapon may pass this threshold', 'Any creature that speaks a lie within this chamber takes 6d10 wound successes'. The inscription becomes a hard physical law of the local Source strings for the duration. Violation is not a save: it simply happens. The inscription can hold up to 3 laws simultaneously. Laws may govern immediate physical actions but may not dictate broad future events. Each law inscribed ages the caster 1 year visibly.
+You inscribe a law of reality onto a surface. The law is stated in plain language and may describe any physical condition and consequence. Examples: 'No blood shall be spilled within these walls', 'No weapon may pass this threshold', 'Any creature that speaks a lie within this chamber takes 6d10 wound successes'. The inscription becomes a hard physical law of the local Source strings for the duration. Violation is not a save: it simply happens. The inscription can hold up to 3 laws simultaneously. Laws may govern immediate physical actions but may not dictate broad future events. Each law inscribed ages the caster 1 year visibly.
 
 **Upcast:** Cannot be upcast.
 
@@ -2513,7 +2630,7 @@ You inscribe a law of reality onto a surface. The law is stated in plain languag
 | Material | Action | 7 |
 | Verbal | Action | 6 |
 
-On a willing target: choose any natural creature of equal or lower level: the target permanently takes on that creature's physical form and natural abilities while retaining their mind and class abilities. They may revert to their original form once per day as an action. On an unwilling target: this is a threshold save (Fortitude + Toughness), needing 5 successes. On failure: the target is transformed into a mundane animal of your choice, retaining their mind but losing all class abilities and spells while transformed. Permanent, reversible only by Metametrics level 5 or higher.
+On a willing target: choose any natural creature of equal or lower level: the target permanently takes on that creature's physical form and natural abilities while retaining their mind and class abilities. They may revert to their original form once per day as an action. On an unwilling target: this is a threshold save (Fortitude + Toughness), needing 5 successes. On a failure, the target is transformed into a mundane animal of your choice, retaining their mind but losing all class abilities and spells while transformed. Permanent, reversible only by Metametrics level 5 or higher.
 
 **Upcast:** Cannot be upcast.
 
@@ -2545,11 +2662,11 @@ You rewrite one fundamental property of a willing target creature permanently an
 | Material | 3 Actions | 10 |
 | Verbal | Action | 8 |
 
-You reshape up to 500m radius of terrain permanently. You may raise or lower ground by up to 50m, redirect waterways, create or destroy ravines, build or unmake cliff faces, and transform the ground's material composition. Structures within the area not protected by magical wards are reshaped with the terrain. This requires 1 full hour of concentration to execute. Beings within the area during reshaping must make Agility + Acrobatics each round or be buried under shifting terrain for 8d10 wound successes and become restrained. This spell has been cast perhaps twelve times in recorded history.
+You reshape up to 500m radius of terrain permanently. You may raise or lower ground by up to 50m, redirect waterways, create or destroy ravines, build or unmake cliff faces, and transform the ground's material composition. Structures within the area not protected by magical wards are reshaped with the terrain. This requires 1 full hour of concentration to execute. Beings within the area during reshaping must roll Agility + Acrobatics each round or be buried under shifting terrain for 8d10 wound successes and become restrained. This spell has been cast perhaps twelve times in recorded history.
 
 **Upcast:** Cannot be upcast.
 
-### Metametrics, level 9 (hidden on the website)
+### Metametrics, level 9
 
 #### The Last Rewrite
 
@@ -2581,7 +2698,7 @@ You rewrite one law of physics within a region of up to 10 km radius. Examples: 
 | Verbal | 3 Actions | 3 |
 | Material | 2 Actions | 2 |
 
-A careful ritual of vital realignment that targets and removes a single specific affliction from a willing creature. Works on: disease (mundane illness, infections, and blights), mundane poison (the poison is neutralised and any ongoing damage stopped), parasites, and natural venoms. Does not work on magical curses, Thanaturgy-based afflictions, or poison applied as a deliberate magical effect. The creature may feel brief nausea as the affliction is expelled. A healer's workhorse spell: less powerful than a Vitalics purge but far cheaper and repeatable.
+A careful ritual of vital realignment that targets and removes a single specific affliction from a willing creature. Works on: disease (mundane illness, infections, and blights), mundane poison (the poison is neutralized and any ongoing damage stopped), parasites, and natural venoms. Does not work on magical curses, Thanaturgy-based afflictions, or poison applied as a deliberate magical effect. The creature may feel brief nausea as the affliction is expelled. A healer's workhorse spell: less powerful than a Vitalics purge but far cheaper and repeatable.
 
 **Upcast:** Every 2 pts: remove one additional affliction, or remove a magical poison (not a curse).
 
@@ -2598,16 +2715,16 @@ You touch a willing creature and stabilize their vital essence. For the duration
 
 **Upcast:** Every 2 pts: target one additional creature.
 
-#### Stabilise
+#### Stabilize
 
-**Cost:** Free · **Range:** Touch · **Duration:** Until a long rest (the stabilisation holds)
+**Cost:** Free · **Range:** Touch · **Duration:** Until a long rest (the stabilization holds)
 
 | Component | Time | Successes |
 |---|---|---|
 | Somatic | 2 Actions | 2 |
 | Verbal | 2 Actions | 1 |
 
-You immediately stabilise a dying creature: all active deep wound countdowns are suspended and their conditions suppressed, as though Knit Bone and Sinew had been cast simultaneously on all of them. The creature is still wounded and still has all their deep wounds; they are simply no longer counting down. This costs no spell points. It takes 4 actions total (during which you are tending to them). This is the essential first skill of any battlefield medic: buying time until proper treatment is possible.
+You immediately stabilize a dying creature: all active deep wound countdowns are suspended and their conditions suppressed, as though Knit Bone and Sinew had been cast simultaneously on all of them. The creature is still wounded and still has all their deep wounds; they are simply no longer counting down. This costs no spell points. It takes 4 actions total (during which you are tending to them). This is the essential first skill of any battlefield medic: buying time until proper treatment is possible.
 
 **Upcast:** Cannot be upcast.
 
@@ -2635,9 +2752,9 @@ You touch a willing creature and guide vital strings within them to mend minor i
 | Somatic | Action | 3 |
 | Verbal | Half action | 2 |
 
-You perform complex vitalic restoration on a critically injured creature. Touch a creature with at least one deep wound. The spell stabilises that deep wound: stopping its timer and suppressing its active condition. This does not remove the deep wound.
+You perform complex vitalic restoration on a critically injured creature. Touch a creature with at least one deep wound. The spell stabilizes that deep wound: stopping its timer and suppressing its active condition. This does not remove the deep wound.
 
-**Upcast:** Every 3 pts: stabilise one additional deep wound.
+**Upcast:** Every 3 pts: stabilize one additional deep wound.
 
 #### Rest Ritual
 
@@ -2649,7 +2766,7 @@ You perform complex vitalic restoration on a critically injured creature. Touch 
 | Verbal | 4 Actions | 3 |
 | Material | 3 Actions | 3 |
 
-A slow ritual performed at the beginning of a rest period. You attune the vital strings of a group of people to rest more efficiently. For the rest that follows: any deep wounds they have count as already stabilised for the purpose of natural recovery; they heal 1 additional shallow wound during the rest; they do not suffer nightmares or magical sleep interruption; and they wake fully alert with no grogginess regardless of their prior level of exhaustion. Commonly used by military units on campaign or travelling parties who cannot afford poor recovery.
+A slow ritual performed at the beginning of a rest period. You attune the vital strings of a group of people to rest more efficiently. For the rest that follows: any deep wounds they have count as already stabilized for the purpose of natural recovery; they heal 1 additional shallow wound during the rest; they do not suffer nightmares or magical sleep interruption; and they wake fully alert with no grogginess regardless of their prior level of exhaustion. Commonly used by military units on campaign or traveling parties who cannot afford poor recovery.
 
 **Upcast:** Cannot be upcast.
 
@@ -2665,7 +2782,7 @@ A slow ritual performed at the beginning of a rest period. You attune the vital 
 | Verbal | Action | 4 |
 | Material | Half action | 3 |
 
-Emergency vitalic surgery. Close (fully heal) one deep wound and stabilise one additional deep wound.
+Emergency vitalic surgery. Close (fully heal) one deep wound and stabilize one additional deep wound.
 
 **Upcast:** Every 3 pts: close one additional deep wound.
 
@@ -2679,7 +2796,7 @@ Emergency vitalic surgery. Close (fully heal) one deep wound and stabilise one a
 | Verbal | 5 Actions | 5 |
 | Material | 4 Actions | 4 |
 
-A careful and demanding ritual that unweaves a magical curse from a willing creature's vital strings. Works on curses of level 4 and below automatically. For curses of level 5 or higher you make a contested spellcasting roll against the original caster's threshold: on success the curse is removed, on failure the spell points are spent and the attempt fails (you may try again). Some curses are not removed but merely suppressed: the GM will indicate which. Cannot remove the effects of Entropy, Beast Metal corruption, or any curse stated to be permanent and irremovable. The ritual is exhausting for the caster: you cannot cast another ritual spell for 1 hour afterward.
+A careful and demanding ritual that unweaves a magical curse from a willing creature's vital strings. Works on curses of level 4 and below automatically. For curses of level 5 or higher you make a contested spellcasting roll against the original caster's threshold. On a success, the curse is removed, on a failure the spell points are spent and the attempt fails (you may try again). Some curses are not removed but merely suppressed: the GM will indicate which. Cannot remove the effects of Entropy, Beast Metal corruption, or any curse stated to be permanent and irremovable. The ritual is exhausting for the caster: you cannot cast another ritual spell for 1 hour afterward.
 
 **Upcast:** Cannot be upcast.
 
@@ -2693,7 +2810,7 @@ A careful and demanding ritual that unweaves a magical curse from a willing crea
 | Verbal | Action | 4 |
 | Material | Half action | 4 |
 
-Siphon vital energy from one creature and pour it into another. Donor takes 4d10 wound successes, cannot be reduced or resisted. Recipient recovers deep wounds equal to half the successes dealt (round down). Donor must be willing or incapacitated.
+Siphon vital energy from one creature and pour it into another. The donor takes 4d10 wound successes, which cannot be reduced or resisted. The recipient recovers deep wounds equal to half the successes dealt (round down). The donor must be willing or incapacitated.
 
 **Upcast:** Cannot be upcast.
 
@@ -2709,7 +2826,7 @@ Siphon vital energy from one creature and pour it into another. Donor takes 4d10
 | Verbal | Action | 6 |
 | Material | Action | 5 |
 
-Reach into the fading vital thread of a creature dead within the last minute. Cannot target victims of soul-burning. Make a spellcasting check vs DC 6. Success: creature returns, deep wounds stabilised, 1 shallow wound remaining, unconscious for 1 hour. Failure: spell points lost, cannot be re-attempted on this creature. The caster gains one level of exhaustion that cannot be removed for 48 hours.
+Reach into the fading vital thread of a creature dead within the last minute. Cannot target victims of soul-burning. Make a spellcasting check vs DC 6. On a success, the creature returns with its deep wounds stabilized and 1 shallow wound remaining, and is unconscious for 1 hour. On a failure, the spell points are lost and the spell cannot be attempted again on this creature. The caster gains one level of exhaustion that cannot be removed for 48 hours.
 
 **Upcast:** Cannot be upcast.
 
@@ -2754,7 +2871,7 @@ You flood a willing creature's vital strings with excess life energy beyond natu
 | Verbal | Action | 6 |
 | Material | Action | 5 |
 
-You manifest a protective spiritual counterpart around a willing creature. While the Fravashi is active: the first time the protected creature would die in each encounter, they instead fall to 1 shallow wound remaining and the Fravashi absorbs the killing blow. The Fravashi can absorb 3 killing blows before dissolving. Additionally, the protected creature automatically stabilises all deep wounds at the start of each of their turns and heals 1 shallow wound per round. The Fravashi is visible as a faint second silhouette and can be attacked (3 shallow wounds and 2 deep wounds; destroying it ends the spell).
+You manifest a protective spiritual counterpart around a willing creature. While the Fravashi is active: the first time the protected creature would die in each encounter, they instead fall to 1 shallow wound remaining and the Fravashi absorbs the killing blow. The Fravashi can absorb 3 killing blows before dissolving. Additionally, the protected creature automatically stabilizes all deep wounds at the start of each of their turns and heals 1 shallow wound per round. The Fravashi is visible as a faint second silhouette and can be attacked (3 shallow wounds and 2 deep wounds; destroying it ends the spell).
 
 **Upcast:** Cannot be upcast.
 
@@ -2768,7 +2885,7 @@ You manifest a protective spiritual counterpart around a willing creature. While
 | Verbal | Action | 7 |
 | Material | Action | 5 |
 
-You pour vital energy outward in a wave, restoring every ally simultaneously. All willing creatures within 20m recover 2 shallow wounds. All deep wounds on any target within range are stabilised. Any ongoing poison or disease effect on targets is suppressed for 1 hour. Additionally, any ally who is at 0 shallow wounds and has not yet taken a death save this encounter instead recovers to 1 shallow wound and remains conscious. After casting, you lose 1 shallow wound as the vital expenditure costs you directly.
+You pour vital energy outward in a wave, restoring every ally simultaneously. All willing creatures within 20m recover 2 shallow wounds. All deep wounds on any target within range are stabilized. Any ongoing poison or disease effect on targets is suppressed for 1 hour. Additionally, any ally who is at 0 shallow wounds and has not yet taken a death save this encounter instead recovers to 1 shallow wound and remains conscious. After casting, you lose 1 shallow wound as the vital expenditure costs you directly.
 
 **Upcast:** Every 2 pts: +1 shallow wound recovered per target.
 
@@ -2803,7 +2920,7 @@ You forge a permanent vital link between yourself and a single willing creature:
 
 **Upcast:** Cannot be upcast.
 
-### Vitalics, level 9 (hidden on the website)
+### Vitalics, level 9
 
 #### Fountain of Siloam
 
@@ -2815,7 +2932,7 @@ You forge a permanent vital link between yourself and a single willing creature:
 | Verbal | 3 Actions | 11 |
 | Material | 2 Actions | 10 |
 
-You infuse a natural water source permanently with your vital strings. Any creature that drinks from or is fully submerged in the water gains the following: all wounds healed, all diseases cured, all poisons purged, one permanent stat loss reversed, and if they are dying they are stabilised. The water retains this power indefinitely but cannot be bottled and taken elsewhere: once removed from the source it becomes normal water within 1 minute. Word of the Fountain spreads within 1d6 months and people begin making pilgrimage. Casting permanently transfers the caster's ability to heal themselves: they can still cast all Vitalics spells on others but no Vitalics spell can ever affect the caster again.
+You infuse a natural water source permanently with your vital strings. Any creature that drinks from or is fully submerged in the water gains the following: all wounds healed, all diseases cured, all poisons purged, one permanent stat loss reversed, and if they are dying they are stabilized. The water retains this power indefinitely but cannot be bottled and taken elsewhere: once removed from the source it becomes normal water within 1 minute. Word of the Fountain spreads within 1d6 months and people begin making pilgrimage. Casting permanently transfers the caster's ability to heal themselves: they can still cast all Vitalics spells on others but no Vitalics spell can ever affect the caster again.
 
 **Upcast:** Cannot be upcast.
 
@@ -2846,7 +2963,7 @@ You weave a ward across a doorway, window, corridor, or any passage up to 5m wid
 |---|---|---|
 | Verbal | Action | 3 |
 
-You create a magical lock on an object that can be closed: door, window, chest. Any attempt to break, force open, or lockpick has successes needed +3 and DC +1.
+You create a magical lock on an object that can be closed: a door, window, or chest. Any attempt to break, force open, or pick it has successes needed +3 and DC +1.
 
 **Upcast:** Every 2 pts: duration to 1 hour, or successes needed +2, or DC +1.
 
@@ -2860,7 +2977,7 @@ You create a magical lock on an object that can be closed: door, window, chest. 
 | Verbal | 4 Actions | 3 |
 | Material | 3 Actions | 3 |
 
-You inscribe a circle of protective strings on any surface during the ritual. Any creature designated as hostile by you when casting: you may specify creature types, specific individuals, or general alignments, cannot willingly enter the circle. They may attack into it from outside, but their bodies are repelled by the ward. The circle is fixed to the surface where it was drawn: if you move, you leave its protection. Useful for sleeping in dangerous places, holding rituals safely, or creating a brief sanctuary. The drawn circle is visible as faint geometric lines.
+You inscribe a circle of protective strings on any surface during the ritual. Any creature designated as hostile by you when casting (you may specify creature types, specific individuals, or general alignments) cannot willingly enter the circle. They may attack into it from outside, but their bodies are repelled by the ward. The circle is fixed to the surface where it was drawn: if you move, you leave its protection. Useful for sleeping in dangerous places, holding rituals safely, or creating a brief sanctuary. The drawn circle is visible as faint geometric lines.
 
 **Upcast:** Every 2 pts: radius +2m or duration +8 hours.
 
@@ -2917,7 +3034,7 @@ You weave a defensive matrix in a stationary 5m radius dome around you. The dome
 | Verbal | 6 Actions | 5 |
 | Material | 5 Actions | 4 |
 
-A lengthy ritual of spiritual and Source-string alignment that designates the ground you stand on as holy. For the duration: undead entering the area must make Resolve + Focus vs DC 7 or be unable to approach you within 10m; Demons entering the area take 3d10 wound successes per round; any creature dying within the consecrated area cannot be animated as undead; Vitalics spells cast within the area cost 1 less spell point (minimum 1). The ritual must be performed uninterrupted and in silence. The ground shows subtle signs of consecration: plants grow more healthily, the air feels cleaner, and magical sight reveals golden threads woven through the earth.
+A lengthy ritual of spiritual and Source-string alignment that designates the ground you stand on as holy. For the duration: undead entering the area must roll Resolve + Focus vs DC 7 or be unable to approach you within 10m; Demons entering the area take 3d10 wound successes per round; any creature dying within the consecrated area cannot be animated as undead; Vitalics spells cast within the area cost 1 less spell point (minimum 1). The ritual must be performed uninterrupted and in silence. The ground shows subtle signs of consecration: plants grow more healthily, the air feels cleaner, and magical sight reveals golden threads woven through the earth.
 
 **Upcast:** Every 3 pts: radius +10m or duration becomes permanent without renewal.
 
@@ -2944,7 +3061,7 @@ A layered ward of protective strings actively deflects incoming force. The warde
 | Somatic | Action | 4 |
 | Verbal | Action | 5 |
 
-A shimmering aegis unravels incoming spells on contact. Once per round, when a spell directly targets you, make a contested spellcasting roll against the caster. Win: spell absorbed, recover 3 spell points. Lose: spell hits normally. Does not function against area spells you happen to be within.
+A shimmering aegis unravels incoming spells on contact. Once per round, when a spell directly targets you, make a contested spellcasting roll against the caster. If you win, the spell is absorbed and you recover 3 spell points. If you lose, the spell hits normally. Does not function against area spells you happen to be within.
 
 **Upcast:** Every 2 pts: contest one additional spell per round.
 
@@ -2960,7 +3077,7 @@ A shimmering aegis unravels incoming spells on contact. Once per round, when a s
 | Verbal | Action | 5 |
 | Material | Action | 5 |
 
-A 15m radius protective field centred on a designated point. Allied creatures within: incoming spell attacks have their damage dice reduced by 3 before the target's defensive roll; cannot be teleported in or out against their will; hostile spellcasters inside make a threshold save (Resolve + Focus) or their spell fails. Move the anchor up to 5m per turn as a free action.
+A 15m radius protective field centered on a designated point. For allied creatures within, incoming spell attacks have their damage dice reduced by 3 before the target's defensive roll, and they cannot be teleported in or out against their will. Hostile spellcasters inside make a threshold save (Resolve + Focus) or their spell fails. Move the anchor up to 5m per turn as a free action.
 
 **Upcast:** Every 3 pts: radius +5m or spell success reduction +1.
 
@@ -2988,7 +3105,7 @@ You erect an invisible barrier in any shape you choose of up to 20m perimeter. T
 | Somatic | Action | 6 |
 | Verbal | Action | 6 |
 
-You unmake every active magical effect on a target simultaneously. All ongoing magical effects currently affecting that target: concentration spells, curses, enchantments, magical buffs, poisons, wards, are stripped away. For each effect below level 5 this is automatic. For effects of level 5 or higher you make a contested roll against the original caster's threshold. You may instead target a single specific magical effect: automatic against effects up to level 6, contested at level 7 and above. Effects removed by Spellbreaker cannot be reapplied for 1 round.
+You unmake every active magical effect on a target simultaneously. All ongoing magical effects currently affecting that target (concentration spells, curses, enchantments, magical buffs, poisons, and wards) are stripped away. For each effect below level 5 this is automatic. For effects of level 5 or higher you make a contested roll against the original caster's threshold. You may instead target a single specific magical effect: automatic against effects up to level 6, contested at level 7 and above. Effects removed by Spellbreaker cannot be reapplied for 1 round.
 
 **Upcast:** Cannot be upcast.
 
@@ -3004,7 +3121,7 @@ You unmake every active magical effect on a target simultaneously. All ongoing m
 | Verbal | Action | 6 |
 | Material | Action | 5 |
 
-You weave a perfect reflective aegis that sends spells back to their origin. Any spell that directly targets you is automatically reflected back at the caster with all its original effects and power. The caster may make a threshold save (Resolve + Focus) to negate the reflection: on success the spell simply fails. You are unaffected by your own reflected spells. The veil has a charge limit of 5 reflections. Area spells you happen to be within are not reflected. The veil is visible to magical sight as a faint iridescence.
+You weave a perfect reflective aegis that sends spells back to their origin. Any spell that directly targets you is automatically reflected back at the caster with all its original effects and power. The caster may make a threshold save (Resolve + Focus) to negate the reflection. On a success, the spell simply fails. You are unaffected by your own reflected spells. The veil has a charge limit of 5 reflections. Area spells you happen to be within are not reflected. The veil is visible to magical sight as a faint iridescence.
 
 **Upcast:** Every 2 pts: +2 reflection charges.
 
@@ -3050,13 +3167,13 @@ The protected creature is encased in a shell of perfectly reinforced Source stri
 | Verbal | 2 Actions | 9 |
 | Material | 2 Actions | 8 |
 
-You construct an invisible dome of permanent protective warding across an entire location. The ward has the following permanent effects: no Demon, undead, or Blighted creature may willingly enter; no scrying or magical perception can penetrate the boundary from outside; all spells cast against creatures within by creatures outside roll with +2 DC; and once per day the ward absorbs one catastrophic attack dealing more than 15d10 damage entirely. The ward must be anchored to a physical object you place at the centre. If the anchor is destroyed the ward collapses. The ward can be perceived by those with magical sight as an immense dome of compressed golden string above the area.
+You construct an invisible dome of permanent protective warding across an entire location. The ward has the following permanent effects: no Demon, undead, or Blighted creature may willingly enter; no scrying or magical perception can penetrate the boundary from outside; all spells cast against creatures within by creatures outside roll with +2 DC; and once per day the ward absorbs one catastrophic attack dealing more than 15d10 damage entirely. The ward must be anchored to a physical object you place at the center. If the anchor is destroyed the ward collapses. The ward can be perceived by those with magical sight as an immense dome of compressed golden string above the area.
 
 **Upcast:** Cannot be upcast.
 
-### Aegistry, level 9 (hidden on the website)
+### Aegistry, level 9
 
-#### The Armour of Heaven
+#### The Armor of Heaven
 
 **Cost:** 20 pts · **Range:** Touch (willing creature) · **Duration:** Until the caster dies or removes it · **Damage:** Radiant
 
@@ -3066,7 +3183,7 @@ You construct an invisible dome of permanent protective warding across an entire
 | Verbal | 3 Actions | 11 |
 | Material | 3 Actions | 10 |
 
-You weave the sum total of your defensive mastery into another living creature permanently. The protected creature gains: immunity to all damage from Demons, undead, and the Blighted; all incoming damage soaked by 5 permanently; they cannot be killed by any means while standing on consecrated or naturally holy ground; they automatically succeed on any save against magical effects three times per day; and any creature that deals a killing blow to them must make Resolve + Focus vs DC 10 needing 5 successes or be struck by a retributive surge for 18d10 wound successes and permanent deafness. The caster permanently loses the ability to cast Aegistry spells. It can never be undone.
+You weave the sum total of your defensive mastery into another living creature permanently. The protected creature gains: immunity to all damage from Demons, undead, and the Blighted; all incoming damage soaked by 5 permanently; they cannot be killed by any means while standing on consecrated or naturally holy ground; they automatically succeed on any save against magical effects three times per day; and any creature that deals a killing blow to them must roll Resolve + Focus vs DC 10 needing 5 successes or be struck by a retributive surge for 18d10 wound successes and permanent deafness. The caster permanently loses the ability to cast Aegistry spells. It can never be undone.
 
 **Upcast:** Cannot be upcast.
 
@@ -3125,7 +3242,7 @@ You open your perception to the collapsed history of an object or location. Unli
 | Verbal | 5 Actions | 4 |
 | Somatic | 4 Actions | 4 |
 
-A ritual of probability weaving that grants passive precognitive awareness for the day ahead. For the duration: you cannot be surprised; you have advantage on any initiative roll; once during the duration you may ask the GM a single yes or no question about something that will happen within the next 8 hours, and receive an honest answer based on current probability; and once during the duration you may reroll any single roll you make and take the better result. The visions are brief flashes: impressions, not complete foreknowledge. This is not the overwhelming awareness of Thread Sight but a quiet, practical attunement.
+A ritual of probability weaving that grants passive precognitive awareness for the day ahead. For the duration: you cannot be surprised; you have advantage on any initiative roll; once during the duration you may ask the GM a single yes-or-no question about something that will happen within the next 8 hours, and receive an honest answer based on current probability; and once during the duration you may reroll any single roll you make and take the better result. The visions are brief flashes: impressions, not complete foreknowledge. This is not the overwhelming awareness of Thread Sight but a quiet, practical attunement.
 
 **Upcast:** Cannot be upcast.
 
@@ -3165,7 +3282,7 @@ You pull three seconds of future time forward and lend them to a willing creatur
 | Verbal | 4 Actions | 4 |
 | Material | 4 Actions | 3 |
 
-You send a mental message of up to 25 words to a creature you personally know, regardless of distance or planar boundary. They receive it instantly as a voice in their mind that they recognise as yours. They may immediately send a reply of up to 25 words which you hear. The exchange takes no time on either end: a conversation of 25 words delivered instantly across continents. You do not need to know their location, only their person. If the target is unconscious, the message waits and they receive it when they wake. If the target is dead, you receive a brief impression of absence.
+You send a mental message of up to 25 words to a creature you personally know, regardless of distance or planar boundary. They receive it instantly as a voice in their mind that they recognize as yours. They may immediately send a reply of up to 25 words which you hear. The exchange takes no time on either end: a conversation of 25 words delivered instantly across continents. You do not need to know their location, only their person. If the target is unconscious, the message waits and they receive it when they wake. If the target is dead, you receive a brief impression of absence.
 
 **Upcast:** Every 2 pts: message length doubles, or you may target a creature you know only by precise description (at GM's discretion).
 
@@ -3178,7 +3295,7 @@ You send a mental message of up to 25 words to a creature you personally know, r
 | Verbal | Action | 5 |
 | Somatic | Half action | 4 |
 
-You fracture a creature's moment-to-moment perception of time. This is a threshold save (Resolve + Focus): on failure the target becomes Stuttered for 3 rounds: at the start of each of their turns they must spend their first half action repeating exactly what they did at the start of their previous turn. They are aware it is happening but cannot stop it. At the end of each turn they may repeat the threshold save to break free.
+You fracture a creature's moment-to-moment perception of time. This is a threshold save (Resolve + Focus). On a failure, the target becomes Stuttered for 3 rounds: at the start of each of their turns they must spend their first half action repeating exactly what they did at the start of their previous turn. They are aware it is happening but cannot stop it. At the end of each turn they may repeat the threshold save to break free.
 
 **Upcast:** Every 2 pts: break DC +1, or affect one additional target (each adds an action to Somatic).
 
@@ -3194,7 +3311,7 @@ You fracture a creature's moment-to-moment perception of time. This is a thresho
 | Somatic | Action | 6 |
 | Material | Action | 5 |
 
-You drive a spike of fixed time into the present moment. Mark your current position, wound state, spell point total, and status conditions. At any point within 10 minutes, spend your action to snap back: you return to the marked state. Everything else in the world remains: enemies do not reset, party resources do not reset. Only you. After snapping back, cannot cast this spell again until a long rest.
+You drive a spike of fixed time into the present moment. Mark your current position, wound state, spell point total, and status conditions. At any point within 10 minutes, spend your action to snap back: you return to the marked state. Everything else in the world remains: enemies do not reset, party resources do not reset. Only you. After snapping back, you cannot cast this spell again until a long rest.
 
 **Upcast:** Cannot be upcast.
 
@@ -3238,7 +3355,7 @@ You open your perception to the uncollapsed threads of possible futures simultan
 | Verbal | 2 Actions | 8 |
 | Somatic | Action | 7 |
 
-You choose a creature you can see and sever their fate thread at a specific future point. Declare a trigger condition: when they next attack, at the start of their next turn, or the moment they cast a spell. When that moment arrives this is a threshold save (Resolve + Focus), needing 5 successes. On failure: the creature instantly loses all remaining actions for that turn, loses their next turn entirely, and takes 12d10 wound successes. On success they take 6d10 and lose only their next half action. This cannot be blocked or dodged.
+You choose a creature you can see and sever their fate thread at a specific future point. Declare a trigger condition: when they next attack, at the start of their next turn, or the moment they cast a spell. When that moment arrives this is a threshold save (Resolve + Focus), needing 5 successes. On a failure, the creature instantly loses all remaining actions for that turn, loses their next turn entirely, and takes 12d10 wound successes. On a success, they take 6d10 and lose only their next half action. This cannot be blocked or dodged.
 
 **Upcast:** Cannot be upcast.
 
@@ -3266,7 +3383,7 @@ You step outside the flow of time entirely. For the duration: 1d4+1 rounds only 
 | Verbal | Action | 8 |
 | Somatic | Action | 8 |
 
-You collapse decades of future time onto a single target in an instant. This is a threshold save (Fortitude + Toughness), needing 5 successes. On failure: the target ages 40 years instantly: their physical stats each decrease by 2 permanently and their maximum wounds decrease by 1. Creatures that have a lifespan die if the ageing would carry them past their natural end. On success: they age 10 years, physical stats each decrease by 1. This ageing cannot be reversed by any spell below level 8. Against undead, Constructs, and creatures with no natural lifespan, Age instead deals 20d10 wound successes, and all their abilities degrade by 1 tier for the rest of the encounter.
+You collapse decades of future time onto a single target in an instant. This is a threshold save (Fortitude + Toughness), needing 5 successes. On a failure, the target ages 40 years instantly: their physical stats each decrease by 2 permanently, and their maximum wounds decrease by 1. Creatures that have a lifespan die if the aging would carry them past their natural end. On a success, they age 10 years, and their physical stats each decrease by 1. This aging cannot be reversed by any spell below level 8. Against undead, Constructs, and creatures with no natural lifespan, Age instead deals 20d10 wound successes, and all their abilities degrade by 1 tier for the rest of the encounter.
 
 **Upcast:** Cannot be upcast.
 
@@ -3286,7 +3403,7 @@ You reverse local time by up to 1 hour within the affected area: not for the cas
 
 **Upcast:** Cannot be upcast.
 
-### Chronophotometry, level 9 (hidden on the website)
+### Chronophotometry, level 9
 
 #### The Unmaking of Hours
 
@@ -3298,6 +3415,49 @@ You reverse local time by up to 1 hour within the affected area: not for the cas
 | Somatic | 3 Actions | 11 |
 | Material | 3 Actions | 11 |
 
-You designate a single event that occurred at a location you have visited: a death, a battle, the signing of a treaty, the destruction of a city, a promise made. That event is unmade. It did not happen in any timeline. All effects flowing from that event unravel: the dead return, the destroyed is rebuilt, the oath was never sworn. People who witnessed the event forget it. The world reorganises itself around the new history with GM discretion on cascading consequences. The caster does not forget what they unmade: they carry the memory of the erased timeline alone and are the only person in the world who knows what happened. Cannot erase the casting of another level 9 spell. The caster ages 20 years.
+You designate a single event that occurred at a location you have visited: a death, a battle, the signing of a treaty, the destruction of a city, a promise made. That event is unmade. It did not happen in any timeline. All effects flowing from that event unravel: the dead return, the destroyed is rebuilt, the oath was never sworn. People who witnessed the event forget it. The world reorganizes itself around the new history with GM discretion on cascading consequences. The caster does not forget what they unmade: they carry the memory of the erased timeline alone and are the only person in the world who knows what happened. Cannot erase the casting of another level 9 spell. The caster ages 20 years.
 
 **Upcast:** Cannot be upcast.
+
+# Appendix B: Quick Reference
+
+**The roll.** Attribute + skill or art, in d10s. Each die at or above the DC (usually 6, never below 2 or above 10) is a success. A 10 adds another die. A 1 removes a success, but not one from a 10.
+
+**Initiative.** 2d10 + Agility, added together.
+
+**Your turn.** 1 action (1 AP), 1 half action (0.5 AP), 1 free movement (10 meters), and 1 interact.
+
+| On your turn | AP |
+|---|---|
+| First movement | Free |
+| Move again | 0.5 |
+| Slight attack | 0.5 |
+| Feint | 0.5 |
+| Aim | 0.5 |
+| Normal attack | 1 |
+| Hide, Help, or skill check | 1 |
+| Heavy or Precision attack | 1.5 |
+| Defensive Stance | All |
+
+| Reaction | AP |
+|---|---|
+| Brace | 0 |
+| Dodge, Block, or Strengthen Psyche | 0.5 |
+| Opportunity attack | 0.5 |
+
+**Weapon attack.** Declare → Dodge or Block → roll to hit → roll damage (successes + weapon dice) → Brace → armor → wounds.
+
+**Damage spell.** Cast each component → roll damage → Brace, Strengthen Psyche, Dodge, or Block → wounds.
+
+**Wounds.** 2 successes = 1 deep wound. An odd success = 1 shallow wound. Against an unconscious target, or a paralyzed one in melee, every success = 1 deep wound.
+
+**Deep wound.** Roll on the table and start a countdown of Fortitude turns.
+
+| Condition | Its attacks | Attacks against it |
+|---|---|---|
+| Distracted | +1 DC | −1 DC |
+| Dazed | +2 DC | −2 DC |
+| Stunned | +3 DC | −3 DC |
+| Paralyzed | None | −4 DC |
+
+**Advancement.** Attribute: (new level)². Skill: new level × 2. Art: new level × 3.

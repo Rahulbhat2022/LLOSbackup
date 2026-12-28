@@ -15,6 +15,32 @@ What is missing, what contradicts itself, and what breaks in play. Codes startin
 
 ---
 
+# 0. Update after your edits of 28 December
+
+Your changes to chapters 1–5 settled these entries. They are kept below for reference.
+
+| Settled | Your ruling |
+|---|---|
+| **M1, M2** | Core roll, DC limits of 2 and 10, exploding tens, diminishing ones |
+| **C2, M8** | First movement is free, and more costs a half action. Base movement is 10 meters |
+| **C4** | A shield against spells rolls Fortitude + Art of Shield |
+| **C6** | Art of Brace exists. Uses per turn equal its points |
+| **C7** | One Feint, with a new rule |
+| **C8, C16** | Skills are free of attributes. Dodge is only an art |
+| **C15** | Block is a reaction. Any weapon stops melee attacks, and only shields stop ranged attacks |
+| **C17** | One Dodge covers one attack |
+| **C20** | Dodge and Block are declared before the to-hit roll |
+| **M6, M7** | 2d10 + Agility for initiative. You cannot owe more than your next turn's AP |
+| **M10, M11** | Damage and defense at DC 6. Cover levels 1 to 3 and full |
+
+**Partly settled:** M5 (costs are set, but not PP per session), M9 (one helper, but dice or successes?), M28 (four conditions defined), M31 (Hide needs cover level 1).
+
+**Riposte** was removed from the reactions, so L4 and other entries that mention it are out of date.
+
+**The percentages in this file use the old dice.** They were calculated before exploding tens and diminishing ones, and need recalculating before you rely on them.
+
+---
+
 # 1. Decide these first
 
 Almost everything else depends on these ten answers. You probably already know most of them from the table.

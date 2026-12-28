@@ -1,0 +1,163 @@
+\chapter{Combat}
+
+Every attack, by sword or spell, follows the same shape. The attacker finds out how well it lands, then builds a pool of wound successes. \textbf{Nobody gets a free defensive roll.} Reacting is the only way to reduce a hit. Do nothing, and you take the full total.
+
+
+You can only take a few wounds. Controlling how much of an attack connects matters more than out-damaging your opponent.
+
+
+\section{Weapon attacks, step by step}
+
+\begin{enumerate}
+\item \textbf{Declare.} The attacker declares an attack. Before the dice are rolled, the defender decides whether to \textbf{Dodge} or \textbf{Block}.
+\item \textbf{Roll to hit.} Roll the weapon’s attribute plus your points in its art. A Block raises the DC of this roll. A Dodge removes successes from it. If no successes are left, the attack misses.
+\item \textbf{Roll damage.} Build a new pool: one die for each remaining success, plus the weapon’s dice, plus any bonus dice from features, enchantments, or effects. Roll it and count successes.
+\item \textbf{Brace and soak.} A defender who did not Dodge can now \textbf{Brace} to remove successes. This is the last line of defense. Then subtract armor and other resistances.
+\item \textbf{Take wounds.} Every 2 successes that remain are one deep wound. An odd success is one shallow wound.
+
+\end{enumerate}
+Damage rolls and defensive rolls are made at \textbf{DC 6}. Very few things change this, such as fast movement and some individual features.
+
+
+\begin{example}
+\textbf{Example.} Daria attacks with a rapier. She has Agility 3 and Art of Swords 3, and the rapier lowers her DC to 5. Her target declares a Dodge. She rolls 6 dice and gets 4 successes, and the Dodge removes 1, leaving 3. Her damage pool is 3 dice + 1 weapon die = 4d10, which gives 2 successes. The target wears no armor and takes 1 deep wound.
+
+\end{example}
+
+\begin{draftnote}{todo}{Example: the same attack, three defenses}
+Repeat Daria’s attack against a target who Dodges, one who Blocks with a longsword and Braces, and one who does nothing. A three-column layout would show the trade-offs at a glance.
+
+\end{draftnote}
+
+\section{Ways to attack}
+
+\begin{rulestable}{L{0.177}L{0.065}L{0.758}}{\textbf{Attack} & \textbf{AP} & \textbf{Effect}}
+\textbf{Normal attack} & 1 & One attack against a target within range. \\
+\textbf{Slight attack} & 0.5 & A quicker attack made with half as many dice to hit. Damage dice stay the same. \\
+\textbf{Heavy attack} & 1.5 & Ignores the DC increase from weapon block. If the weapon already ignores it (heavy weapons), gain +2 weapon dice instead. Light weapons cannot make Heavy attacks. \\
+\textbf{Precision attack} & 1.5 & An enemy who dodges this attack has +1 DC on the Dodge. Heavy weapons cannot make Precision attacks. \\
+\textbf{Feint} & 0.5 & A false attack that does no harm. Roll the weapon’s attribute + Performance. You need successes equal to the target’s points in Insight. If you succeed, the target cannot take a reaction against your next attack. \\
+\end{rulestable}
+
+\begin{draftnote}{question}{Question: Feint and Slight attack}
+\begin{itemize}
+\item What does a Feint need against a target with no points in Insight? One success is the natural minimum.
+\item Do you round up or down when halving an odd pool?
+\end{itemize}
+\end{draftnote}
+
+\begin{draftnote}{todo}{Flavor: what each attack looks like}
+One vivid line for each attack type, so players can describe what they do.
+
+\end{draftnote}
+
+\section{Opportunity attacks (0.5 AP)}
+
+You can make a Slight attack as a reaction when an opponent within your melee reach:
+
+
+\begin{itemize}
+\item voluntarily leaves your reach without using careful movement, or
+\item attempts a ranged attack or casts magic.
+
+\end{itemize}
+\section{Flanking}
+
+A creature with two or more enemies in direct melee is \textbf{Distracted} (see Conditions).
+
+
+\begin{draftnote}{todo}{Example: a flanking diagram}
+A small picture of two attackers and one defender, showing the DCs on both sides.
+
+\end{draftnote}
+
+\section{Distance and aim}
+
+These change the attacker’s DC.
+
+
+\begin{rulestable}{L{0.605}L{0.395}}{\textbf{Situation} & \textbf{DC}}
+Close range & No change \\
+Medium range & +1 \\
+Long range & +2 \\
+Extreme range (some weapons only) & +3 \\
+Target behind cover & +1 for each level of cover \\
+Target moved on its last turn & +1 (ranged attacks) \\
+Aim: spend a half action first & −1 on your next ranged attack \\
+\end{rulestable}
+
+\begin{rulenote}{From the drafts}
+Making a \textbf{ranged attack against a target in melee} has +2 DC.
+
+\end{rulenote}
+
+\begin{draftnote}{warning}{Conflict C5: ranged attacks into melee}
+On the website this line reads “Melee vs Short Range target: +2 DC (negated by shield)”, which seems to have been merged with another rule.
+
+\end{draftnote}
+
+\section{Defending yourself}
+
+\begin{rulestable}{L{0.163}L{0.088}L{0.230}L{0.342}L{0.178}}{\textbf{Reaction} & \textbf{Cost} & \textbf{Roll} & \textbf{What it does} & \textbf{Combines with}}
+\textbf{Dodge} & 0.5 AP & Agility + Art of Dodge & Removes one success per success rolled & Nothing \\
+\textbf{Block} & 0.5 AP & None against weapons. Fortitude + Art of Shield against spells & Raises the attacker’s DC by your block value, or reduces spell damage & Brace, Strengthen Psyche \\
+\textbf{Brace} & 0 AP & Fortitude & Removes one success per success rolled & Block \\
+\textbf{Strengthen Psyche} & 0.5 AP & Resolve + Focus & Removes one mental wound success per success rolled & Block \\
+\end{rulestable}
+
+\subsection{Dodge (0.5 AP)}
+
+Roll Agility + Art of Dodge. Against a weapon, your successes cancel the attacker’s to-hit successes. Against a spell that you could plausibly evade, they cancel wound successes. You must take this reaction separately for each attack. It gives the best reduction, but drains your next turn fastest.
+
+
+\subsection{Block (0.5 AP)}
+
+Use a shield, a weapon, or something similar to stop one creature’s melee attacks. The attacker’s DC rises by your block value. With a shield or something similar, you can block ranged attacks as well.
+
+
+You cannot Block while restrained, and you must be able to perceive the attack.
+
+
+\textbf{Blocking spells with a shield.} Against a spell or large effect that a shield could plausibly stop, roll Fortitude + Art of Shield to reduce the incoming damage. You can do this instead of a Dodge or similar reaction.
+
+
+\subsection{Brace (0 AP)}
+
+Roll Fortitude and reduce the damage by your successes. This is your default answer to physical and elemental harm: free, but weaker than getting out of the way.
+
+
+\begin{itemize}
+\item You can Brace a number of times per turn equal to your points in Art of Brace.
+\item You cannot Brace against something you dodged.
+\item You cannot Brace while unaware or restrained.
+
+\end{itemize}
+\begin{draftnote}{question}{Question: Brace}
+\begin{itemize}
+\item Does “per turn” mean once per round, until your next turn starts? Otherwise the uses return on every creature’s turn.
+\item Brace rolls Fortitude alone. Is that intended, with the art only setting the number of uses?
+\end{itemize}
+\end{draftnote}
+
+\subsection{Strengthen Psyche (0.5 AP)}
+
+This is the mind’s counterpart to Brace. Roll Resolve + Focus and reduce the mental wound successes you take. It works against mental, psychic, and fear effects, where physical toughness does nothing. You cannot use it on something you dodged, or while unaware, restrained, or otherwise unable to focus.
+
+
+\subsection{Defensive Stance (all AP)}
+
+This takes your whole turn. You cannot spend AP on anything else, before or after. Until your next turn:
+
+
+\begin{itemize}
+\item Opportunity attacks cost you 0 AP.
+\item Block costs you 0 AP.
+\item You can Dodge as normal.
+
+\end{itemize}
+\begin{draftnote}{todo}{Example: a full round of combat}
+The most important example in the book, and worth a full page. Two characters against two enemies, one complete round. Include initiative, a Feint, a Dodge that costs the next turn, a Block with Brace, flanking, and one deep wound. Put the rule being used in the margin beside each step.
+
+\end{draftnote}
+
+

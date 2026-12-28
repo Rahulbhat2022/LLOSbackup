@@ -1,0 +1,124 @@
+\chapter{Wounds and Recovery}
+
+There are no hit points. You have \textbf{shallow wounds}, \textbf{deep wounds}, and \textbf{mental wounds}, and very few of each.
+
+
+\begin{draftnote}{todo}{Flavor: what a wound means}
+A paragraph describing one shallow, one deep, and one mental wound. Players coming from other games need to feel why three deep wounds is a lot.
+
+\end{draftnote}
+
+\section{How many wounds can you take?}
+
+\begin{draftnote}{warning}{Conflict C1: wound capacity}
+This must be settled first, because every damage number depends on it. There are three versions:
+
+\begin{itemize}
+\item The wounds page: your maximum \textbf{shallow} wounds equal Fortitude. Deep wound slots are counted separately, but never given a number.
+\item The starting resources: your \textbf{total} wounds equal Fortitude, half deep and half shallow.
+\item The monster stat blocks in the campaign notes: shallow wounds equal Fortitude, and deep wounds equal half of that, rounded down. This is the suggested ruling.
+\end{itemize}
+\end{draftnote}
+
+Your mental wound slots equal your \textbf{Resolve}.
+
+
+\section{Taking physical wounds}
+
+Divide the successes that got through by 2. Take that many \textbf{deep wounds}, and one \textbf{shallow wound} if there is a remainder.
+
+
+An \textbf{unconscious} creature does not divide. It takes deep wounds equal to the full number of successes. The same is true of a \textbf{paralyzed} creature that is hit in melee.
+
+
+\begin{example}
+\textbf{Example.} Five successes get through. That is 2 deep wounds and 1 shallow wound. Against an unconscious target, it would be 5 deep wounds.
+
+\end{example}
+
+\section{Shallow wounds}
+
+Shallow wounds are cuts, fractures, and bruises that you can power through without penalty. Accumulate too many, and they turn into a deep wound.
+
+
+\begin{draftnote}{warning}{Gap M13: shallow wounds and dropping}
+“Too many” shallow wounds is not given as a number, and no rule says when a character falls unconscious. Other rules speak of being “reduced to 0 wounds”, which counts in the other direction.
+
+\end{draftnote}
+
+\section{Deep wounds}
+
+Deep wounds are stabs, gashes, and anything else that puts your life in danger. When you take one:
+
+
+\begin{enumerate}
+\item Roll on the deep wound table.
+\item Start a countdown of turns equal to your \textbf{Fortitude}.
+\item If the wound is not secured before the countdown ends, you gain another deep wound.
+
+\end{enumerate}
+If all your deep wound slots are full and the time runs out again, you die.
+
+
+\begin{rulestable}{L{0.056}L{0.326}L{0.618}}{\textbf{d10} & \textbf{Wound} & \textbf{Effect}}
+1 & \textbf{Arterial Hemorrhage}. \emph{Severed major artery, blood spurting.} & Bleeding heavily. Fortitude + Toughness (DC 8). Take another deep wound in rounds equal to successes. All actions +2 DC. Effect stacks on repeat. \\
+2 & \textbf{Massive Laceration}. \emph{Deep gash across vital area.} & Bleeding heavily. Fortitude + Toughness (DC 7). Take another deep wound in rounds equal to successes. All actions +1 DC. Effect stacks on repeat. \\
+3 & \textbf{Internal Bleeding}. \emph{Bleeding internally.} & Fortitude + Toughness (DC 6). Take another deep wound in rounds equal to successes. −1 to all physical actions until treated. Effect stacks on repeat. \\
+4 & \textbf{Compound Fracture}. \emph{Bone fracture.} & Bleeding moderately. Fortitude + Toughness (DC 6) at end of each combat or gain 1 shallow wound. Limb unusable until treated. \\
+5 & \textbf{Deep Stab Wound}. \emph{Weapon lodged deep in muscle or bone.} & Bleeding moderately. −1 DC to actions using affected body part. Moving more than half speed: Fortitude + Toughness (DC 6) or gain 1 shallow wound. \\
+6 & \textbf{Muscle Tear}. \emph{Major muscle group severely damaged.} & Light bleeding. Affected limb +1 DC for all actions. Effect ends naturally after 5 rounds. \\
+7 & \textbf{Bone Crack}. \emph{Hairline fracture in major bone.} & +1 DC when using affected limb for strenuous activity. No immediate bleeding concerns. \\
+8 & \textbf{Flesh Wound}. \emph{Deep cut but missed vital areas.} & Very light bleeding. +1 DC to actions requiring full mobility. \\
+9 & \textbf{Grazing Strike}. \emph{Weapon barely penetrated deeply.} & Surface bleeding only. +1 DC to one specific type of action (GM’s choice based on location). No ongoing effects. \\
+10 & \textbf{Lucky Strike}. \emph{Armor deflected most damage.} & No bleeding. Counts as shallow wound. No mechanical penalties: pure luck saved you from worse. \\
+\end{rulestable}
+
+\begin{draftnote}{warning}{Conflict C3: Deep Stab Wound}
+The table says “−1 DC”, which would make the injured limb \emph{better}. It is almost certainly meant to be +1 DC.
+
+\end{draftnote}
+
+\begin{draftnote}{todo}{Example: bleeding out}
+Follow one deep wound turn by turn: the table roll, the countdown, and an ally securing it with one turn left. Write this once M14 is settled.
+
+\end{draftnote}
+
+\section{Stabilizing a deep wound}
+
+A stabilized wound stops counting down, and its drawback is suppressed. The wound itself remains.
+
+
+If you are wounded again near the same place, roll \textbf{Fortitude + Toughness}. The DC is 6, +1 for every deep wound you have. You need 2 successes, +1 for every deep wound you have. On a failure, the drawback returns.
+
+
+\begin{draftnote}{warning}{Gap M14: how to treat a wound}
+The rules never say how a wound is secured without magic: who can do it, which roll it takes, how long it takes, or what tools are needed. This is the most urgent missing rule after wound capacity.
+
+\end{draftnote}
+
+\section{Mental wounds}
+
+Mental wounds come mostly from spells and magic. There is no shallow version: every one eats directly at the psyche. Each lingering mental spell also occupies one slot. When every slot is full, the creature is effectively brain-dead.
+
+
+Mental wounds are easier to recover from in combat than deep wounds.
+
+
+\begin{draftnote}{warning}{Conflict C19: is mental damage halved?}
+The combat rules halve all remaining successes. The wound rules say that each mental wound is taken directly.
+
+\end{draftnote}
+
+\section{Rest and recovery}
+
+\begin{draftnote}{warning}{Gap M15: rest and recovery}
+Dozens of abilities use short rests, long rests, natural healing, and recovery from mental wounds, but none of these are defined.
+
+\end{draftnote}
+
+\begin{draftnote}{todo}{Flavor: the night after}
+Once the rest rules exist, add a short scene around a campfire. After several pages of injuries, the reader needs a pause.
+
+\end{draftnote}
+
+

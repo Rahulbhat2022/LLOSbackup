@@ -1,0 +1,99 @@
+% codex.sty: everything about how the book LOOKS lives in this file.
+\ProvidesPackage{codex}[2026/12/28 The Codex rulebook style]
+
+% --- 1. Page size -----------------------------------------------------------
+% Page size and base text size are set on the first line of codex.tex.
+\setlrmarginsandblock{24mm}{20mm}{*}   % inner margin (binding), outer margin
+\setulmarginsandblock{22mm}{24mm}{*}   % top, bottom
+\checkandfixthelayout
+
+% --- 2. Fonts ---------------------------------------------------------------
+% Change these two names to any fonts installed on your computer.
+\RequirePackage{fontspec}
+\setmainfont{Liberation Serif}
+\newfontfamily\headingfont{Liberation Serif}
+
+% --- 3. Colors --------------------------------------------------------------
+\RequirePackage[table]{xcolor}
+\definecolor{accent}{HTML}{7A2E1F}     % headings, rules, example bars
+\definecolor{tablehead}{HTML}{EADFD3}
+\definecolor{tablerow}{HTML}{F8F4EF}
+\definecolor{notetodo}{HTML}{DCEBDD}   % flavor and examples to write
+\definecolor{notequestion}{HTML}{DDE7F3}
+\definecolor{notewarning}{HTML}{F8E0D2}
+\definecolor{noteinfo}{HTML}{ECE8F2}
+
+\RequirePackage{array,longtable,multicol,enumitem,microtype}
+\setlength\parindent{0pt}
+\nonzeroparskip
+\setlength\parskip{5pt plus 1pt}
+\setlength\emergencystretch{3em}
+\setlist{itemsep=2pt,topsep=3pt,parsep=0pt,leftmargin=1.4em}
+\setlength\columnsep{8mm}
+\raggedbottom
+\clubpenalty=10000 \widowpenalty=10000
+
+% --- 4. Headings ------------------------------------------------------------
+\newcommand\hstyle{\headingfont\bfseries\color{accent}\raggedright}
+\renewcommand\parttitlefont{\Huge\headingfont\bfseries\color{accent}}
+\renewcommand\partnamefont{\Large\headingfont\color{accent}}
+\renewcommand\partnumfont{\Large\headingfont\color{accent}}
+\makechapterstyle{codex}{%
+  \setlength\beforechapskip{0pt}\setlength\midchapskip{4pt}\setlength\afterchapskip{16pt}%
+  \renewcommand\chapnamefont{\large\headingfont\color{accent}}%
+  \renewcommand\chapnumfont{\large\headingfont\color{accent}}%
+  \renewcommand\chaptitlefont{\Huge\hstyle}%
+  \renewcommand\afterchaptertitle{\par\nobreak\vskip4pt{\color{accent}\hrule height 1pt}\nobreak\vskip\afterchapskip}}
+\chapterstyle{codex}
+\setsecheadstyle{\Large\hstyle}
+\setsubsecheadstyle{\large\hstyle}
+\setsubsubsecheadstyle{\normalsize\hstyle}
+\setsecnumdepth{chapter}
+\maxtocdepth{section}
+
+% --- 5. Page headers and numbers ---------------------------------------------
+\makepagestyle{codex}
+\makeevenhead{codex}{\small\itshape The Codex}{}{}
+\makeoddhead{codex}{}{}{\small\itshape\rightmark}
+\makeevenfoot{codex}{\thepage}{}{}
+\makeoddfoot{codex}{}{}{\thepage}
+\makepsmarks{codex}{\def\chaptermark##1{\markboth{##1}{##1}}\def\sectionmark##1{}}
+\pagestyle{codex}
+
+% --- 6. Boxes ---------------------------------------------------------------
+\newcommand\barframe[1]{\def\FrameCommand{{\color{#1}\vrule width 2.5pt}\hspace{9pt}}%
+  \MakeFramed{\advance\hsize-\width \FrameRestore}}
+% A worked example or a quoted rule.
+\newenvironment{example}{\barframe{accent}\small}{\endMakeFramed}
+% Working notes. #1 = todo, question, warning or info. #2 = title.
+\newenvironment{draftnote}[2]{%
+  \def\FrameCommand{\fboxsep=7pt\colorbox{note#1}}%
+  \MakeFramed{\advance\hsize-\width \FrameRestore}\small\raggedright\textbf{#2}\par}{\endMakeFramed}
+
+% A rule taken from the older drafts. #1 = title.
+\newenvironment{rulenote}[1]{\begin{draftnote}{info}{#1}}{\end{draftnote}}
+
+% --- 7. Tables --------------------------------------------------------------
+\setlength\tabcolsep{5pt}
+\renewcommand\arraystretch{1.25}
+\setlength\LTpre{6pt}\setlength\LTpost{8pt}
+\newcolumntype{L}[1]{>{\raggedright\arraybackslash}p{\dimexpr #1\linewidth-2\tabcolsep}}
+% \begin{rulestable}{columns}{heading row}
+\newenvironment{rulestable}[2]{\footnotesize\rowcolors{2}{white}{tablerow}%
+  \begin{longtable}{#1}\rowcolor{tablehead}#2\\\endhead}{\end{longtable}}
+
+% --- 8. Spells --------------------------------------------------------------
+% \spell{name}{cost}{range}{duration}{damage, or empty}{components}
+\newcommand\spell[6]{\par\spellbreak\gdef\spellbreak{\penalty-100}\vskip9pt plus 2pt%
+  {\noindent\hstyle\large\index{#1}#1\par}\nobreak
+  {\footnotesize\raggedright\interlinepenalty10000
+   \textbf{Cost} #2 \textbullet\ \textbf{Range} #3 \textbullet\ \textbf{Duration} #4%
+   \if\relax\detokenize{#5}\relax\else\ \textbullet\ \textbf{Damage} #5\fi\par\nobreak #6\par}\nobreak\vskip2pt\nobreak}
+\newcommand\spelllevel[1]{\par\penalty-200\addvspace{16pt}%
+  {\noindent\hstyle\Large\strut #1\par}\nobreak\vskip1pt\nobreak{\color{accent}\hrule}\nobreak\vskip4pt\nobreak\spellfirst}
+% The first spell after a level heading must not be separated from it.
+\newcommand\spellfirst{\global\let\spellbreak\nobreak}
+\newcommand\spellbreak{\penalty-100}
+\newcommand\upcast[1]{\par{\small\textbf{Upcast.} #1\par}}
+
+\RequirePackage[hidelinks]{hyperref}
