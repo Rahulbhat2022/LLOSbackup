@@ -146,7 +146,7 @@ There are blank rows that can be used to add custom skills. These are used for s
 3. **Roll and count.** Every die that shows the DC or higher is one **success**
 4. **Factor in 1s and 10s.**
 
-> **Example.** Mara has Agility 3 and Stealth 2. She rolls 5d10 at DC 6 and gets 1, 4, 6, 7 and 10. Since she rolled a 10 she rolls another dice and gets 7. she first gets 3 successes initially and then one additional from the 10 and then removes one from the 1. making her total back to 3. 
+> **Example.** Flo has Agility 3 and Stealth 2. She rolls 5d10 at DC 6 and gets 1, 4, 6, 7 and 10. Since she rolled a 10 she rolls another dice and gets 7. she first gets 3 successes initially and then one additional from the 10 and then removes one from the 1. making her total back to 3. 
 
 
 
@@ -204,15 +204,16 @@ finally he buys the fifth which costs 5 times 5=25
 his total cost then becomes 9+16+25=50. to increase his agility from 2 to 5. 
 
 Example skill
-Melody has 2 points in persuasion. She wants to reach 4 points. 
+Flo has 2 points in persuasion. She wants to reach 4 points. 
 First she buys the third point for point x 2 thus 3 times 2=6
 then she buys the fourth point, it costs 4 times 2=8
 total cost is 6+8=14
 
 example for art
-Zephrine buys has 3 points in insight she wants 5. NOTE APPLY SAME EXPLANATION HERE
--
-
+Zephrine buys has 3 points in insight she wants 5. 
+First she buys the fourth point for point x 3, thus 4 times 3=12
+then she buys the fifth point, it costs 5 times 3=15
+total cost is 12+15=27
 # 3. Time, Actions and Movement
 
 > [!warning] Gap M6: rounds and turn order
@@ -220,6 +221,7 @@ Zephrine buys has 3 points in insight she wants 5. NOTE APPLY SAME EXPLANATION H
 
 A round counts as 6 seconds, during which each character in initiative takes their turn using their total amount of action points. 
 
+Initiative is rolled by rolling 2d10+agility, flat addition of numbers no explosion no diminishing. 
 ## Action points
 
 You do not gain more attacks per action as you improve. You gain more actions. Costs are counted in **action points (AP)**:
@@ -249,19 +251,26 @@ While the first use of movement is free, you can spend additional action points 
 
 Moving more  costs a half action. You can spend several half actions on movement in one turn. Most characters base movement is 10 meters. 
 
-| | Distance | Effect |
-|---|---|---|
-| **Careful movement** | Up to half your speed | No penalties. Leaving an enemy's reach this way does not provoke an opportunity attack. |
-| **Fast movement** | Up to your full speed | +1 DC when blocking an attack, −1 DC when dodging. All your spell DCs rise by 1 if you cast while moving. These do not stack if you move more than once. |
+|                      | Distance              | Effect                                                                                                                                                   |
+| -------------------- | --------------------- | -------------------------------------------------------------------------------------------------------------------------------------------------------- |
+| **Careful movement** | Up to half your speed | No penalties. Leaving an enemy's reach this way does not provoke an opportunity attack.                                                                  |
+| **Fast movement**    | Up to your full speed | +1 DC when blocking an attack, −1 DC when dodging. All your spell DCs rise by 1 if you cast while moving. These do not stack if you move more than once. |
+
+terrain related
+lightly obscured: dim light, fog, cover level 1
+heavily obscured: cover 3, dark.
+
+Cover 1: +1 dc to hit on ranged attacks
+Cover 2 +2 dc to hit on ranged attacks
+Cover 3 +3 dc to hit on ranged attacks
+full cover cant be hit by ranged. 
+
+actions:(all cost one action point)
+hide, need atleast  cover 1.
+help : one ally may help a skill check by adding their points in the skill ontop of the roll.
+skill check: make a skill check that you want to do. 
 
 
-
-## Help
-
-When you take the Help action, you add your skill modifier to each d10 your ally rolls for the relevant check.
-
-> [!warning] Gap M9: Help
-> No AP cost, range or limit is given. Taken literally, this is one of the strongest actions in the game. See the audit before printing it.
 
 ---
 
@@ -279,46 +288,43 @@ Wound capacity is small. Controlling how much of an attack connects matters more
 4. **Brace and soak.** A defender who did not Dodge may **Brace** to remove successes. Then subtract armor and other resistances.
 5. **Wounds.** Whatever is left lands. Every 2 successes are one deep wound, and an odd success is one shallow wound.
 
-> **Example.** Mara attacks with a rapier: Agility 3 + Art of Swords 3, at DC 5 because the rapier gives −1. She rolls 6 dice and gets 4 successes. Her target dodges and removes 1, leaving 3. Damage is 3 dice + 1 weapon die = 4d10, which gives 2 successes. The target wears no armor and takes 1 deep wound.
+> **Example.** Daria attacks with a rapier: Agility 3 + Art of Swords 3, at DC 5 because the rapier gives −1. She rolls 6 dice and gets 4 successes. Her target dodges and removes 1, leaving 3. Damage is 3 dice + 1 weapon die = 4d10, which gives 2 successes. The target wears no armor and takes 1 deep wound.
 
-> [!question] Provisional
-> The DC for damage rolls and for defensive rolls is not stated. This book assumes DC 6 for both. See M10.
+The dc for damage rolls and defensive rolls is 6. Very few things change this, like fast movement, some individual features may impact this. 
 
-> [!warning] Conflict C20: when to declare a Block
-> The combat guide has the defender react after the to-hit roll, but Block changes that roll's DC. Declaring defences before the roll solves this.
+When a attacker declares an attack the defender must declare dodge or block when they are about to roll to hit. brace is declared after damage is rolled as it is the last line of defence. 
 
 ## Ways to attack
 
-| Attack | AP | Effect |
-|---|---|---|
-| **Normal attack** | 1 | One attack against a target within range. |
-| **Slight attack** | 0.5 | A quicker attack made with half as many dice to hit. |
-| **Heavy attack** | 1.5 | Ignores the DC increase from weapon block. If the weapon already ignores it (rock weapons), gain +2 weapon dice instead. Scissor weapons cannot make Heavy attacks. |
-| **Precision attack** | 1.5 | An enemy who dodges this attack has +1 DC on the dodge. Rock weapons cannot make Precision attacks. |
-| **Feint** | 1 | Make an attack roll that does not harm the target, though it counts as an attack. The next attack against that target gains dice equal to half your successes. |
+| Attack               | AP  | Effect                                                                                                                                                                                                                                         |
+| -------------------- | --- | ---------------------------------------------------------------------------------------------------------------------------------------------------------------------------------------------------------------------------------------------- |
+| **Normal attack**    | 1   | One attack against a target within range.                                                                                                                                                                                                      |
+| **Slight attack**    | 0.5 | A quicker attack made with half as many dice to hit. Same amount of dice for damage.                                                                                                                                                           |
+| **Heavy attack**     | 1.5 | Ignores the DC increase from weapon block. If the weapon already ignores it (heavy weapons), gain +2 weapon dice instead. light weapons cannot make Heavy attacks.                                                                             |
+| **Precision attack** | 1.5 | An enemy who dodges this attack has +1 DC on the dodge. Heavy weapons cannot make Precision attacks.                                                                                                                                           |
+| **Feint**            | 0.5 | Make an attack roll that does not harm the target, roll weapon attribute+performance needing successes equal to the amount of points the enemy has in the insight skill. On success the enemy cannot take a reaction against your next attack. |
 
-> [!info] From the drafts
-> Slight attacks were originally limited to dual wielding (with scissor weapons) and opportunity attacks. The website lists the Slight attack as a normal option for anyone. See Weapons for the rock, paper and scissor attributes that several of these attacks refer to.
 
-> [!warning] Conflict C7: two Feints
-> The website lists Feint twice. The first entry contains the concentration rule by mistake and has been left out here.
+
+
 
 ## Opportunity attacks (0.5 AP)
 
 You may make a Slight attack as a reaction when an opponent within your melee reach:
 
 - voluntarily leaves your reach without using careful movement,
-- attempts a ranged attack, or
-- casts magic.
+- attempts a ranged attack, or casts magic.
 
 ## Flanking
 
 When a creature has two or more enemies in direct melee:
-
-- Its own DC against those enemies rises by 1 for every enemy beyond the first, to a maximum DC of 10.
-- Enemies attacking it have their DC lowered by 1. This does not grow with more attackers.
 - It counts as **Distracted**.
 
+**Conditions:**
+Distracted: +1 dc to hit enemies, -1 dc to get hit. +1 dc to all mental skill checks
+Dazed: +2 dc to hit enemies, -2 dc to get hit. +2 dc to all mental skill checks, movement is halved. half less action point per turn. 
+Stunned: +3 dc to hit enemies, -3 dc to get hit. +3 dc to all mental skill checks, Cannot move, 1 less action point per turn. Cannot take reactions. 
+Paralyzed: -4 dc to get hit, cannot take any actions. Any hit within melee deals all the successes as flat deep wounds(ie 3 successes on damage become 3 deep wounds instead of 1 deep wound and a shallow wound).
 ## Cover, distance and aim
 
 | Situation | Effect on the attacker's DC |
@@ -341,38 +347,33 @@ When a creature has two or more enemies in direct melee:
 
 # 5. Defending Yourself
 
-| Reaction | Cost | Roll | What it does | Combines with |
-|---|---|---|---|---|
-| **Dodge** | 0.5 AP | Agility + Dodge | Removes one success per success rolled | Nothing |
-| **Block** | 0.5 AP | None | Raises the attacker's DC by your block value | Brace, Strengthen Psyche |
-| **Brace** | 0 AP | Fortitude | Removes one success per success rolled | Block |
-| **Strengthen Psyche** | 0.5 AP | Resolve + Focus | Removes one mental wound success per success rolled | Block |
-| **Riposte** | 1 AP | An attack | You take the hit, then strike back | Not stated |
+| Reaction              | Cost   | Roll            | What it does                                        | Combines with            |
+| --------------------- | ------ | --------------- | --------------------------------------------------- | ------------------------ |
+| **Dodge**             | 0.5 AP | Agility + Dodge | Removes one success per success rolled              | Nothing                  |
+| **Block**             | 0.5 AP | None            | Raises the attacker's DC by your block value        | Brace, Strengthen Psyche |
+| **Brace**             | 0 AP   | Fortitude       | Removes one success per success rolled              | Block                    |
+| **Strengthen Psyche** | 0.5 AP | Resolve + Focus | Removes one mental wound success per success rolled | Block                    |
+
 
 ## Dodge (0.5 AP)
 
-Roll Agility + Dodge. Against a weapon, your successes cancel the attacker's to-hit successes. Against a spell you could plausibly evade, they cancel wound successes. You must take this reaction separately for each creature attacking you. It gives the best reduction and drains your next turn fastest.
+Roll Agility + Dodge. Against a weapon, your successes cancel the attacker's to-hit successes. Against a spell you could plausibly evade, they cancel wound successes. You must take this reaction separately for each individual attack. It gives the best reduction and drains your next turn fastest.
 
-> [!warning] Conflict C17: one attack or one attacker?
-> The website says once per attacking creature. The drafts say half an action per attack.
 
 ## Block (0.5 AP)
 
-Use a shield, or something similar, to stop one creature's melee or ranged attacks. The attacker's DC rises by your block value. You cannot block while restrained, and you must be able to perceive the attack.
+Use a shield, weapon or something similar, to stop one creature's melee attacks. If you wield a shield or something similar you can block ranged attacks as well. The attacker's DC rises by your block value. You cannot block while restrained, and you must be able to perceive the attack.
 
-Against a spell or large effect that a shield could plausibly stop, Block combines with Brace or Strengthen Psyche and strengthens that roll.
+Shield specific:
+Against a spell or large effect that a shield could plausibly stop, Block allows you to make a fortitude+points in shield art, to reduce the incoming damage, instead of having to roll a dodge or similar. 
 
-> [!warning] Conflict C4: Block against spells
-> The actions page says to add your shield's value as extra **dice**. The combat guide and spell rules say to add it as automatic **successes**. The second is about twice as strong.
-
-> [!warning] Conflict C15: blocking with a weapon
-> Most melee weapons have a block value, and the Heavy attack ignores "weapon block". Block itself asks for "a shield or similar". It is not stated whether weapon block costs a reaction or is always on, or whether a weapon can stop arrows (the shield's own entry suggests only shields can).
 
 ## Brace (0 AP)
 
 Roll Fortitude and reduce the damage by your successes. This is your default answer to physical and elemental harm: free, but weaker than getting out of the way.
 
-- You can Brace a number of times per encounter equal to your points in Art of Brace.
+- You can Brace a number of times per turn
+- equal to your points in Art of Brace.
 - You cannot Brace against something you dodged.
 - You cannot Brace while unaware or restrained.
 
@@ -380,20 +381,16 @@ Roll Fortitude and reduce the damage by your successes. This is your default ans
 
 The mind's counterpart to Brace. Roll Resolve + Focus and reduce the mental wound successes you take. It works against mental, psychic and fear effects, where physical toughness does nothing. You cannot use it on something you dodged, or while unaware, restrained or otherwise unable to focus.
 
-## Riposte (1 AP)
 
-Do not add your defence value to the attacker's DC. Let the attack finish and take any injuries. If you can still fight, make a normal attack in return. Rock weapons cannot riposte.
+# Defensive Stance (all AP)
 
-## Defensive Stance (all AP)
-
-This takes your whole turn. You cannot spend AP on anything else, before or after, unless you exert yourself. Until your next turn:
+This takes your whole turn. You cannot spend AP on anything else, before or after. Until your next turn:
 
 - Opportunity attacks cost you 0 AP.
 - Block costs you 0 AP.
 - You can dodge as normal.
 
-> [!warning] Gap M12: exerting yourself
-> "Exert" appears only here and is never explained.
+
 
 ---
 
