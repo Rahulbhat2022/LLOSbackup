@@ -63,6 +63,8 @@ Everything in a colored box is a working note. The print version of the PDF hide
 > [!todo] Flavor: opening scene
 > Half a page of fiction before any rules. Show ordinary people taking a real risk, so the reader feels the tone before seeing a number.
 
+
+You gaze up onto the sky and see two suns looking back at you. One the large radiant one, warming the skin on your body and lighting up the world. The other far different, out from it spills strands of blue strings that permeate the world around you. You call out to the strings, it is as if they can hear you, the beckon at your call drawing towards your fingers asking you to call at their power. You form the weave as you twists your hands into elaborate signs. And focus them onto the unlit firewood in front of you. The spell ignite into a 
 # 1. Introduction
 
 > [!todo] To write: what this game is
