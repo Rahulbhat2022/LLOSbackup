@@ -1,12 +1,11 @@
-\chapter{The Core Roll}
+\chapter{The Core Roll}\color{ink}
+\begin{multicols}{2}
 
 Everything uncertain in this game is settled with a handful of ten-sided dice.
 
 
-\begin{draftnote}{todo}{Flavor: when to roll}
-A few sentences on when dice come out: only when the outcome is uncertain and failure would be interesting. Contrast climbing a ladder with climbing it in a storm while someone shoots at you.
+You try not looking down as the pit you are climbing out of reaches far far down. One wrong move would lead to your certain death. The next ledge is right out of your reach, just a small jump would be enough, but would leave your footing unstable, roll well enough and you may make it out alive. 
 
-\end{draftnote}
 
 \section{Making a check}
 
@@ -19,7 +18,7 @@ A few sentences on when dice come out: only when the outcome is uncertain and fa
 
 \end{enumerate}
 \begin{example}
-\textbf{Example.} Flo has Agility 3 and Stealth 2. She rolls 5d10 at DC 6 and gets 1, 4, 6, 7, and 10. That is three successes. The 10 lets her roll another die, which shows a 7, for a fourth success. The 1 then takes one away, leaving her with three.
+\textbf{Example.} Victor has Agility 3 and Sneaking 2. He rolls 5d10 at DC 6 and gets 1, 4, 6, 7, and 10. That is three successes. The 10 lets him roll another die, which shows a 7, for a fourth success. The 1 then takes one away, leaving him with three.
 
 \end{example}
 
@@ -36,38 +35,48 @@ Two numbers decide how difficult a check is, and they do different jobs.
 A rule that says \textbf{+1 DC} makes the roll harder. A rule that says \textbf{−1 DC} makes it easier.
 
 
-The DC can never go below 2 or above 10. This means that a 1 always fails.
+The DC can never go below 2 or above 10. This means that a 1 always fails, and 10 always succeeds. 
 
 
-\begin{draftnote}{todo}{Example: turning each dial}
-One lock, two situations. Picking a simple lock in the dark raises the DC. Picking a masterwork lock in good light raises the successes needed. Seeing them side by side makes the difference clear.
+\begin{example}
+\textbf{Example.} Jack has five dice for picking locks. In a pitch-dark cellar he finds a simple lock. He only needs \textbf{two successes}, but he is working by touch, so the GM raises the \textbf{DC to 8}. Upstairs, in good light, he finds a masterwork lock. Nothing is in his way, so the \textbf{DC stays at 6}, but the lock has many parts and needs \textbf{five successes}.
 
-\end{draftnote}
+
+The dark makes every die less likely to help. The masterwork lock asks for more dice to help at once. Jack opens the first lock about 4 times in 10, and the second less than 1 time in 10.
+
+\end{example}
 
 \section{Tens and ones}
 
 \begin{itemize}
-\item \textbf{Exploding dice.} When you roll a 10, keep that success and roll another die. The new die can earn another success, but it can also show a 1 and reduce your total.
-\item \textbf{Diminishing ones.} Each 1 you roll subtracts one success from your total.
+\item \textbf{Exploding dice.} When you roll a 10, keep that success and roll another die. The new die can earn another success, but it can also show a 1 and reduce your total. This also means that the second roll explodes again. 
+\item \textbf{Diminishing ones.} Each 1 you roll subtracts one success from your total. 
+\item \textbf{Crit fail}. Diminishing ones may reduce your total successes to the negatives. This counts as a critical failure, meaning there is something that goes more wrong than expected. 
 \item \textbf{Untouchable tens.} A success from a 10 cannot be removed by a diminishing one.
 
 \end{itemize}
-\begin{draftnote}{question}{Question: how far do these rules reach?}
-\begin{itemize}
-\item Does a second 10 explode again? The table below assumes that it does.
-\item Can ones bring the total below zero? The table assumes that they cannot.
-\item Do tens and ones count on damage and defense rolls as well? Only initiative is stated as an exception, so this draft assumes that they do.
-\end{itemize}
-\end{draftnote}
+These rules apply to all d10 rolls in this system, the only exception is initiative. 
 
-\begin{rulestable}{L{0.078}L{0.180}L{0.256}L{0.233}L{0.253}}{\textbf{DC} & \textbf{Chance per die} & \textbf{Average successes with 5 dice} & \textbf{Chance of at least 1 success} & \textbf{Chance of at least 3 successes}}
+
+\begin{example}
+\textbf{Example: an untouchable ten.} Artyom rolls 1, 1, 1, 4, and 10. The 10 explodes into a 3, which adds nothing. The three 1s have no other successes to take, and they cannot touch the 10. He keeps one success.
+
+\end{example}
+
+\begin{example}
+\textbf{Example: a critical failure.} Later he rolls 1, 1, 3, 5, and 7 at DC 6. The 7 is a success, but the two 1s take away two. His total is −1. He does not just fail to calm the horse. It bolts, with the tent still tied to its saddle.
+
+\end{example}
+
+
+\begin{smalltable}{L{0.078}L{0.180}L{0.256}L{0.233}L{0.253}}{\textbf{DC} & \textbf{Chance per die} & \textbf{Average successes with 5 dice} & \textbf{Chance of at least 1 success} & \textbf{Chance of at least 3 successes}}
 5 & 60\% & 2.8 & 92\% & 58\% \\
-\textbf{6} & \textbf{50\%} & \textbf{2.3} & \textbf{87\%} & \textbf{43\%} \\
-7 & 40\% & 1.8 & 81\% & 30\% \\
-8 & 30\% & 1.4 & 72\% & 17\% \\
-9 & 20\% & 0.9 & 59\% & 8\% \\
-10 & 10\% & 0.6 & 41\% & 3\% \\
-\end{rulestable}
+\textbf{6} & \textbf{50\%} & \textbf{2.3} & \textbf{87\%} & \textbf{44\%} \\
+7 & 40\% & 1.7 & 81\% & 30\% \\
+8 & 30\% & 1.2 & 71\% & 17\% \\
+9 & 20\% & 0.7 & 59\% & 8\% \\
+10 & 10\% & 0.2 & 41\% & 3\% \\
+\end{smalltable}
 
 \section{Degrees of success}
 
@@ -79,11 +88,18 @@ The number of successes also tells you how good the result is.
 \item \textbf{Going beyond.} Rolling more successes than you need can bring an added bonus, if the situation allows it.
 
 \end{itemize}
-\begin{draftnote}{todo}{Example: one check, three results}
-Take a single check that needs 3 successes, such as talking your way past a guard. Describe what happens with 1, 3, and 5 successes.
+\begin{example}
+\textbf{Example.} Siobhan stands in the pit. She jumps for the ledge above her with Agility + Tumbling, and the GM says she needs \textbf{three successes}.
 
-\end{draftnote}
 
+\begin{itemize}
+\item \textbf{−1, a critical failure.} The ledge breaks away in her hands. She falls on her arm dislocating her shoulder. She takes a shallow wound.
+\item \textbf{0 failing}. She does not quite reach the ledge but lands back on her feet. Perhaps she needs to try something else.
+\item \textbf{1, falling short.} She fails forward. Her fingers catch the edge and she hangs there, but now she can see a better hold. Her next attempt has −1 DC.
+\item \textbf{3, a success.} She manages to catch the ledge comfortably.
+\item \textbf{5, going beyond.} She lands well enough to turn around, and tell the next person exactly where to reach for, giving them a -1 to their dc. 
+\end{itemize}
+\end{example}
 \section{Other changes to a roll}
 
 \begin{itemize}
@@ -92,16 +108,36 @@ Take a single check that needs 3 successes, such as talking your way past a guar
 \item \textbf{Lost successes} are taken from the total after you roll.
 
 \end{itemize}
-\section{Opposed checks}
+\section{Contested checks}
 
-\begin{draftnote}{warning}{Gap M3: opposed checks}
-Several rules call for “contested” or “opposed” rolls. Counterspell is the only one that explains itself: both sides roll, and the higher number of successes wins. Ties are not covered.
+This system is much like a tug of war. Each roll usually has an opposing check in one way or the other. These opposing rolls may become quite prevalent in certain situations when you are making a skill check against an enemy or when an enemy is making a skill roll towards you.
 
-\end{draftnote}
-
-\begin{draftnote}{todo}{Example: an opposed check}
-Once the rule is settled, show a sneaking character against an alert guard, including a tie.
-
-\end{draftnote}
+These opposed rolls are made with the skill which is relevant to what you or the enemy are attempting, and then opposed by whatever skill is relevant to oppose it. The relevant skills are whichever are most relevant to the character making the check. 
 
 
+Depending on the roll the difference may be used to deal an equal amount of damage as the difference. A tie generally means that the one attempting the check does not succeed. 
+
+
+
+\begin{example}
+\textbf{Example.} Jack wants to slip past a guard. He rolls Agility + Sneaking, and the guard opposes him with Wits + Awareness.
+
+
+\begin{itemize}
+\item \textbf{Jack wins.} He rolls 2, 4, 6, 8, and 9 for three successes. The guard rolls 3, 5, 6, and 7 for two. He is through the gate before the guard turns around.
+\item \textbf{A tie.} If the guard had rolled three successes as well, He is seen in the corner of the guards eye. He is the one attempting something, so a tie goes against him. 
+\end{itemize}
+\end{example}
+
+\begin{example}
+\textbf{Example 2.} The beast wishes to crush John by pinning him to the cavern wall. The creature rolls a Strength + Athletics, and John may oppose with a Strength + Athletics, or an Agility + Tumbling, given his paladin nature he channels resolve within to attempt to escape using his resolve + Athletics. 
+
+
+\begin{itemize}
+\item \textbf{John wins.} He rolls 2, 4, 6, 8, and 9 for three successes. The beast rolls 2 successes, John manages to push
+\item \textbf{A Tie}. Both the creature and John roll 3 successes. With this John manages to narrowly escape the creature pinning him.
+\item \textbf{The creature wins} John rolls 1 success. The creature rolls 3 successes. The creature pins and pushes John towards the rocky cavern wall as one of John’s ribs give in. John takes damage equal to the difference. 3 successes removing John’s 1 success resulting in John taking 2 successes, which lead to him taking one deep wound. 
+\end{itemize}
+\end{example}
+
+\end{multicols}

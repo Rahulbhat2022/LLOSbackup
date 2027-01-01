@@ -1,21 +1,65 @@
-\chapter{Turns, Actions, and Movement}
+\chapter{Turns, Actions, and Movement}\color{ink}
+\begin{multicols}{2}
 
 \section{Rounds and initiative}
 
 A round lasts about 6 seconds. During a round, each character in the initiative order takes one turn and can spend all of their action points.
 
 
-To set the order, everyone rolls \textbf{2d10 + Agility}. Add the numbers together for a total. This is a flat sum, not a dice pool, so tens do not explode and ones do not diminish. The highest total goes first.
+To set the order, everyone rolls \textbf{2d10 + Agility or Wits}. Each player chooses which of the two to use: some people move first because they are quick, others because they saw it coming. Add the numbers together for a total. This is a flat sum, not a dice pool, so tens do not explode and ones do not diminish. The highest total goes first.
 
 
-\begin{draftnote}{question}{Question: ties and surprise}
-Who goes first on a tie? Some abilities also mention a surprise round, which has no rule yet.
+\textbf{Ties.} If two totals are the same:
 
-\end{draftnote}
 
-\begin{draftnote}{todo}{Example: rolling initiative}
-Three characters roll. This is the only roll in the game that adds the dice together, so it needs an example.
+\begin{itemize}
+\item \textbf{With an enemy:} the enemy goes first.
+\item \textbf{With an ally:} decide between you. If you cannot agree, whoever has more points in Agility goes first. If you are still tied, each of you rolls a d10, and the higher roll goes first.
 
+\end{itemize}
+\begin{example}
+\textbf{Example.} The thing in the trees attacks, and everyone rolls 2d10.
+
+
+\begin{itemize}
+\item \textbf{Siobhan} rolls 4 and 8 and adds Agility 3, for \textbf{15}.
+\item \textbf{The creature} rolls 2 and 7 and adds Agility 2, for \textbf{11}.
+\item \textbf{Victor} rolls 1 and 7. He saw it coming, so he adds Wits 3, for \textbf{11}. The 1 takes nothing away here. It is simply a 1.
+\item \textbf{Jack} rolls 1 and 4 and adds Agility 3, for \textbf{8}.
+\item \textbf{John} rolls 5 and 1 and adds Agility 2, for \textbf{8}.
+
+\end{itemize}
+Siobhan goes first. Victor is tied with the creature, so the creature goes before him. Jack and John are tied and both want to go first. Jack has more Agility, so he does. The order is Siobhan, the creature, Victor, Jack, John.
+
+\end{example}
+
+\subsection{The surprise round}
+
+If you are hidden and get the jump on an enemy, you act before initiative is rolled. You do not get a whole round. Each hidden character \textbf{readies one noticeable effect: one attack or one spell}. When you unleash it, you roll initiative and enter combat.
+
+
+Until then, the enemy is \textbf{unaware}. An unaware creature \textbf{cannot take reactions}, unless it has the \textbf{Attentive} feature.
+
+
+\begin{itemize}
+\item \textbf{Strike together.} If you all unleash your readied actions at roughly the same time, the enemy is unaware for every one of them. This ends the surprise round.
+\item \textbf{Or wait.} You can hold on to your readied action after the others strike. You stay out of the initiative order until you use it. But the fight has started, and the enemy may no longer be unaware when your moment comes.
+
+\end{itemize}
+\begin{example}
+\textbf{Example.} Jack, Siobhan, and Victor lie in the bracken, and the creature has not seen them. Jack readies his bow, Siobhan her rapier, and Victor a spell. Jack whistles. He shoots and Siobhan lunges in the same breath, so the creature cannot react to either of them. They both roll initiative.
+
+
+Victor waits for a clearer line. He keeps his spell ready and stays out of the initiative order. When he casts it a few moments later, the creature is wide awake. It is no longer unaware, and it can react. Now Victor rolls initiative too.
+
+\end{example}
+
+\begin{draftnote}{question}{Question: features}
+\begin{itemize}
+\item What are features like Attentive called? They work like the feats or merits of other games. Ideas: \textbf{Knacks}, \textbf{Edges}, \textbf{Marks}, \textbf{Threads}, \textbf{Scars}, \textbf{Instincts}.
+\item Does Attentive only allow reactions while unaware, or does it do more?
+\item If you wait, do you join the order in the same round or the next one?
+\end{itemize}
 \end{draftnote}
 
 \section{Action points}
@@ -40,14 +84,24 @@ Every character starts with \textbf{1 action, 1 half action, 1 movement, and 1 i
 \item \textbf{Action (1 AP).} Your main unit of activity: attack, use a feature, or work on a spell. Some spells take several actions. Skilled casters can cast in one action what takes others two.
 \item \textbf{Half action (0.5 AP).} Used for extra movement, quick spells, and many reactions.
 \item \textbf{Movement.} Your first movement each turn is free. You can spend half actions to move further.
-\item \textbf{Interact.} Draw a weapon, grab a shield, or pick up an object. You can also use it for a basic skill check, such as a Perception check of your surroundings. You have one per turn by default.
-\item \textbf{Free action.} Costs nothing and is usually a one-off: a surprise attack on an unaware creature, a few words to an ally, or a quick skill check. The GM decides what qualifies. Free actions cannot be stacked or repeated freely.
+\item \textbf{Interact.} Draw a weapon, grab a shield, or pick up an object. You have one per turn by default.
+\item \textbf{Free action.} Costs nothing and is usually a one-off: a surprise attack on an unaware creature, a few words to an ally, or an instinctive skill check. The GM decides what qualifies. Free actions cannot be stacked or repeated freely.
 
 \end{itemize}
-\begin{draftnote}{question}{Question: three ways to make a skill check}
-A check can be a free action (“quick”), an interact (“basic”), or a full action. What separates them? One example of each would settle it.
+\subsection{Skill checks in combat}
 
-\end{draftnote}
+What a check costs depends on whether you choose to do it.
+
+
+\begin{itemize}
+\item \textbf{Instinctive checks are free.} Your body or mind does it before you decide to: catching your balance, or noticing a sound behind you.
+\item \textbf{Active checks cost 1 action.} You set out to do something: search for a hidden enemy, force a door, or talk someone into lowering their weapon.
+
+\end{itemize}
+\begin{example}
+\textbf{Example.} The floor gives way under Siobhan. Keeping her feet is instinct, so she rolls Agility + Tumbling as a free action. On her turn she wants to work out where the floor will still hold. That is a choice, so it costs her an action.
+
+\end{example}
 
 \section{Common actions}
 
@@ -55,15 +109,43 @@ Each of these costs \textbf{1 action}.
 
 
 \begin{itemize}
-\item \textbf{Hide.} You need at least cover level 1.
-\item \textbf{Help.} One ally can help with a skill check by adding their points in that skill to the roll.
-\item \textbf{Skill check.} Make a skill check of your choice.
+\item \textbf{Hide.} You need at least cover level 1. See \emph{Hiding} below.
+\item \textbf{Help.} One ally can help with a skill check. They add extra dice to the roll, one for each point they have in that skill.
+\item \textbf{Skill check.} Make an active skill check of your choice.
 
 \end{itemize}
-\begin{draftnote}{question}{Question: Help and Hide}
+\begin{example}
+\textbf{Example.} John is trying to lift a fallen beam with Strength + Athletics, a pool of 6 dice. Victor has 2 points in Athletics and spends his action to Help. John rolls 8 dice.
+
+\end{example}
+
+\section{Hiding}
+
+To hide, roll \textbf{Agility + Sneaking} and remember your total. While you are hidden from an enemy:
+
+
 \begin{itemize}
-\item Does Help add its points as extra \textbf{dice}, or as automatic \textbf{successes}? A success is worth more than two dice.
-\item What does Hide roll, and against what? What does being hidden give you?
+\item \textbf{It is Distracted.} Its attacks have +1 DC, and attacks against it have −1 DC (see Conditions).
+\item \textbf{It cannot target you directly.} It has to find you first, or attack blindly.
+
+\end{itemize}
+\textbf{Finding you.} Searching is an active check, so it costs an action. The enemy rolls Wits + Awareness and must beat your total. On a tie, you stay hidden.
+
+
+\textbf{Attacking blindly.} An enemy that only guesses where you are can swing or shoot at that spot with \textbf{+3 DC}, on top of the +1 for being Distracted. If it guesses the wrong spot, it misses.
+
+
+\begin{example}
+\textbf{Example.} Jack slips behind a fallen trunk and rolls 3 successes to hide. The creature spends an action to search and also gets 3. That is a tie, so it does not find him. It lashes out at the trunk anyway. Its DC is normally 6, but now it is 6 + 3 + 1 = 10.
+
+\end{example}
+
+\begin{draftnote}{question}{Question: hiding}
+\begin{itemize}
+\item \textbf{+3 DC} for blind attacks is a suggestion. It matches heavy darkness, and together with Distracted it brings a normal attack to DC 10.
+\item The two rolls are taken from the contested check example in chapter 2. Confirm them.
+\item What ends hiding, apart from being found? The natural answer is leaving cover, attacking, or casting a spell.
+\item Is the enemy Distracted against everyone, or only against you? As written, your allies benefit too.
 \end{itemize}
 \end{draftnote}
 
@@ -82,29 +164,27 @@ Follow one character through a full round. They dodge twice, start their turn wi
 
 \end{draftnote}
 
+\end{multicols}
+\needspace{9\baselineskip}
 \section{Movement}
 
 Most characters have a base movement of \textbf{10 meters}. Your first movement each turn is free, and each further movement costs a half action.
 
 
-\begin{rulestable}{L{0.160}L{0.203}L{0.637}}{ & \textbf{Distance} & \textbf{Effect}}
+\begin{rulestable}{L{0.166}L{0.214}L{0.619}}{ & \textbf{Distance} & \textbf{Effect}}
 \textbf{Careful movement} & Up to half your speed & No penalties. Leaving an enemy’s reach this way does not provoke an opportunity attack. \\
-\textbf{Fast movement} & Up to your full speed & +1 DC when blocking an attack, −1 DC when dodging. All your spell DCs rise by 1 if you cast while moving. These do not stack if you move more than once. \\
+\textbf{Fast movement} & Up to your full speed & −1 DC when dodging. All your spell DCs rise by 1 if you cast while moving. These do not stack if you move more than once. \\
 \end{rulestable}
-
-\begin{draftnote}{question}{Question: blocking while moving fast}
-Block has no roll of its own, so “+1 DC when blocking” has nothing to apply to. Should your block value be 1 lower instead?
-
-\end{draftnote}
+\begin{multicols}{2}
 
 \section{Cover and visibility}
 
-\begin{rulestable}{L{0.312}L{0.688}}{\textbf{Cover} & \textbf{Effect on ranged attacks against you}}
+\begin{smalltable}{L{0.312}L{0.688}}{\textbf{Cover} & \textbf{Effect on ranged attacks against you}}
 \textbf{Level 1} & +1 DC to hit \\
 \textbf{Level 2} & +2 DC to hit \\
 \textbf{Level 3} & +3 DC to hit \\
 \textbf{Full cover} & You cannot be hit \\
-\end{rulestable}
+\end{smalltable}
 
 \begin{itemize}
 \item \textbf{Lightly obscured:} dim light or fog. Counts as cover level 1.
@@ -117,3 +197,4 @@ One object for each level, such as a chair, a low wall, and an arrow slit. An il
 \end{draftnote}
 
 
+\end{multicols}

@@ -1,99 +1,210 @@
 % codex.sty: everything about how the book LOOKS lives in this file.
-\ProvidesPackage{codex}[2026/12/28 The Codex rulebook style]
+% The idea: the book is lit by two suns. The golden sun lights the ordinary rules;
+% the blue sun, the Source, lights everything about magic. Strings join the two.
+\ProvidesPackage{codex}[2026/12/30 The Source rulebook style]
 
 % --- 1. Page size -----------------------------------------------------------
 % Page size and base text size are set on the first line of codex.tex.
-\setlrmarginsandblock{24mm}{20mm}{*}   % inner margin (binding), outer margin
+\setlrmarginsandblock{23mm}{18mm}{*}   % inner margin (binding), outer margin
 \setulmarginsandblock{22mm}{24mm}{*}   % top, bottom
 \checkandfixthelayout
 
 % --- 2. Fonts ---------------------------------------------------------------
-% Change these two names to any fonts installed on your computer.
+% The same two typefaces as the website. The files are in fonts/.
 \RequirePackage{fontspec}
-\setmainfont{Liberation Serif}
-\newfontfamily\headingfont{Liberation Serif}
+\setmainfont{EBGaramond}[Path=fonts/, Extension=.otf, Scale=1.06, Numbers=Lining,
+  UprightFont=*-Regular, ItalicFont=*-Italic, BoldFont=*-SemiBold, BoldItalicFont=*-BoldItalic]
+\newfontfamily\headingfont{IMFeENrm28P.ttf}[Path=fonts/, ItalicFont=IMFeENit28P.ttf,
+  BoldFont=IMFeENrm28P.ttf, SmallCapsFont=IMFeENsc28P.ttf]
+% The big titles: the book, the parts, and the chapters. To try another, change this
+% one name. "Title font samples.pdf" shows the choices: Almendra-Bold, Metamorphous-Regular,
+% UncialAntiqua-Regular, PirataOne-Regular, MarcellusSC-Regular, CormorantSC-SemiBold,
+% CinzelDecorative-Bold, Fondamento-Regular
+\newcommand\titlefontname{CinzelDecorative-Bold}
+\newfontfamily\titlefont{\titlefontname.ttf}[Path=fonts/]
+% The decorated first letter of a passage. "First letter samples.pdf" shows the choices:
+% Konanur, GoudyIn, MorrisIn, Rothdn, EileenBl
+\newcommand\initialfontname{Konanur}
+\font\initialfont="[fonts/\initialfontname.pfb]" at 40pt
+\linespread{1.04}
 
 % --- 3. Colors --------------------------------------------------------------
 \RequirePackage[table]{xcolor}
-\definecolor{accent}{HTML}{7A2E1F}     % headings, rules, example bars
-\definecolor{tablehead}{HTML}{EADFD3}
-\definecolor{tablerow}{HTML}{F8F4EF}
+\definecolor{ink}{HTML}{2B221C}        % text, trees
+\definecolor{ember}{HTML}{8A3216}      % headings
+\definecolor{sungold}{HTML}{C08A2E}    % the golden sun
+\definecolor{sourceblue}{HTML}{2C5F94} % the Source
+\definecolor{paper}{HTML}{FBF6EC}      % page tint in the draft
 \definecolor{notetodo}{HTML}{DCEBDD}   % flavor and examples to write
 \definecolor{notequestion}{HTML}{DDE7F3}
 \definecolor{notewarning}{HTML}{F8E0D2}
 \definecolor{noteinfo}{HTML}{ECE8F2}
+% Which sun lights this chapter? build.py calls one of these before each chapter.
+\newcommand\sunlight{\color{ink}\colorlet{accent}{ember}\colorlet{glow}{sungold}%
+  \colorlet{tablehead}{sungold!24!white}\colorlet{tablerow}{sungold!8!white}}
+\newcommand\sourcelight{\color{ink}\colorlet{accent}{sourceblue!85!black}\colorlet{glow}{sourceblue}%
+  \colorlet{tablehead}{sourceblue!18!white}\colorlet{tablerow}{sourceblue!6!white}}
+\AtBeginDocument{\sunlight}
 
-\RequirePackage{array,longtable,multicol,enumitem,microtype}
+\RequirePackage{array,longtable,multicol,enumitem,microtype,tikz}
 \setlength\parindent{0pt}
 \nonzeroparskip
-\setlength\parskip{5pt plus 1pt}
+\setlength\parskip{4.5pt plus 1pt}
 \setlength\emergencystretch{3em}
-\setlist{itemsep=2pt,topsep=3pt,parsep=0pt,leftmargin=1.4em}
+\setlist{itemsep=2pt,topsep=3pt,parsep=0pt,leftmargin=1.3em}
+\setlist[itemize,1]{label={\color{glow}\textbullet}}
 \setlength\columnsep{8mm}
-\raggedbottom
+\setlength\premulticols{190pt}  % less room than this left on the page: start the columns on the next one
+\raggedbottom\raggedcolumns
 \clubpenalty=10000 \widowpenalty=10000
 
-% --- 4. Headings ------------------------------------------------------------
-\newcommand\hstyle{\headingfont\bfseries\color{accent}\raggedright}
-\renewcommand\parttitlefont{\Huge\headingfont\bfseries\color{accent}}
-\renewcommand\partnamefont{\Large\headingfont\color{accent}}
-\renewcommand\partnumfont{\Large\headingfont\color{accent}}
+% --- 4. Ornaments -----------------------------------------------------------
+% \sun{position}{radius}{color}{number of rays}
+\newcommand\sun[4]{\begin{scope}[shift={#1}]
+  \pgfmathsetlengthmacro\sr{#2}%
+  \fill[#3!30!white](0,0)circle[radius=\sr];
+  \fill[#3](0,0)circle[radius=.78*\sr];
+  \foreach\n in{1,...,#4}{\pgfmathsetmacro\a{360*\n/#4}\pgfmathsetmacro\l{isodd(\n)?1.62:1.95}%
+    \fill[#3](\a-3.2:1.2*\sr)--(\a:\l*\sr)--(\a+3.2:1.2*\sr)--cycle;}
+\end{scope}}
+% A string drawn from the golden sun to the blue one, as wide as the text.
+% Ornaments are drawn once for each width and then reused, which keeps the build fast.
+\newcommand\stringrule{\noindent\expandafter\ifx\csname string\the\linewidth\endcsname\relax
+  \expandafter\newbox\csname string\the\linewidth\endcsname
+  \global\expandafter\setbox\csname string\the\linewidth\endcsname\hbox{\drawstring}\fi
+  \expandafter\copy\csname string\the\linewidth\endcsname\par}
+\newcommand\drawstring{\begin{tikzpicture}[baseline=0]
+  \pgfmathsetlengthmacro\w{\linewidth-10pt}
+  \path(0,0)rectangle(\linewidth,1pt);
+  \draw[sungold,line width=.7pt]plot[domain=0:1,samples=160,smooth]({9pt+\x*(\w-13pt)},{1.7pt*(1-\x)*sin(\x*3600)});
+  \draw[sourceblue,line width=.5pt]plot[domain=0:1,samples=160,smooth]({9pt+\x*(\w-13pt)},{-1.7pt*\x*sin(\x*3600)});
+  \sun{(4.5pt,0)}{2.6pt}{sungold}{12}\sun{(\w+2pt,0)}{1.9pt}{sourceblue}{8}
+\end{tikzpicture}}
+% A short centered flourish to end a scene.
+\newcommand\flourish{\par\vskip8pt{\centering\begin{minipage}{45mm}\stringrule\end{minipage}\par}}
+% \dropcap[lines]{letter}{rest of the first word}. The letter fills that many lines.
+\newcommand\dropcap[3][3]{\par
+  \sbox0{\color{accent}\resizebox{!}{\dimexpr#1\baselineskip-\baselineskip+1.6ex\relax}{\initialfont#2}\kern5pt}%
+  \noindent\hangindent\wd0 \hangafter-#1 \hskip-\wd0
+  \smash{\lower\dimexpr#1\baselineskip-\baselineskip\relax\box0}\textsc{#3}}
+
+% --- 5. Headings ------------------------------------------------------------
+\newcommand\hstyle{\headingfont\color{accent}\raggedright}
+\renewcommand\beforepartskip{\null\vskip0pt plus .8fil}
+\renewcommand\afterpartskip{\flourish\vskip0pt plus 1fil\newpage\normalfont\color{ink}}
+\renewcommand\parttitlefont{\fontsize{40}{46}\titlefont\color{ember}\selectfont}
+\renewcommand\partnamefont{\LARGE\headingfont\itshape\color{ink}}
+\renewcommand\partnumfont{\LARGE\headingfont\itshape\color{ink}}
+\renewcommand\thepart{\ifcase\value{part}\or One\or Two\or Three\or Four\or Five\or Six\or Seven\or Eight\fi}
+\aliaspagestyle{part}{empty}
 \makechapterstyle{codex}{%
-  \setlength\beforechapskip{0pt}\setlength\midchapskip{4pt}\setlength\afterchapskip{16pt}%
-  \renewcommand\chapnamefont{\large\headingfont\color{accent}}%
-  \renewcommand\chapnumfont{\large\headingfont\color{accent}}%
-  \renewcommand\chaptitlefont{\Huge\hstyle}%
-  \renewcommand\afterchaptertitle{\par\nobreak\vskip4pt{\color{accent}\hrule height 1pt}\nobreak\vskip\afterchapskip}}
+  \setlength\beforechapskip{0pt}\setlength\midchapskip{2pt}\setlength\afterchapskip{12pt}%
+  \renewcommand\chapnamefont{\large\headingfont\itshape\color{ink}}%
+  \renewcommand\chapnumfont{\large\headingfont\itshape\color{ink}}%
+  \renewcommand\chaptitlefont{\fontsize{27}{31}\hstyle\titlefont\selectfont}%
+  \renewcommand\afterchaptertitle{\par\nobreak\vskip-9pt\stringrule\nobreak\vskip\afterchapskip}}
 \chapterstyle{codex}
-\setsecheadstyle{\Large\hstyle}
+\newcommand\sectionlook[1]{\Large\hstyle\scshape #1\par\nobreak\vskip2.5pt{\color{glow}\hrule height .5pt}\nobreak\vskip3pt}
+\setsecheadstyle{\sectionlook}
+\setbeforesecskip{14pt plus 4pt minus 2pt}\setaftersecskip{5pt}
 \setsubsecheadstyle{\large\hstyle}
-\setsubsubsecheadstyle{\normalsize\hstyle}
+\setbeforesubsecskip{10pt plus 3pt minus 1pt}\setaftersubsecskip{2pt}
+\setsubsubsecheadstyle{\normalsize\hstyle\itshape}
 \setsecnumdepth{chapter}
 \maxtocdepth{section}
+\renewcommand\cftpartfont{\Large\headingfont\color{ember}}
+\renewcommand\cftpartpagefont{\Large\headingfont\color{ember}}
+\setlength\cftpartnumwidth{4em}
+\renewcommand\cftchapterfont{\bfseries}
+\renewcommand\cftsectionfont{\small}
+\renewcommand\cftsectionpagefont{\small}
 
-% --- 5. Page headers and numbers ---------------------------------------------
+% The table of contents, in two columns.
+\newcommand\bookcontents{\clearpage\chapter*{Contents}\markboth{Contents}{Contents}%
+  \begin{multicols}{2}\setlength\parskip{0pt}\csname @starttoc\endcsname{toc}\end{multicols}}
+
+% --- 6. Page headers and numbers --------------------------------------------
+% Left pages are numbered under the Source, right pages under the golden sun.
+\newsavebox\goldring\newsavebox\bluering\newsavebox\costbox
+\newcommand\drawring[1]{\begin{tikzpicture}[baseline=-.6ex]
+  \draw[#1,line width=.6pt](0,0)circle[radius=9pt];
+  \foreach\a in{0,30,...,330}{\fill[#1](\a-4:10.8pt)--(\a:14pt)--(\a+4:10.8pt)--cycle;}\end{tikzpicture}}
+\AtBeginDocument{\sbox\goldring{\drawring{sungold}}\sbox\bluering{\drawring{sourceblue}}}
+\newcommand\folio[1]{\mbox{\rlap{\hbox to\wd#1{\hss\footnotesize\color{ink}\thepage\hss}}\usebox#1}}
 \makepagestyle{codex}
-\makeevenhead{codex}{\small\itshape The Codex}{}{}
-\makeoddhead{codex}{}{}{\small\itshape\rightmark}
-\makeevenfoot{codex}{\thepage}{}{}
-\makeoddfoot{codex}{}{}{\thepage}
+\makeevenhead{codex}{\small\headingfont\itshape\color{ink}The Source}{}{}
+\makeoddhead{codex}{}{}{\small\headingfont\itshape\color{ink}\rightmark}
+\makeevenfoot{codex}{\folio\bluering}{}{}
+\makeoddfoot{codex}{}{}{\folio\goldring}
 \makepsmarks{codex}{\def\chaptermark##1{\markboth{##1}{##1}}\def\sectionmark##1{}}
 \pagestyle{codex}
+\makeevenfoot{plain}{\folio\bluering}{}{}
+\makeoddfoot{plain}{}{}{\folio\goldring}
+\newcommand\tintpaper{\pagecolor{paper}}
 
-% --- 6. Boxes ---------------------------------------------------------------
-\newcommand\barframe[1]{\def\FrameCommand{{\color{#1}\vrule width 2.5pt}\hspace{9pt}}%
-  \MakeFramed{\advance\hsize-\width \FrameRestore}}
-% A worked example or a quoted rule.
-\newenvironment{example}{\barframe{accent}\small}{\endMakeFramed}
+% --- 7. Boxes ---------------------------------------------------------------
+\newsavebox\codexbox
+\newenvironment{boxbody}{\begin{lrbox}{\codexbox}\begin{minipage}{\dimexpr\linewidth-16pt}%
+  \setlength\parskip{3pt}\small}{\end{minipage}\end{lrbox}}
+\newcommand\framedbox[2]{\par\addvspace{7pt}\noindent\begin{tikzpicture}
+  \node[inner sep=8pt,fill=#1,outer sep=0pt](b){\usebox\codexbox};#2\end{tikzpicture}\par\addvspace{7pt}}
+% A worked example: lit by whichever sun rules the chapter.
+\newenvironment{example}{\boxbody}{\endboxbody\framedbox{glow!9!white}{%
+  \draw[glow,line width=.7pt](b.north west)--(b.north east)(b.south west)--(b.south east);
+  \begin{scope}[overlay]\sun{(b.north west)}{2.6pt}{glow}{12}\sun{(b.south east)}{2.6pt}{glow}{12}\end{scope}}}
+% A titled side note for the reader. #1 = title.
+\newenvironment{sidenote}[1]{\boxbody{\large\hstyle\scshape#1\par}}{\endboxbody\framedbox{glow!16!white}{%
+  \draw[glow,line width=.5pt]([shift={(2.5pt,-2.5pt)}]b.north west)rectangle([shift={(-2.5pt,2.5pt)}]b.south east);}}
+% Fiction inside a chapter. The left edge is a string.
+\newenvironment{scene}{\begin{lrbox}{\codexbox}\begin{minipage}{\dimexpr\linewidth-16pt}\itshape\setlength\parskip{3pt}}%
+  {\end{minipage}\end{lrbox}\par\addvspace{7pt}\noindent\begin{tikzpicture}
+  \node[inner xsep=8pt,inner ysep=2pt,outer sep=0pt](b){\usebox\codexbox};
+  \path(b.north west);\pgfgetlastxy\sx\sy\path(b.south west);\pgfgetlastxy\sx\sz
+  \draw[sourceblue,line width=.7pt]plot[domain=0:1,samples=90,smooth]({\sx+2pt+1.3pt*sin(\x*(\sy-\sz)*18)},{\sy+\x*(\sz-\sy)});
+  \end{tikzpicture}\par\addvspace{7pt}}
+% The story that opens a part of the book, on a page of its own.
+\newenvironment{opening}{\vspace*{14mm}\large\setlength\parskip{7pt}\sunlight\leftskip16mm\rightskip16mm}%
+  {\flourish}
 % Working notes. #1 = todo, question, warning or info. #2 = title.
-\newenvironment{draftnote}[2]{%
-  \def\FrameCommand{\fboxsep=7pt\colorbox{note#1}}%
-  \MakeFramed{\advance\hsize-\width \FrameRestore}\small\raggedright\textbf{#2}\par}{\endMakeFramed}
-
+\newenvironment{draftnote}[2]{\def\notecolor{note#1}\boxbody\footnotesize\raggedright\textbf{#2}\par}%
+  {\endboxbody\framedbox{\notecolor}{}}
 % A rule taken from the older drafts. #1 = title.
 \newenvironment{rulenote}[1]{\begin{draftnote}{info}{#1}}{\end{draftnote}}
 
-% --- 7. Tables --------------------------------------------------------------
-\setlength\tabcolsep{5pt}
-\renewcommand\arraystretch{1.25}
+% --- 8. Tables --------------------------------------------------------------
+\setlength\tabcolsep{4pt}
+\renewcommand\arraystretch{1.2}
 \setlength\LTpre{6pt}\setlength\LTpost{8pt}
 \newcolumntype{L}[1]{>{\raggedright\arraybackslash}p{\dimexpr #1\linewidth-2\tabcolsep}}
-% \begin{rulestable}{columns}{heading row}
-\newenvironment{rulestable}[2]{\footnotesize\rowcolors{2}{white}{tablerow}%
-  \begin{longtable}{#1}\rowcolor{tablehead}#2\\\endhead}{\end{longtable}}
+\newcommand\tableline{\hline}
+\setlength\arrayrulewidth{.7pt}
+% \begin{rulestable}{columns}{heading row}: full width, may break across pages
+\newenvironment{rulestable}[2]{\footnotesize\arrayrulecolor{glow}\rowcolors{2}{tablerow}{}%
+  \begin{longtable}{#1}\tableline\rowcolor{tablehead}#2\\\endhead\tableline\endfoot}{\end{longtable}}
+% The same table inside a column or a box
+\newenvironment{smalltable}[2]{\par\addvspace{5pt}\footnotesize\arrayrulecolor{glow}\rowcolors{2}{tablerow}{}%
+  \noindent\begin{tabular}{#1}\tableline\rowcolor{tablehead}#2\\}{\tableline\end{tabular}\par\addvspace{7pt}}
 
-% --- 8. Spells --------------------------------------------------------------
+% --- 9. Spells -------------------------------------------------------------
 % \spell{name}{cost}{range}{duration}{damage, or empty}{components}
+% The cost in spell points stands inside a small blue sun.
+\AtBeginDocument{\sbox\costbox{\begin{tikzpicture}[baseline=-.65ex]
+  \fill[sourceblue](0,0)circle[radius=7.6pt];
+  \foreach\a in{0,30,...,330}{\fill[sourceblue](\a-6:8.6pt)--(\a:11.5pt)--(\a+6:8.6pt)--cycle;}\end{tikzpicture}}}
+% A cost that is a word ("Free", "Variable") is written out instead.
+\newcommand\costsun[1]{\if!\ifnum9<1#1!\else x\fi
+    \mbox{\usebox\costbox\llap{\hbox to\wd\costbox{\hss\footnotesize\bfseries\color{white}#1\hss}}}%
+  \else{\small\itshape\color{sourceblue}#1}\fi}
 \newcommand\spell[6]{\par\spellbreak\gdef\spellbreak{\penalty-100}\vskip9pt plus 2pt%
-  {\noindent\hstyle\large\index{#1}#1\par}\nobreak
+  {\noindent\begin{minipage}[c]{\dimexpr\linewidth-42pt}\hstyle\large\index{#1}#1\end{minipage}\hfill\llap{\costsun{#2}}\par}\nobreak
   {\footnotesize\raggedright\interlinepenalty10000
-   \textbf{Cost} #2 \textbullet\ \textbf{Range} #3 \textbullet\ \textbf{Duration} #4%
-   \if\relax\detokenize{#5}\relax\else\ \textbullet\ \textbf{Damage} #5\fi\par\nobreak #6\par}\nobreak\vskip2pt\nobreak}
+   \textit{Range} #3 \textbullet\ \textit{Duration} #4%
+   \if\relax\detokenize{#5}\relax\else\ \textbullet\ \textit{Damage} #5\fi\par\nobreak #6\par}\nobreak\vskip2pt\nobreak}
 \newcommand\spelllevel[1]{\par\penalty-200\addvspace{16pt}%
-  {\noindent\hstyle\Large\strut #1\par}\nobreak\vskip1pt\nobreak{\color{accent}\hrule}\nobreak\vskip4pt\nobreak\spellfirst}
+  {\noindent\hstyle\Large\scshape\strut #1\par}\nobreak\vskip1pt\nobreak\stringrule\nobreak\vskip3pt\nobreak\spellfirst}
 % The first spell after a level heading must not be separated from it.
 \newcommand\spellfirst{\global\let\spellbreak\nobreak}
 \newcommand\spellbreak{\penalty-100}
-\newcommand\upcast[1]{\par{\small\textbf{Upcast.} #1\par}}
+\newcommand\upcast[1]{\par{\small\textit{\color{accent}Upcast.} #1\par}}
 
 \RequirePackage[hidelinks]{hyperref}

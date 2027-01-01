@@ -1,11 +1,10 @@
 ---
-title: The Codex - Core Rulebook
+title: The Source - Core Rulebook
 status: working draft 2
 ---
 
-# The Codex: Core Rulebook
+# The Source: Core Rulebook
 
-*Rules for the world of Solace, a city of ash and ambition, lit by a sun that may already be dying.*
 
 ## How to read this draft
 
@@ -60,28 +59,100 @@ Everything in a colored box is a working note. The print version of the PDF hide
 
 # Part One: The Basics
 
-> [!todo] Flavor: opening scene
-> Half a page of fiction before any rules. Show ordinary people taking a real risk, so the reader feels the tone before seeing a number.
+Two suns look down on you. The first is broad and golden, warm on the back of your neck. The second is small and blue, and gives no heat at all. Scholars have written whole libraries about it. They call it, simply, the Source.
 
+Its light falls in strings, fine as spider silk, drifting over the hills, the trees, and your own open hands. Most people live and die without seeing a single one. You never learned how to stop.
 
-You gaze up onto the sky and see two suns looking back at you. One the large radiant one, warming the skin on your body and lighting up the world. The other far different, out from it spills strands of blue strings that permeate the world around you. You call out to the strings, it is as if they can hear you, the beckon at your call drawing towards your fingers asking you to call at their power. You form the weave as you twists your hands into elaborate signs. And focus them onto the unlit firewood in front of you. The spell ignite into a 
+You hum, low in your throat, until one of the strings hums back. It bends toward you. You catch it between two fingers, draw it across a second, and knot them around a third, the way you were taught, the way that cost your teacher a thumb. The air tightens. The damp wood in front of you cracks, smokes, and bursts into flame.
+
+Behind you, someone yawns and reaches for the frying pan. You have plucked the light of a second sun out of the morning air, and now there will be breakfast.
+
+It is a good breakfast. There is bacon, and the last of the bread, and an argument about who snored. There are five of you the fire. You bring out the bowls from the pack. You grab the sixth reflexively, you look at it for a moment, and put it back. Nobody mentions it.
+
+When the food is gone, the talk goes with it. One of you works oil into a blade, slowly, all the way to the edge. One counts arrows, then counts them again. You check the straps on each other's armor, because a loose buckle was a stupid way to die. 
+
+Then something calls from the tree line. It calls you by name, in the voice of the friend.
+
+Nobody answers. The fire has burned low, and you let go of the string that lit it. It drifts up out of your fingers, back into the blue light, as if it had never been yours.
+
+You all pick up your weapons and walk toward the trees.
+
 # 1. Introduction
 
-> [!todo] To write: what this game is
-> Two or three paragraphs for someone who has never played. What do the characters do? What does the GM do? What makes this game different? A good hook is already in the rules: wounds are few, and nobody gets a free defense.
+## What this game is
 
-> [!todo] To write: what you need to play
-> A short list: about ten d10s for each player, a character sheet, a pencil, and one person as Game Master (GM).
+Five people walked away from that campfire. In this game, you and your friends decide what happens to them next.
 
-> [!todo] Example: a page of play
-> A short transcript with a GM and two players. Include one skill check and one attack, so every later chapter has something to point back to.
+*The Source* is a roleplaying game: a story told aloud, around a table, by everyone at once. Each **player** takes one person at the fire and makes that person their own. One of you hummed the flames alight. One counted the arrows. You decide what your character says, what they risk, and whether they answer when a dead friend calls from the trees. Together you take the jobs nobody else will, track what hunts in the dark, learn what hurts it, and try to bring everyone home for breakfast.
+
+One person sits on the other side of the fire. The **Game Master**, or **GM**, plays everything else: the trees, the weather, the frightened village that sent for you, and the thing that has learned your name. The GM describes the world, asks what you do, and decides how the world answers. They are not trying to beat you. They are at the edge of their seat waiting to find out what happens next, just like you. 
+
+When nobody can be sure how something will end, you roll dice. The dice could be in your favor, the forest rarely is. Three things are worth knowing before you walk into it:
+
+- **Wounds are few.** You have no pool of hit points to wear down. A single good hit can put your life in danger, and a deep wound left untended gets worse.
+- **Your safety is in your hands.** The enemy's claws wish to gouge out your throat it is your job to ensure they don't. React as many times as you can, dodge, brace, or block to ensure your blood is not spilled. 
+- **Survival is not a guarantee.** While the GM's goal is not to kill your character, your survival is in your hands. Take the necessary precautions, a rash person doesn't make it back to breakfast.
+- **Preparation matters.** The right poison, and the right spell can decide a fight before it begins.
+
+Characters can die here. When one does, the others carry the bowl.
+
+## What you need to play
+
+Before you light the fire, gather:
+
+- **Friends.** One of you is the GM. Everyone else plays a character.
+- **Ten-sided dice (d10s).** About ten for each player. You can share, but you will want your own.
+- **A character sheet** for each player, to record who you are and what you can do.
+- **Pencils and an eraser.** Wounds come, and go if you are lucky.
+- **A few hours**, and something to eat. Bacon is traditional.
+
+You do not need to learn this whole book first. Read chapter 2 to learn how the dice work and chapter 3 to learn who you are. The rest can wait until something calls from the tree line.
+
+## A page of play
+
+This is what a few minutes at the table sound like. The boxes explain the rules as they come up. You do not need to remember them yet.
+
+**GM:** You step in under the trees and the morning goes dim. The voice has stopped. The ground here is soft, and something has been walking on it.
+
+**Victor:** I crouch down. What left these tracks?
+
+**GM:** Good question. Roll Wits + Tracking. The light is poor, so the DC is 7, and you need two successes.
+
+**Victor:** Five dice. I have 2, 5, 7, 8, and a 10. That is three, and the 10 gives me another die... a 4. Still three.
+
+> **The check.** Victor has Wits 3 and Tracking 2, so he rolled 5d10. Each die that shows 7 or higher is a success. He needed two and got three, so the GM gives him a little extra.
+
+**GM:** They are boot prints. They look just like the boots your friend was buried in. But whoever is wearing them walks on their toes, and the prints stop at the tree right beside Siobhan.
+
+**Siobhan:** Stop at the tree? I look up.
+
+**GM:** The tree stand tall and bushy, but between the branches you see to eye gleaming back at you. Roll initiative.
+
+> **Initiative.** Everyone rolls 2d10 and adds Agility or Wits, whichever they prefer. Siobhan rolls 4 and 8 and adds her Agility of 3, for a total of 15. The creature gets 11, so Siobhan acts first.
+
+**Siobhan:** I pull out my rapier and drive it towards the eyes. 
+
+**GM:** It twists in the air. It twists its body among the branches, it is going to Dodge. Roll to hit.
+
+**Siobhan:** Agility 3 and Art of Swords 3, so six dice, and my DC is 5 with a rapier. 1, 3, 5, 6, 8, 9. Four successes, but the 1 takes one away. Three.
+
+**GM:** Its Dodge gets one success, so two of yours are left. Roll damage.
+
+**Siobhan:** Two dice, plus one for the rapier. 4, 6, 9. Two successes!
+
+**GM:** That is a deep wound. It lands badly, and it screams in pain, using the voice of your friend.
+
+> **The attack.** The successes that got past the Dodge became damage dice, and Siobhan added one die for her weapon. Every two damage successes make one deep wound. The Dodge cost the creature half an action, which it will miss on its turn.
+
+**GM:** Now it is the creature's turn. It looks past the blade, straight at Victor, and he sees a face he recognizes. It lunges. Victor, do you do anything?
+
+If Victor does nothing, he takes the full force of the blow. If he dodges, he will have less time to act on his own turn. He can brace for free, but that is the weakest answer, limited to his proficiency in it.
 
 # 2. The Core Roll
 
 Everything uncertain in this game is settled with a handful of ten-sided dice.
 
-> [!todo] Flavor: when to roll
-> A few sentences on when dice come out: only when the outcome is uncertain and failure would be interesting. Contrast climbing a ladder with climbing it in a storm while someone shoots at you.
+You try not looking down as the pit you are climbing out of reaches far far down. One wrong move would lead to your certain death. The next ledge is right out of your reach, just a small jump would be enough, but would leave your footing unstable, roll well enough and you may make it out alive. 
 
 ## Making a check
 
@@ -91,7 +162,7 @@ Everything uncertain in this game is settled with a handful of ten-sided dice.
 4. **Factor in 1s and 10s.** A 10 lets you roll another die, and a 1 takes a success away.
 5. **Compare.** Check your total against the number of **successes needed**. If no number is given, you need one.
 
-> **Example.** Flo has Agility 3 and Stealth 2. She rolls 5d10 at DC 6 and gets 1, 4, 6, 7, and 10. That is three successes. The 10 lets her roll another die, which shows a 7, for a fourth success. The 1 then takes one away, leaving her with three.
+> **Example.** Victor has Agility 3 and Sneaking 2. He rolls 5d10 at DC 6 and gets 1, 4, 6, 7, and 10. That is three successes. The 10 lets him roll another die, which shows a 7, for a fourth success. The 1 then takes one away, leaving him with three.
 
 ## The two dials
 
@@ -104,28 +175,32 @@ A rule that says **+1 DC** makes the roll harder. A rule that says **−1 DC** m
 
 The DC can never go below 2 or above 10. This means that a 1 always fails, and 10 always succeeds. 
 
-> [!todo] Example: turning each dial
-> One lock, two situations. Picking a simple lock in the dark raises the DC. Picking a masterwork lock in good light raises the successes needed. Seeing them side by side makes the difference clear.
+> **Example.** Jack has five dice for picking locks. In a pitch-dark cellar he finds a simple lock. He only needs **two successes**, but he is working by touch, so the GM raises the **DC to 8**. Upstairs, in good light, he finds a masterwork lock. Nothing is in his way, so the **DC stays at 6**, but the lock has many parts and needs **five successes**.
+>
+> The dark makes every die less likely to help. The masterwork lock asks for more dice to help at once. Jack opens the first lock about 4 times in 10, and the second less than 1 time in 10.
 
 ## Tens and ones
 
-- **Exploding dice.** When you roll a 10, keep that success and roll another die. The new die can earn another success, but it can also show a 1 and reduce your total.
-- **Diminishing ones.** Each 1 you roll subtracts one success from your total.
+- **Exploding dice.** When you roll a 10, keep that success and roll another die. The new die can earn another success, but it can also show a 1 and reduce your total. This also means that the second roll explodes again. 
+- **Diminishing ones.** Each 1 you roll subtracts one success from your total. 
+- **Crit fail**. Diminishing ones may reduce your total successes to the negatives. This counts as a critical failure, meaning there is something that goes more wrong than expected. 
 - **Untouchable tens.** A success from a 10 cannot be removed by a diminishing one.
 
-> [!question] Question: how far do these rules reach?
-> - Does a second 10 explode again? The table below assumes that it does.
-> - Can ones bring the total below zero? The table assumes that they cannot.
-> - Do tens and ones count on damage and defense rolls as well? Only initiative is stated as an exception, so this draft assumes that they do.
+These rules apply to all d10 rolls in this system, the only exception is initiative. 
+
+> **Example: an untouchable ten.** Artyom rolls 1, 1, 1, 4, and 10. The 10 explodes into a 3, which adds nothing. The three 1s have no other successes to take, and they cannot touch the 10. He keeps one success.
+
+> **Example: a critical failure.** Later he rolls 1, 1, 3, 5, and 7 at DC 6. The 7 is a success, but the two 1s take away two. His total is −1. He does not just fail to calm the horse. It bolts, with the tent still tied to its saddle.
+
 
 | DC | Chance per die | Average successes with 5 dice | Chance of at least 1 success | Chance of at least 3 successes |
 |---|---|---|---|---|
 | 5 | 60% | 2.8 | 92% | 58% |
-| **6** | **50%** | **2.3** | **87%** | **43%** |
-| 7 | 40% | 1.8 | 81% | 30% |
-| 8 | 30% | 1.4 | 72% | 17% |
-| 9 | 20% | 0.9 | 59% | 8% |
-| 10 | 10% | 0.6 | 41% | 3% |
+| **6** | **50%** | **2.3** | **87%** | **44%** |
+| 7 | 40% | 1.7 | 81% | 30% |
+| 8 | 30% | 1.2 | 71% | 17% |
+| 9 | 20% | 0.7 | 59% | 8% |
+| 10 | 10% | 0.2 | 41% | 3% |
 
 ## Degrees of success
 
@@ -134,23 +209,37 @@ The number of successes also tells you how good the result is.
 - **Falling short.** Even if you roll fewer successes than you need, you can sometimes **fail forward**. You might succeed in part, or make your next check easier.
 - **Going beyond.** Rolling more successes than you need can bring an added bonus, if the situation allows it.
 
-> [!todo] Example: one check, three results
-> Take a single check that needs 3 successes, such as talking your way past a guard. Describe what happens with 1, 3, and 5 successes.
-
+> **Example.** Siobhan stands in the pit. She jumps for the ledge above her with Agility + Tumbling, and the GM says she needs **three successes**.
+>
+> - **−1, a critical failure.** The ledge breaks away in her hands. She falls on her arm dislocating her shoulder. She takes a shallow wound.
+> - **0 failing**. She does not quite reach the ledge but lands back on her feet. Perhaps she needs to try something else.
+> - **1, falling short.** She fails forward. Her fingers catch the edge and she hangs there, but now she can see a better hold. Her next attempt has −1 DC.
+> - **3, a success.** She manages to catch the ledge comfortably.
+> - **5, going beyond.** She lands well enough to turn around, and tell the next person exactly where to reach for, giving them a -1 to their dc. 
 ## Other changes to a roll
 
 - **Extra dice** ("+2 dice") are added to the pool before you roll.
 - **Automatic successes** ("+1 success") are added to the total after you roll.
 - **Lost successes** are taken from the total after you roll.
 
-## Opposed checks
+## Contested checks
 
-> [!warning] Gap M3: opposed checks
-> Several rules call for "contested" or "opposed" rolls. Counterspell is the only one that explains itself: both sides roll, and the higher number of successes wins. Ties are not covered.
+This system is much like a tug of war. Each roll usually has an opposing check in one way or the other. These opposing rolls may become quite prevalent in certain situations when you are making a skill check against an enemy or when an enemy is making a skill roll towards you.
+These opposed rolls are made with the skill which is relevant to what you or the enemy are attempting, and then opposed by whatever skill is relevant to oppose it. The relevant skills are whichever are most relevant to the character making the check. 
 
-> [!todo] Example: an opposed check
-> Once the rule is settled, show a sneaking character against an alert guard, including a tie.
+Depending on the roll the difference may be used to deal an equal amount of damage as the difference. A tie generally means that the one attempting the check does not succeed. 
 
+
+> **Example.** Jack wants to slip past a guard. He rolls Agility + Sneaking, and the guard opposes him with Wits + Awareness.
+>
+> - **Jack wins.** He rolls 2, 4, 6, 8, and 9 for three successes. The guard rolls 3, 5, 6, and 7 for two. He is through the gate before the guard turns around.
+> - **A tie.** If the guard had rolled three successes as well, He is seen in the corner of the guards eye. He is the one attempting something, so a tie goes against him. 
+
+> **Example 2.** The beast wishes to crush John by pinning him to the cavern wall. The creature rolls a Strength + Athletics, and John may oppose with a Strength + Athletics, or an Agility + Tumbling, given his paladin nature he channels resolve within to attempt to escape using his resolve + Athletics. 
+>
+> - **John wins.** He rolls 2, 4, 6, 8, and 9 for three successes. The beast rolls 2 successes, John manages to push
+> - **A Tie**. Both the creature and John roll 3 successes. With this John manages to narrowly escape the creature pinning him.
+> - **The creature wins** John rolls 1 success. The creature rolls 3 successes. The creature pins and pushes John towards the rocky cavern wall as one of John's ribs give in. John takes damage equal to the difference. 3 successes removing John's 1 success resulting in John taking 2 successes, which lead to him taking one deep wound. 
 # 3. Your Character
 
 > [!todo] Flavor: who are you?
@@ -161,12 +250,12 @@ The number of successes also tells you how good the result is.
 | Attribute | | What it covers |
 |---|---|---|
 | **Strength** | STR | Raw physical power: the ability to lift, break, and overpower. Used for melee attacks with heavy weapons, grappling, and feats of brute force. |
-| **Agility** | AGI | Speed, balance, and flexibility. Governs actions that rely on nimbleness rather than serving as a catch-all for finesse. Used for dodging, acrobatics, and light weapon attacks. |
+| **Agility** | AGI | Speed, balance, and flexibility. Governs actions that rely on nimbleness rather than serving as a catch-all for finesse. Used for dodging, tumbling, and light weapon attacks. |
 | **Composure** | CMP | Calm under pressure. Primarily used for ranged attacks: steady breathing and focus are crucial. Also combined with other abilities to reflect poise in tense situations. |
 | **Fortitude** | FOR | Endurance, pain tolerance, and the will to push through exhaustion and injury. Determines your maximum wounds. |
 | **Intellect** | INT | Knowledge, reasoning, and problem-solving. Governs arcane understanding and the capacity to learn complex systems like magic. |
 | **Resolve** | RES | Mental strength, conviction, and fortitude. Determines your mental wound capacity. Spellcasting ability for devotees. Used to resist mental effects. |
-| **Wits** | WIT | Quick thinking and fast reactions. Used for Perception and Insight checks. Distinguishes intuition from mental strength. |
+| **Wits** | WIT | Quick thinking and fast reactions. Used for Awareness and Reading People checks. Distinguishes intuition from mental strength. |
 | **Presence** | PRE | Personal aura: the power to influence, command, or inspire others whether through natural charm or supernatural force. |
 
 > [!warning] Gap M4: starting values
@@ -181,33 +270,66 @@ A skill check pairs an attribute with a skill, such as Strength + Athletics. Rol
 
 Skills are not tied to a fixed attribute. Athletics does not have to use Strength in every situation or for every character. Use the attribute that suits your character best, as long as it makes sense.
 
-> **Example.** To sprint across a field, a character could roll Agility + Athletics. To judge whether someone is lying, a character could roll Intellect + Insight and work out whether the story holds together. Using Strength to notice something, on the other hand, would not make sense.
+> **Example.** To sprint across a field, a character could roll Agility + Athletics. To judge whether someone is lying, a character could roll Intellect + Reading People and work out whether the story holds together. Using Strength to notice something, on the other hand, would not make sense.
 
 The player and the GM decide together what is reasonable.
 
-| Physical | Mental | Social |
-|---|---|---|
-| Athletics | Arcana | Persuasion |
-| Acrobatics | History | Deception |
-| Stealth | Nature | Intimidation |
-| Sleight of Hand | Religion | Animal Kin |
-| Toughness | Investigation | Insight |
-| Brawling | Focus | Perception |
+The last column of each table is a less obvious attribute to pair with the skill. It is an idea, not a limit.
 
-> [!question] Question: skills that other rules still use
-> - **Performance** is not in the list, but a Feint rolls it and the spell Biomorphic Adaptation improves it.
-> - **Medicine** is not in the list. It was the natural choice for treating wounds without magic (see M14).
-> - **Perception** is listed as social. If it should be mental, Distracted, Dazed, and Stunned will make it harder.
+### Physical skills
+
+| Skill | What it covers | Try it with |
+|---|---|---|
+| **Athletics** | Running, climbing, swimming, lifting, and breaking things that were built to last. | Resolve, to keep running when your legs have given up. |
+| **Tumbling** | Balance, leaps, falls, and getting clear in a hurry. | Composure, to walk a narrow beam without looking down. |
+| **Sneaking** | Moving without being seen or heard, and staying hidden. | Wits, to move only when the guard blinks. |
+| **Light Fingers** | Picking pockets, palming coins, and any work where the hand must beat the eye. | Presence, to keep them looking at your face. |
+| **Toughness** | Withstanding poison, bleeding, cold, and exhaustion. | Resolve, to refuse to fall. |
+| **Brawling** | Fists, elbows, holds, and whatever is lying on the bar. | Intellect, to hit the knee he has been favoring. |
+| **Riding** | Staying on a mount, and getting the best out of it. | Presence, to calm it when it smells blood. |
+| **Handiwork** | Mending, building, rigging, and jamming simple things. | Wits, to fix it with what is in your pockets. |
+
+### Mental skills
+
+| Skill            | What it covers                                                                    | Try it with                                            |
+| ---------------- | --------------------------------------------------------------------------------- | ------------------------------------------------------ |
+| **Source Lore**  | Spells, scrolls, strings, and what the second sun does to the world.              | Wits, to name a spell before it lands.                 |
+| **Chronicles**   | Past wars, old families, ruins, and who built them.                               | Presence, to tell the story so that people listen.     |
+| **Wildcraft**    | Plants, weather, shelter, food, and finding your way.                             | Fortitude, to test a berry the hard way.               |
+| **Rites**        | Gods, customs, burials, and what must never be said in a temple.                  | Presence, to lead the prayer yourself.                 |
+| **Monster Lore** | What a creature is, how it hunts, and what it cannot stand.                       | Composure, to study it while it studies you.           |
+| **Tracking**     | Reading prints, blood, and broken branches, and following them.                   | Fortitude, to stay on the trail for a third day.       |
+| **Scrutiny**     | Searching a room, piecing clues together, and finding what was hidden.            | Composure, to search a room with the body still in it. |
+| **Wound Care**   | Bandages, splints, stitches, and knowing how bad it is.                           | Composure, to keep your hands still while they scream. |
+| **Focus**        | Holding your mind steady: on a spell, on a task, or against something pushing in. | Fortitude, to concentrate through pain.                |
+
+### Social skills
+
+| Skill              | What it covers                                                          | Try it with                                          |
+| ------------------ | ----------------------------------------------------------------------- | ---------------------------------------------------- |
+| **Sway**           | Winning people over honestly, with reason, charm, or a good speech.     | Intellect, to build an argument with no holes in it. |
+| **Guile**          | Lies, disguises, and half-truths.                                       | Composure, to lie without blinking.                  |
+| **Menace**         | Threats, spoken or not.                                                 | Strength, to break the table first.                  |
+| **Haggling**       | Prices, bribes, and favors owed.                                        | Resolve, to be willing to walk away.                 |
+| **Showmanship**    | Music, acting, and holding the attention of a crowd or an enemy.        | Agility, to dance, or to juggle knives.              |
+| **Street Sense**   | Rumors, gangs, back doors, and who to ask.                              | Wits, to notice that you have been followed.         |
+| **Animal Kin**     | Calming, training, and understanding animals.                           | Composure, to stand still while the wolf decides.    |
+| **Reading People** | Sensing lies, moods, and intentions.                                    | Intellect, to notice that the story does not add up. |
+| **Awareness**      | Noticing what is around you: a sound, a smell, a shape in the branches. | Intellect, to see what is missing from the room.     |
+
+> [!question] Question: the skill list is a proposal
+> - **Renamed:** Acrobatics → Tumbling, Stealth → Sneaking, Sleight of Hand → Light Fingers, Arcana → Source Lore, History → Chronicles, Nature → Wildcraft, Religion → Rites, Investigation → Scrutiny, Persuasion → Sway, Deception → Guile, Intimidation → Menace, Insight → Reading People, Perception → Awareness.
+> - **Kept:** Athletics, Toughness, Brawling, Focus, Animal Kin.
+> - **New:** Riding, Handiwork, Monster Lore, Tracking, Wound Care, Haggling, Showmanship (replaces Performance, which Feint already used), Street Sense.
+> - **Wound Care** is the natural roll for treating wounds without magic (see M14).
+> - **Awareness** is listed as social. If it should be mental, Distracted, Dazed, and Stunned will make it harder.
 > - Reactions and spells name fixed pairs, such as Fortitude + Toughness. Can a player swap the attribute there too?
 
 ### Custom skills
 
-The character sheet has blank rows for custom skills. Use them for a specific talent that your character wants to specialize in. A character might be particularly good at climbing, for example, rather than at Athletics or Acrobatics in general.
+The character sheet has blank rows for custom skills. Use them for a specific talent that your character wants to specialize in. A character might be particularly good at climbing, for example, rather than at Athletics or Tumbling in general.
 
 When you make a check within that narrow specialty, the DC is lowered, usually by 1 or 2 depending on the situation.
-
-> [!todo] Flavor: one line for each skill
-> Each skill needs a sentence saying what it covers, with one unexpected attribute pairing. For example: "Intimidation. Presence for a cold stare, Strength for breaking the table."
 
 ## Arts
 
@@ -238,12 +360,9 @@ Every weapon family is its own art. Investing in an art reflects years spent mas
 - **Art of Spellcasting Focus.** The discipline of channeling magic through a focus: a wand, orb, tome, or other anchor. It governs how effectively your focus amplifies, stabilizes, or infuses Source strings.
 - **Art of Tools.** Mastery of a specialized toolkit, such as poisoner's tools, disguise kits, thieves' tools, or forgery kits. Each toolkit is its own art. Mastering one gives no proficiency with the others.
 
-> [!todo] Flavor: a master of each art
-> One or two sentences on a named master or school for each weapon art. This is an easy place to bring the world into the rules.
-
 ## Advancement
 
-At the end of each session, the GM grants **proficiency points (PP)**. You can save them, or spend them on attributes, skills, and arts.
+At the end of each session, the GM grants **proficiency points (PP)**. You can save them, or spend them on attributes, skills, and arts. Per session a GM generally grants 1-3 PP. 
 
 | Buying a point in | Cost |
 |---|---|
@@ -253,11 +372,11 @@ At the end of each session, the GM grants **proficiency points (PP)**. You can s
 
 **Buy one step at a time.** You cannot skip directly to the level you want. You pay for every step on the way.
 
-> **Example: an attribute.** Talion has Agility 2 and has saved up to raise it to 5. The third point costs 3 × 3 = 9, the fourth costs 4 × 4 = 16, and the fifth costs 5 × 5 = 25. The total is 9 + 16 + 25 = 50 PP.
+> **Example: an attribute.** Victor starts out with Agility 2 and saves up to raise it to 5. The third point costs 3 × 3 = 9, the fourth costs 4 × 4 = 16, and the fifth costs 5 × 5 = 25. The total is 9 + 16 + 25 = 50 PP.
 
-> **Example: a skill.** Flo has 2 points in Persuasion and wants 4. The third point costs 3 × 2 = 6 and the fourth costs 4 × 2 = 8. The total is 6 + 8 = 14 PP.
+> **Example: a skill.** Siobhan has 2 points in Sway and wants 4. The third point costs 3 × 2 = 6 and the fourth costs 4 × 2 = 8. The total is 6 + 8 = 14 PP.
 
-> **Example: an art.** Zephrine has 3 points in Art of Swords and wants 5. The fourth point costs 4 × 3 = 12 and the fifth costs 5 × 3 = 15. The total is 12 + 15 = 27 PP.
+> **Example: an art.** John has 3 points in Art of Swords and wants 5. The fourth point costs 4 × 3 = 12 and the fifth costs 5 × 3 = 15. The total is 12 + 15 = 27 PP.
 
 | New level | Attribute | Skill | Art |
 |---|---|---|---|
@@ -267,15 +386,30 @@ At the end of each session, the GM grants **proficiency points (PP)**. You can s
 | 4 | 16 | 8 | 12 |
 | 5 | 25 | 10 | 15 |
 
-> [!warning] Gap M5: advancement
-> How many PP does a session grant? The table above only makes sense next to that number. How characters gain class levels, and what a feat is, are also open.
-
 ---
 
 # Part Two: Action and Danger
 
-> [!todo] Flavor: a fight goes wrong
-> A short scene in which someone is wounded badly and early. It should teach the main lesson of this part: do nothing, and you take the full hit.
+There were six of you at the fire that morning. You have gone over it many times since, always at night, always in the same order. The barn door, hanging from one hinge. The smell. The thing in the rafters, no bigger than a dog, and how somebody laughed with relief when they saw it.
+
+It was not a hard fight. You have had worse. It came down fast, and your friend did what your friend always did: stepped left, let the claws pass. It came again, and they turned it on their shield. It could have gone on like that until the thing got tired.
+
+Then it stopped trying to cut them. It wrapped itself around them instead. One arm pinned, then the other. The shield hit the floor.
+
+You remember how quiet it was. No sidestep, no parry, nowhere to go. Your friend looked across the barn at you, not even frightened yet, only surprised. You were ten steps away. You had a string half drawn between your fingers.
+
+It needed one blow. It was not even a very good one.
+
+You carried them home between you, in the boots you would bury them in. Nobody said it on the road, but all of you had learned it. Claws do not kill you. Standing still does.
+
+> [!sidebar] The surest way to die
+> In this game, your reactions keep you alive. Anything that takes them away is more dangerous than the attack that follows.
+>
+> If you are **grappled, restrained, stunned, paralyzed**, or caught **unaware**, you lose some or all of your ways to defend yourself. Then even a clumsy blow lands in full, and a few of those are all it takes.
+>
+> - **Do not let it happen.** Save something for the attack that wants to hold you, not only for the one that wants to hurt you.
+> - **If it happens to a friend, drop everything.** Breaking them free is worth more than one more hit on the enemy.
+> - **It works both ways.** A monster that cannot defend itself dies just as fast.
 
 # 4. Turns, Actions, and Movement
 
@@ -283,13 +417,40 @@ At the end of each session, the GM grants **proficiency points (PP)**. You can s
 
 A round lasts about 6 seconds. During a round, each character in the initiative order takes one turn and can spend all of their action points.
 
-To set the order, everyone rolls **2d10 + Agility**. Add the numbers together for a total. This is a flat sum, not a dice pool, so tens do not explode and ones do not diminish. The highest total goes first.
+To set the order, everyone rolls **2d10 + Agility or Wits**. Each player chooses which of the two to use: some people move first because they are quick, others because they saw it coming. Add the numbers together for a total. This is a flat sum, not a dice pool, so tens do not explode and ones do not diminish. The highest total goes first.
 
-> [!question] Question: ties and surprise
-> Who goes first on a tie? Some abilities also mention a surprise round, which has no rule yet.
+**Ties.** If two totals are the same:
 
-> [!todo] Example: rolling initiative
-> Three characters roll. This is the only roll in the game that adds the dice together, so it needs an example.
+- **With an enemy:** the enemy goes first.
+- **With an ally:** decide between you. If you cannot agree, whoever has more points in Agility goes first. If you are still tied, each of you rolls a d10, and the higher roll goes first.
+
+> **Example.** The thing in the trees attacks, and everyone rolls 2d10.
+>
+> - **Siobhan** rolls 4 and 8 and adds Agility 3, for **15**.
+> - **The creature** rolls 2 and 7 and adds Agility 2, for **11**.
+> - **Victor** rolls 1 and 7. He saw it coming, so he adds Wits 3, for **11**. The 1 takes nothing away here. It is simply a 1.
+> - **Jack** rolls 1 and 4 and adds Agility 3, for **8**.
+> - **John** rolls 5 and 1 and adds Agility 2, for **8**.
+>
+> Siobhan goes first. Victor is tied with the creature, so the creature goes before him. Jack and John are tied and both want to go first. Jack has more Agility, so he does. The order is Siobhan, the creature, Victor, Jack, John.
+
+### The surprise round
+
+If you are hidden and get the jump on an enemy, you act before initiative is rolled. You do not get a whole round. Each hidden character **readies one noticeable effect: one attack or one spell**. When you unleash it, you roll initiative and enter combat.
+
+Until then, the enemy is **unaware**. An unaware creature **cannot take reactions**, unless it has the **Attentive** feature.
+
+- **Strike together.** If you all unleash your readied actions at roughly the same time, the enemy is unaware for every one of them. This ends the surprise round.
+- **Or wait.** You can hold on to your readied action after the others strike. You stay out of the initiative order until you use it. But the fight has started, and the enemy may no longer be unaware when your moment comes.
+
+> **Example.** Jack, Siobhan, and Victor lie in the bracken, and the creature has not seen them. Jack readies his bow, Siobhan her rapier, and Victor a spell. Jack whistles. He shoots and Siobhan lunges in the same breath, so the creature cannot react to either of them. They both roll initiative.
+>
+> Victor waits for a clearer line. He keeps his spell ready and stays out of the initiative order. When he casts it a few moments later, the creature is wide awake. It is no longer unaware, and it can react. Now Victor rolls initiative too.
+
+> [!question] Question: features
+> - What are features like Attentive called? They work like the feats or merits of other games. Ideas: **Knacks**, **Edges**, **Marks**, **Threads**, **Scars**, **Instincts**.
+> - Does Attentive only allow reactions while unaware, or does it do more?
+> - If you wait, do you join the order in the same round or the next one?
 
 ## Action points
 
@@ -307,23 +468,46 @@ Every character starts with **1 action, 1 half action, 1 movement, and 1 interac
 - **Action (1 AP).** Your main unit of activity: attack, use a feature, or work on a spell. Some spells take several actions. Skilled casters can cast in one action what takes others two.
 - **Half action (0.5 AP).** Used for extra movement, quick spells, and many reactions.
 - **Movement.** Your first movement each turn is free. You can spend half actions to move further.
-- **Interact.** Draw a weapon, grab a shield, or pick up an object. You can also use it for a basic skill check, such as a Perception check of your surroundings. You have one per turn by default.
-- **Free action.** Costs nothing and is usually a one-off: a surprise attack on an unaware creature, a few words to an ally, or a quick skill check. The GM decides what qualifies. Free actions cannot be stacked or repeated freely.
+- **Interact.** Draw a weapon, grab a shield, or pick up an object. You have one per turn by default.
+- **Free action.** Costs nothing and is usually a one-off: a surprise attack on an unaware creature, a few words to an ally, or an instinctive skill check. The GM decides what qualifies. Free actions cannot be stacked or repeated freely.
 
-> [!question] Question: three ways to make a skill check
-> A check can be a free action ("quick"), an interact ("basic"), or a full action. What separates them? One example of each would settle it.
+### Skill checks in combat
+
+What a check costs depends on whether you choose to do it.
+
+- **Instinctive checks are free.** Your body or mind does it before you decide to: catching your balance, or noticing a sound behind you.
+- **Active checks cost 1 action.** You set out to do something: search for a hidden enemy, force a door, or talk someone into lowering their weapon.
+
+> **Example.** The floor gives way under Siobhan. Keeping her feet is instinct, so she rolls Agility + Tumbling as a free action. On her turn she wants to work out where the floor will still hold. That is a choice, so it costs her an action.
 
 ## Common actions
 
 Each of these costs **1 action**.
 
-- **Hide.** You need at least cover level 1.
-- **Help.** One ally can help with a skill check by adding their points in that skill to the roll.
-- **Skill check.** Make a skill check of your choice.
+- **Hide.** You need at least cover level 1. See *Hiding* below.
+- **Help.** One ally can help with a skill check. They add extra dice to the roll, one for each point they have in that skill.
+- **Skill check.** Make an active skill check of your choice.
 
-> [!question] Question: Help and Hide
-> - Does Help add its points as extra **dice**, or as automatic **successes**? A success is worth more than two dice.
-> - What does Hide roll, and against what? What does being hidden give you?
+> **Example.** John is trying to lift a fallen beam with Strength + Athletics, a pool of 6 dice. Victor has 2 points in Athletics and spends his action to Help. John rolls 8 dice.
+
+## Hiding
+
+To hide, roll **Agility + Sneaking** and remember your total. While you are hidden from an enemy:
+
+- **It is Distracted.** Its attacks have +1 DC, and attacks against it have −1 DC (see Conditions).
+- **It cannot target you directly.** It has to find you first, or attack blindly.
+
+**Finding you.** Searching is an active check, so it costs an action. The enemy rolls Wits + Awareness and must beat your total. On a tie, you stay hidden.
+
+**Attacking blindly.** An enemy that only guesses where you are can swing or shoot at that spot with **+3 DC**, on top of the +1 for being Distracted. If it guesses the wrong spot, it misses.
+
+> **Example.** Jack slips behind a fallen trunk and rolls 3 successes to hide. The creature spends an action to search and also gets 3. That is a tie, so it does not find him. It lashes out at the trunk anyway. Its DC is normally 6, but now it is 6 + 3 + 1 = 10.
+
+> [!question] Question: hiding
+> - **+3 DC** for blind attacks is a suggestion. It matches heavy darkness, and together with Distracted it brings a normal attack to DC 10.
+> - The two rolls are taken from the contested check example in chapter 2. Confirm them.
+> - What ends hiding, apart from being found? The natural answer is leaving cover, attacking, or casting a spell.
+> - Is the enemy Distracted against everyone, or only against you? As written, your allies benefit too.
 
 ## Reactions
 
@@ -338,13 +522,10 @@ A reaction is taken outside your turn. You can take as many as you want, but eac
 
 Most characters have a base movement of **10 meters**. Your first movement each turn is free, and each further movement costs a half action.
 
-| | Distance | Effect |
-|---|---|---|
-| **Careful movement** | Up to half your speed | No penalties. Leaving an enemy's reach this way does not provoke an opportunity attack. |
-| **Fast movement** | Up to your full speed | +1 DC when blocking an attack, −1 DC when dodging. All your spell DCs rise by 1 if you cast while moving. These do not stack if you move more than once. |
-
-> [!question] Question: blocking while moving fast
-> Block has no roll of its own, so "+1 DC when blocking" has nothing to apply to. Should your block value be 1 lower instead?
+|                      | Distance              | Effect                                                                                                                    |
+| -------------------- | --------------------- | ------------------------------------------------------------------------------------------------------------------------- |
+| **Careful movement** | Up to half your speed | No penalties. Leaving an enemy's reach this way does not provoke an opportunity attack.                                   |
+| **Fast movement**    | Up to your full speed | −1 DC when dodging. All your spell DCs rise by 1 if you cast while moving. These do not stack if you move more than once. |
 
 ## Cover and visibility
 
@@ -377,10 +558,10 @@ You can only take a few wounds. Controlling how much of an attack connects matte
 
 Damage rolls and defensive rolls are made at **DC 6**. Very few things change this, such as fast movement and some individual features.
 
-> **Example.** Daria attacks with a rapier. She has Agility 3 and Art of Swords 3, and the rapier lowers her DC to 5. Her target declares a Dodge. She rolls 6 dice and gets 4 successes, and the Dodge removes 1, leaving 3. Her damage pool is 3 dice + 1 weapon die = 4d10, which gives 2 successes. The target wears no armor and takes 1 deep wound.
+> **Example.** Siobhan attacks with a rapier. She has Agility 3 and Art of Swords 3, and the rapier lowers her DC to 5. Her target declares a Dodge. She rolls 6 dice and gets 4 successes, and the Dodge removes 1, leaving 3. Her damage pool is 3 dice + 1 weapon die = 4d10, which gives 2 successes. The target wears no armor and takes 1 deep wound.
 
 > [!todo] Example: the same attack, three defenses
-> Repeat Daria's attack against a target who Dodges, one who Blocks with a longsword and Braces, and one who does nothing. A three-column layout would show the trade-offs at a glance.
+> Repeat Siobhan's attack against a target who Dodges, one who Blocks with a longsword and Braces, and one who does nothing. A three-column layout would show the trade-offs at a glance.
 
 ## Ways to attack
 
@@ -390,10 +571,10 @@ Damage rolls and defensive rolls are made at **DC 6**. Very few things change th
 | **Slight attack** | 0.5 | A quicker attack made with half as many dice to hit. Damage dice stay the same. |
 | **Heavy attack** | 1.5 | Ignores the DC increase from weapon block. If the weapon already ignores it (heavy weapons), gain +2 weapon dice instead. Light weapons cannot make Heavy attacks. |
 | **Precision attack** | 1.5 | An enemy who dodges this attack has +1 DC on the Dodge. Heavy weapons cannot make Precision attacks. |
-| **Feint** | 0.5 | A false attack that does no harm. Roll the weapon's attribute + Performance. You need successes equal to the target's points in Insight. If you succeed, the target cannot take a reaction against your next attack. |
+| **Feint** | 0.5 | A false attack that does no harm. Roll the weapon's attribute + Showmanship. You need successes equal to the target's points in Reading People. If you succeed, the target cannot take a reaction against your next attack. |
 
 > [!question] Question: Feint and Slight attack
-> - What does a Feint need against a target with no points in Insight? One success is the natural minimum.
+> - What does a Feint need against a target with no points in Reading People? One success is the natural minimum.
 > - Do you round up or down when halving an odd pool?
 
 > [!todo] Flavor: what each attack looks like
@@ -417,15 +598,16 @@ A creature with two or more enemies in direct melee is **Distracted** (see Condi
 
 These change the attacker's DC.
 
-| Situation | DC |
-|---|---|
-| Close range | No change |
-| Medium range | +1 |
-| Long range | +2 |
-| Extreme range (some weapons only) | +3 |
-| Target behind cover | +1 for each level of cover |
-| Target moved on its last turn | +1 (ranged attacks) |
-| Aim: spend a half action first | −1 on your next ranged attack |
+| Situation                         | DC                            |
+| --------------------------------- | ----------------------------- |
+| Melee                             | +2                            |
+| Close range                       | -1                            |
+| Medium range                      | 0                             |
+| Long range                        | +1                            |
+| Extreme range (some weapons only) | +2                            |
+| Target behind cover               | +1 for each level of cover    |
+| Target moved on its last turn     | +1 (ranged attacks)           |
+| Aim: spend a half action first    | −1 on your next ranged attack |
 
 > [!info] From the drafts
 > Making a **ranged attack against a target in melee** has +2 DC.
@@ -438,9 +620,12 @@ These change the attacker's DC.
 | Reaction | Cost | Roll | What it does | Combines with |
 |---|---|---|---|---|
 | **Dodge** | 0.5 AP | Agility + Art of Dodge | Removes one success per success rolled | Nothing |
-| **Block** | 0.5 AP | None against weapons. Fortitude + Art of Shield against spells | Raises the attacker's DC by your block value, or reduces spell damage | Brace, Strengthen Psyche |
+| **Block** | 0.5 AP | None against weapons. Fortitude + Art of Shield against spells | Raises the attacker's DC by your block value, or reduces spell damage | Brace |
 | **Brace** | 0 AP | Fortitude | Removes one success per success rolled | Block |
-| **Strengthen Psyche** | 0.5 AP | Resolve + Focus | Removes one mental wound success per success rolled | Block |
+| **Strengthen Psyche** | 0.5 AP | Composure or Resolve, + Focus | Removes one mental wound success per success rolled | Nothing |
+| **Situational reaction** | Usually 0.5 AP | An attribute + skill that fits the moment | Removes one success per success rolled, against a spell or effect | Nothing |
+
+Dodge and Brace are the standard answers, and one or the other applies to almost everything that can hurt your body. For the rest, see *Other ways out*.
 
 ### Dodge (0.5 AP)
 
@@ -459,8 +644,8 @@ You cannot Block while restrained, and you must be able to perceive the attack.
 Roll Fortitude and reduce the damage by your successes. This is your default answer to physical and elemental harm: free, but weaker than getting out of the way.
 
 - You can Brace a number of times per turn equal to your points in Art of Brace.
-- You cannot Brace against something you dodged.
-- You cannot Brace while unaware or restrained.
+- You cannot Brace against something you dodged, or met with a situational reaction.
+- You cannot Brace while restrained, or while unaware unless you have the Attentive feature.
 
 > [!question] Question: Brace
 > - Does "per turn" mean once per round, until your next turn starts? Otherwise the uses return on every creature's turn.
@@ -468,7 +653,31 @@ Roll Fortitude and reduce the damage by your successes. This is your default ans
 
 ### Strengthen Psyche (0.5 AP)
 
-This is the mind's counterpart to Brace. Roll Resolve + Focus and reduce the mental wound successes you take. It works against mental, psychic, and fear effects, where physical toughness does nothing. You cannot use it on something you dodged, or while unaware, restrained, or otherwise unable to focus.
+This is the mind's counterpart to Brace. Roll Composure + Focus or Resolve + Focus, whichever you prefer, and reduce the mental wound successes you take. Composure lets the horror wash past you. Resolve stares it down. It works against mental, psychic, and fear effects, where physical toughness does nothing. It stands alone and cannot be combined with any other reaction. You cannot use it on something you dodged, or while restrained, unaware (unless you have the Attentive feature), or otherwise unable to focus.
+
+### Other ways out (usually 0.5 AP)
+
+Sometimes a spell or effect can be escaped in a way that suits your character better than footwork or endurance. Tell the GM what you do and which attribute and skill you want to roll. If the GM agrees that it could work, roll it and remove one success for each success you get, just like a Dodge.
+
+- **It has to fit the moment.** The same trick will not work against everything.
+- **It usually costs a reaction**, half an action from your next turn. The GM can change the cost.
+- **It cannot be combined with Brace**, or any other reaction.
+
+So for each spell or effect, choose one: Dodge, use a situational reaction, or Brace.
+
+| What is happening | What you could do | Roll |
+|---|---|---|
+| A wave of force rolls toward you | Plant your feet and heave a table over in front of you | Strength + Athletics |
+| The ceiling comes down | Spot the one place where the beams will hold | Wits + Awareness |
+| A gout of fire fills the road | Turn your horse and ride clear | Agility + Riding |
+
+Mental, psychic, and fear effects are the exception. Only Strengthen Psyche works against those.
+
+> **Example.** A spell hurls a slab of rock at John. He is too slow to Dodge, and could Brace for free. Instead he says, "I catch it on my shoulder and shove it aside." The GM agrees and asks for Strength + Athletics. John gets 3 successes and removes 3 from the damage. His next turn is half an action shorter, and he cannot Brace against the rest.
+
+> [!question] Question: situational reactions
+> - The cost is set to 0.5 AP, the same as a Dodge. Is that right, or should it be a full action?
+> - They work against spells and effects only. Should they also work against weapon attacks?
 
 ### Defensive Stance (all AP)
 
@@ -578,7 +787,7 @@ These four conditions form a ladder, from a moment's distraction to complete hel
 
 | Condition | Its attacks | Attacks against it | Its mental skill checks | Other effects |
 |---|---|---|---|---|
-| **Distracted** | +1 DC | −1 DC | +1 DC | Opens it to abilities that need a distracted target. Caused by flanking. |
+| **Distracted** | +1 DC | −1 DC | +1 DC | Opens it to abilities that need a distracted target. Caused by flanking, or by an enemy hidden from it. |
 | **Dazed** | +2 DC | −2 DC | +2 DC | Movement is halved. 0.5 less AP per turn. |
 | **Stunned** | +3 DC | −3 DC | +3 DC | Cannot move or take reactions. 1 less AP per turn. |
 | **Paralyzed** | - | −4 DC | - | Cannot take any actions. Every success from a melee hit is a deep wound. Ends concentration. |
@@ -599,14 +808,16 @@ These four conditions form a ladder, from a moment's distraction to complete hel
 | **Confused** | Not defined |
 | **Deafened** | Not defined |
 | **Exhausted** | Not defined. Used both as levels and as a single state. |
+| **Grappled** | Not defined. It should make defending yourself harder, perhaps in the same way as Restrained. |
 | **Frightened** | Does not end concentration by itself. Otherwise not defined. |
 | **Frozen** | Movement 0, no reactions, +2 DC on all actions until you pass Fortitude + Toughness at the end of your turn (Cone of Cold). |
-| **Hidden / Invisible** | Not defined |
+| **Hidden** | Enemies you are hidden from are Distracted and cannot target you directly. They must find you or attack blindly (see Hiding). |
+| **Invisible** | Not defined |
 | **Petrified** | Turned to stone. Aware, but cannot move, act, or be killed (Petrify). |
 | **Poisoned** | Not defined |
 | **Prone** | Standing up costs an action in encumbersome armor. Otherwise not defined. |
 | **Restrained** | Cannot Block, Brace, or Strengthen Psyche. Otherwise not defined. |
-| **Unaware** | Cannot Brace or Strengthen Psyche. Can be attacked as a free action. |
+| **Unaware** | Cannot take reactions, unless it has the Attentive feature. Can be attacked as a free action. |
 | **Unconscious** | Successes against you are not halved. Ends concentration. |
 
 > [!todo] Flavor: conditions in play
@@ -735,7 +946,7 @@ Armor removes successes after the damage roll. The amount depends on the damage 
 **Art of Armor** in the features column is the number of points you need in that art to wear the armor.
 
 - **Alacrity.** Once per turn, you can Dodge for free. Anyone wearing no armor also has this.
-- **Loud (X).** The DC of your Stealth checks rises by X.
+- **Loud (X).** The DC of your Sneaking checks rises by X.
 - **Encumbersome.** Athletics checks to sprint have +2 DC. Difficult terrain quarters your movement. Standing up from prone costs an action.
 
 > [!warning] Gap M17: armor in play
@@ -841,7 +1052,9 @@ Spells work in one of two ways.
 | Fear | Strengthen Psyche |
 | "No reduction possible" | Nothing helps |
 
-Dodge and Block can also help when the GM agrees that footwork or a shield would plausibly matter. You can sidestep a bolt of force, but not a pulse of fear. Blocking a spell uses Fortitude + Art of Shield (see Combat). Dodge cannot be combined with any other reaction.
+Brace is the standard answer to physical harm, but not the only one. Dodge and Block can also help when the GM agrees that footwork or a shield would plausibly matter. You can sidestep a bolt of force, but not a pulse of fear. Of all the reactions, only Strengthen Psyche works against mental, psychic, and fear effects. Blocking a spell uses Fortitude + Art of Shield (see Combat). Dodge and Strengthen Psyche cannot be combined with any other reaction.
+
+A character can also find their own way out, such as Strength + Athletics to shove falling rubble aside. This usually costs a reaction (0.5 AP) and cannot be combined with Brace. See *Other ways out* in the Combat chapter.
 
 ### Which save to roll
 
@@ -849,7 +1062,7 @@ Dodge and Block can also help when the GM agrees that footwork or a shield would
 |---|---|
 | Bodily resilience: poison, petrification, exhaustion | Fortitude + Toughness |
 | Mind and spirit: charm, fear | Resolve + Focus |
-| Getting clear: area effects, being restrained or buried | Agility + Acrobatics |
+| Getting clear: area effects, being restrained or buried | Agility + Tumbling |
 
 Some spells name a different pair, such as Strength + Athletics against being pulled or held. The spell always takes priority.
 
@@ -886,7 +1099,7 @@ Concentration ends with no check if you fall unconscious, are fully paralyzed, l
 
 ## Learning a spell
 
-You need the right skill tree point for that spell's level and class. When you find a scroll or inscription, make an Arcana check:
+You need the right skill tree point for that spell's level and class. When you find a scroll or inscription, make a Source Lore check:
 
 - **DC:** 6 + the spell's level
 - **Successes needed:** the spell's level squared
@@ -1277,7 +1490,7 @@ You seize the kinetic thread of a moving creature and hold it. The target's move
 | Verbal | 4 Actions | 4 |
 | Material | 2 Actions | 3 |
 
-A lengthy ritual performed before a journey across dangerous terrain. Over the casting period you attune the kinetic strings of your group to the terrain ahead, creating a persistent field of subtle correction. For the duration: the group cannot be surprised by terrain hazards (rockslides, collapsing floors, unstable ice); fall damage for any member is halved; Athletics and Acrobatics rolls made to traverse difficult terrain have their DC reduced by 2; and the group moves through natural difficult terrain at full speed.
+A lengthy ritual performed before a journey across dangerous terrain. Over the casting period you attune the kinetic strings of your group to the terrain ahead, creating a persistent field of subtle correction. For the duration: the group cannot be surprised by terrain hazards (rockslides, collapsing floors, unstable ice); fall damage for any member is halved; Athletics and Tumbling rolls made to traverse difficult terrain have their DC reduced by 2; and the group moves through natural difficult terrain at full speed.
 
 **Upcast:** Cannot be upcast.
 
@@ -1468,7 +1681,7 @@ You encode a short message of up to 1 minute of speech and image into a reflecti
 | Somatic | Half action | 2 |
 | Material | Half action | 2 |
 
-You create a 5×5m plane to manipulate passing light: smoky illusions, blurry barriers, or perfect invisibility for anything directly behind it. A creature directly observing must make a Perception check needing successes equal to your spellcasting ability. Noticing the illusion doesn't reveal the truth, only that it is false.
+You create a 5×5m plane to manipulate passing light: smoky illusions, blurry barriers, or perfect invisibility for anything directly behind it. A creature directly observing must make an Awareness check needing successes equal to your spellcasting ability. Noticing the illusion doesn't reveal the truth, only that it is false.
 
 **Upcast:** Every 2 spell points: +5m to width or height. Additional points can increase illusion detail (GM discretion).
 
@@ -1497,7 +1710,7 @@ You create a 40m long, 5m wide beam of UV radiation. Any creature within the are
 | Somatic | 4 Actions | 4 |
 | Material | 3 Actions | 3 |
 
-You create an invisible, drifting mote of captured light at any location you have physically been. Through it you can see and hear everything at that location as though you were present; the mote floats at eye level and can be moved up to 10m per round by thought as a free action. The mote is invisible to mundane senses but visible to magical sight as a faint luminescence. Creatures with magical awareness may make a threshold save (Wits + Perception) to notice it. You cannot interact with the environment through the mote, only observe.
+You create an invisible, drifting mote of captured light at any location you have physically been. Through it you can see and hear everything at that location as though you were present; the mote floats at eye level and can be moved up to 10m per round by thought as a free action. The mote is invisible to mundane senses but visible to magical sight as a faint luminescence. Creatures with magical awareness may make a threshold save (Wits + Awareness) to notice it. You cannot interact with the environment through the mote, only observe.
 
 **Upcast:** Every 2 pts: range extends to any location you have seen a clear image of, or the mote becomes undetectable to magical sight.
 
@@ -1527,7 +1740,7 @@ You focus three seconds of casting time into a single point of pure high-energy 
 | Verbal | 4 Actions | 4 |
 | Material | 3 Actions | 4 |
 
-A lengthy ritual version of Phantom Image that requires no ongoing concentration. The illusion you construct (visual, auditory, thermal, and olfactory) is anchored in place permanently and plays on a loop you script at casting. You may give it up to 3 scripted responses to physical interaction (a door that appears to open when touched, a guard that seems to turn its head when approached). Physical contact combined with a successful Perception check reveals the illusion but does not dispel it. The illusion persists until a Metametrics Counterspell or Spellbreaker of level 3 or higher unmakes it.
+A lengthy ritual version of Phantom Image that requires no ongoing concentration. The illusion you construct (visual, auditory, thermal, and olfactory) is anchored in place permanently and plays on a loop you script at casting. You may give it up to 3 scripted responses to physical interaction (a door that appears to open when touched, a guard that seems to turn its head when approached). Physical contact combined with a successful Awareness check reveals the illusion but does not dispel it. The illusion persists until a Metametrics Counterspell or Spellbreaker of level 3 or higher unmakes it.
 
 **Upcast:** Cannot be upcast.
 
@@ -1541,7 +1754,7 @@ A lengthy ritual version of Phantom Image that requires no ongoing concentration
 | Verbal | Action | 4 |
 | Material | Half action | 3 |
 
-You construct a fully three-dimensional illusion within a 10m cube, including sound, smell, and temperature. Creatures that physically interact with the illusion may attempt a threshold save (Wits + Perception) to see through it entirely. Move it 10m per turn and alter sounds as a free action while concentrating.
+You construct a fully three-dimensional illusion within a 10m cube, including sound, smell, and temperature. Creatures that physically interact with the illusion may attempt a threshold save (Wits + Awareness) to see through it entirely. Move it 10m per turn and alter sounds as a free action while concentrating.
 
 **Upcast:** Every 2 spell points: illusion gains scripted responses to interaction without requiring concentration to direct.
 
@@ -2014,7 +2227,7 @@ You sit and open your awareness into the living network of the surrounding ecosy
 | Material | Action | 4 |
 | Verbal | Half action | 3 |
 
-A burst of aggressive, thorny vines erupts in a 10m radius. The area becomes difficult terrain. Creatures entering or starting their turn inside must make a threshold save (Agility + Acrobatics) or become restrained. A restrained creature can spend an action making a threshold save (Strength + Athletics) to break free.
+A burst of aggressive, thorny vines erupts in a 10m radius. The area becomes difficult terrain. Creatures entering or starting their turn inside must make a threshold save (Agility + Tumbling) or become restrained. A restrained creature can spend an action making a threshold save (Strength + Athletics) to break free.
 
 **Upcast:** Every 2 spell points: radius +5m.
 
@@ -2043,7 +2256,7 @@ You spend the ritual period cultivating a specific species of fungus and coaxing
 | Verbal | Action | 4 |
 | Somatic | Half action | 3 |
 
-Aggressive plant growth erupts around and through a single target. This is a threshold save (Agility + Acrobatics). On a failure, the target is restrained and takes 3d10 wound successes at the start of each of their turns. They may spend an action making a threshold save (Strength + Athletics) to tear free. If they escape, vines reorient and attempt to seize them again next turn unless they move more than 25m from the origin.
+Aggressive plant growth erupts around and through a single target. This is a threshold save (Agility + Tumbling). On a failure, the target is restrained and takes 3d10 wound successes at the start of each of their turns. They may spend an action making a threshold save (Strength + Athletics) to tear free. If they escape, vines reorient and attempt to seize them again next turn unless they move more than 25m from the origin.
 
 **Upcast:** Every 2 pts: +1d10 damage or designate one additional target.
 
@@ -2134,7 +2347,7 @@ You plant a seed of impossible growth that erupts over 1 round into a tree 60m t
 | Verbal | Action | 8 |
 | Somatic | Action | 7 |
 
-The deep memory of forests rises at your call. All plant life within 200m becomes aggressive and mobile. Trees uproot and move at 8m per round, and vines lash outward with a 10m reach, dealing 10d10 wounds on a hit. Every creature on the ground not designated by you must make a threshold save (Agility + Acrobatics) each round or become restrained, taking 6d10 wound successes at the start of their turns. The terrain becomes impassable without a successful threshold save (Strength + Athletics) each turn. Structures take 8d10 wound successes each round as roots tear through them.
+The deep memory of forests rises at your call. All plant life within 200m becomes aggressive and mobile. Trees uproot and move at 8m per round, and vines lash outward with a 10m reach, dealing 10d10 wounds on a hit. Every creature on the ground not designated by you must make a threshold save (Agility + Tumbling) each round or become restrained, taking 6d10 wound successes at the start of their turns. The terrain becomes impassable without a successful threshold save (Strength + Athletics) each turn. Structures take 8d10 wound successes each round as roots tear through them.
 
 **Upcast:** Cannot be upcast.
 
@@ -2358,7 +2571,7 @@ You release a blast of arctic air in a 15m cone. Every creature in the area take
 | Verbal | Action | 7 |
 | Material | Action | 6 |
 
-You compress thermal energy above a target point for 1 round. On round 2 the compression reaches critical mass: a column of plasma 10m wide and 50m tall erupts. Every creature within takes 16d10 wound successes (Agility + Acrobatics, half on success). Terrain is melted: stone becomes lava, wood is vaporized, metal runs like water. On round 3, if you maintain concentration, the column expands to 20m wide and deals 10d10 to the outer 10m ring additionally. The caster must succeed on Resolve + Focus DC 7 (3 successes) each round or lose concentration from thermal feedback.
+You compress thermal energy above a target point for 1 round. On round 2 the compression reaches critical mass: a column of plasma 10m wide and 50m tall erupts. Every creature within takes 16d10 wound successes (Agility + Tumbling, half on success). Terrain is melted: stone becomes lava, wood is vaporized, metal runs like water. On round 3, if you maintain concentration, the column expands to 20m wide and deals 10d10 to the outer 10m ring additionally. The caster must succeed on Resolve + Focus DC 7 (3 successes) each round or lose concentration from thermal feedback.
 
 **Upcast:** Cannot be upcast.
 
@@ -2464,7 +2677,7 @@ The simplest expression of Metametrics: you extend your own structural presence 
 | Somatic | Half action | 2 |
 | Material | Half action | 2 |
 
-Target a 5m cube of non-living mundane material and rewrite its structural configuration: stone wall to sand, dirt to mud, wooden door to brittle glass. If transforming ground, creatures in the area make a threshold save (Agility + Acrobatics) or are restrained until their next turn. If targeting a worn object, the wearer makes a threshold save (Fortitude + Toughness) to negate.
+Target a 5m cube of non-living mundane material and rewrite its structural configuration: stone wall to sand, dirt to mud, wooden door to brittle glass. If transforming ground, creatures in the area make a threshold save (Agility + Tumbling) or are restrained until their next turn. If targeting a worn object, the wearer makes a threshold save (Fortitude + Toughness) to negate.
 
 **Upcast:** Every 2 pts: cube size +5m on one side.
 
@@ -2506,7 +2719,7 @@ A ritual that restructures the molecular configuration of a closeable object (do
 | Somatic | Action | 4 |
 | Verbal | Action | 3 |
 
-You rewrite the structural strings of your own body. Choose one effect: Adaptive Form: gills + swim speed, or claws + climb speed equal to base movement. Mutable Visage: change height, weight, features, voice; +2 dice to Deception/Performance for the disguise. Natural Weapons: unarmed strikes count as a proficient weapon, deal successes on 1 die.
+You rewrite the structural strings of your own body. Choose one effect: Adaptive Form: gills + swim speed, or claws + climb speed equal to base movement. Mutable Visage: change height, weight, features, voice; +2 dice to Guile/Showmanship for the disguise. Natural Weapons: unarmed strikes count as a proficient weapon, deal successes on 1 die.
 
 **Upcast:** Every 2 pts: gain one additional effect from the list.
 
@@ -2664,7 +2877,7 @@ You rewrite one fundamental property of a willing target creature permanently an
 | Material | 3 Actions | 10 |
 | Verbal | Action | 8 |
 
-You reshape up to 500m radius of terrain permanently. You may raise or lower ground by up to 50m, redirect waterways, create or destroy ravines, build or unmake cliff faces, and transform the ground's material composition. Structures within the area not protected by magical wards are reshaped with the terrain. This requires 1 full hour of concentration to execute. Beings within the area during reshaping must roll Agility + Acrobatics each round or be buried under shifting terrain for 8d10 wound successes and become restrained. This spell has been cast perhaps twelve times in recorded history.
+You reshape up to 500m radius of terrain permanently. You may raise or lower ground by up to 50m, redirect waterways, create or destroy ravines, build or unmake cliff faces, and transform the ground's material composition. Structures within the area not protected by magical wards are reshaped with the terrain. This requires 1 full hour of concentration to execute. Beings within the area during reshaping must roll Agility + Tumbling each round or be buried under shifting terrain for 8d10 wound successes and become restrained. This spell has been cast perhaps twelve times in recorded history.
 
 **Upcast:** Cannot be upcast.
 
@@ -3007,7 +3220,7 @@ You weave a protective matrix of magical strings around yourself or a touched cr
 | Verbal | 4 Actions | 4 |
 | Material | 4 Actions | 4 |
 
-You inscribe an invisible glyph on a surface: a door, a floor, a page, a container. The glyph holds a single spell of level 3 or lower that you know and pay the point cost for now. Define a trigger: when the surface is touched, when a specific creature steps within 2m, when a specific word is spoken nearby. When triggered, the stored spell fires from the glyph's location as though cast by you with your threshold. The glyph is nearly invisible: Perception + Wits vs DC 8 to notice it. Magical sight reveals it immediately.
+You inscribe an invisible glyph on a surface: a door, a floor, a page, a container. The glyph holds a single spell of level 3 or lower that you know and pay the point cost for now. Define a trigger: when the surface is touched, when a specific creature steps within 2m, when a specific word is spoken nearby. When triggered, the stored spell fires from the glyph's location as though cast by you with your threshold. The glyph is nearly invisible: Awareness + Wits vs DC 8 to notice it. Magical sight reveals it immediately.
 
 **Upcast:** Every 2 pts: the stored spell may be level 4 or lower, or the glyph holds 2 spells that both trigger simultaneously.
 
@@ -3425,7 +3638,11 @@ You designate a single event that occurred at a location you have visited: a dea
 
 **The roll.** Attribute + skill or art, in d10s. Each die at or above the DC (usually 6, never below 2 or above 10) is a success. A 10 adds another die. A 1 removes a success, but not one from a 10.
 
-**Initiative.** 2d10 + Agility, added together.
+**Initiative.** 2d10 + Agility or Wits (your choice), added together. An enemy wins ties.
+
+**Surprise.** Each hidden character readies one attack or one spell, and rolls initiative when they unleash it. Unaware enemies cannot react. If you wait, they may no longer be unaware.
+
+**Hidden.** Enemies are Distracted and must find you (1 action, Wits + Awareness against your Agility + Sneaking) or attack blindly at +3 DC.
 
 **Your turn.** 1 action (1 AP), 1 half action (0.5 AP), 1 free movement (10 meters), and 1 interact.
 
@@ -3437,7 +3654,8 @@ You designate a single event that occurred at a location you have visited: a dea
 | Feint | 0.5 |
 | Aim | 0.5 |
 | Normal attack | 1 |
-| Hide, Help, or skill check | 1 |
+| Hide, Help, or active skill check | 1 |
+| Instinctive skill check | Free |
 | Heavy or Precision attack | 1.5 |
 | Defensive Stance | All |
 
@@ -3445,11 +3663,12 @@ You designate a single event that occurred at a location you have visited: a dea
 |---|---|
 | Brace | 0 |
 | Dodge, Block, or Strengthen Psyche | 0.5 |
+| Situational reaction (spells and effects) | Usually 0.5 |
 | Opportunity attack | 0.5 |
 
 **Weapon attack.** Declare → Dodge or Block → roll to hit → roll damage (successes + weapon dice) → Brace → armor → wounds.
 
-**Damage spell.** Cast each component → roll damage → Brace, Strengthen Psyche, Dodge, or Block → wounds.
+**Damage spell.** Cast each component → roll damage → Brace, Dodge, Block, Strengthen Psyche, or a situational reaction → wounds.
 
 **Wounds.** 2 successes = 1 deep wound. An odd success = 1 shallow wound. Against an unconscious target, or a paralyzed one in melee, every success = 1 deep wound.
 

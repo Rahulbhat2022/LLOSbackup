@@ -1,6 +1,7 @@
-\chapter{Combat}
+\chapter{Combat}\color{ink}
+\begin{multicols}{2}
 
-Every attack, by sword or spell, follows the same shape. The attacker finds out how well it lands, then builds a pool of wound successes. \textbf{Nobody gets a free defensive roll.} Reacting is the only way to reduce a hit. Do nothing, and you take the full total.
+\dropcap[3]{E}{very} attack, by sword or spell, follows the same shape. The attacker finds out how well it lands, then builds a pool of wound successes. \textbf{Nobody gets a free defensive roll.} Reacting is the only way to reduce a hit. Do nothing, and you take the full total.
 
 
 You can only take a few wounds. Controlling how much of an attack connects matters more than out-damaging your opponent.
@@ -20,28 +21,31 @@ Damage rolls and defensive rolls are made at \textbf{DC 6}. Very few things chan
 
 
 \begin{example}
-\textbf{Example.} Daria attacks with a rapier. She has Agility 3 and Art of Swords 3, and the rapier lowers her DC to 5. Her target declares a Dodge. She rolls 6 dice and gets 4 successes, and the Dodge removes 1, leaving 3. Her damage pool is 3 dice + 1 weapon die = 4d10, which gives 2 successes. The target wears no armor and takes 1 deep wound.
+\textbf{Example.} Siobhan attacks with a rapier. She has Agility 3 and Art of Swords 3, and the rapier lowers her DC to 5. Her target declares a Dodge. She rolls 6 dice and gets 4 successes, and the Dodge removes 1, leaving 3. Her damage pool is 3 dice + 1 weapon die = 4d10, which gives 2 successes. The target wears no armor and takes 1 deep wound.
 
 \end{example}
 
 \begin{draftnote}{todo}{Example: the same attack, three defenses}
-Repeat Daria’s attack against a target who Dodges, one who Blocks with a longsword and Braces, and one who does nothing. A three-column layout would show the trade-offs at a glance.
+Repeat Siobhan’s attack against a target who Dodges, one who Blocks with a longsword and Braces, and one who does nothing. A three-column layout would show the trade-offs at a glance.
 
 \end{draftnote}
 
+\end{multicols}
+\needspace{9\baselineskip}
 \section{Ways to attack}
 
-\begin{rulestable}{L{0.177}L{0.065}L{0.758}}{\textbf{Attack} & \textbf{AP} & \textbf{Effect}}
+\begin{rulestable}{L{0.176}L{0.065}L{0.758}}{\textbf{Attack} & \textbf{AP} & \textbf{Effect}}
 \textbf{Normal attack} & 1 & One attack against a target within range. \\
 \textbf{Slight attack} & 0.5 & A quicker attack made with half as many dice to hit. Damage dice stay the same. \\
 \textbf{Heavy attack} & 1.5 & Ignores the DC increase from weapon block. If the weapon already ignores it (heavy weapons), gain +2 weapon dice instead. Light weapons cannot make Heavy attacks. \\
 \textbf{Precision attack} & 1.5 & An enemy who dodges this attack has +1 DC on the Dodge. Heavy weapons cannot make Precision attacks. \\
-\textbf{Feint} & 0.5 & A false attack that does no harm. Roll the weapon’s attribute + Performance. You need successes equal to the target’s points in Insight. If you succeed, the target cannot take a reaction against your next attack. \\
+\textbf{Feint} & 0.5 & A false attack that does no harm. Roll the weapon’s attribute + Showmanship. You need successes equal to the target’s points in Reading People. If you succeed, the target cannot take a reaction against your next attack. \\
 \end{rulestable}
+\begin{multicols}{2}
 
 \begin{draftnote}{question}{Question: Feint and Slight attack}
 \begin{itemize}
-\item What does a Feint need against a target with no points in Insight? One success is the natural minimum.
+\item What does a Feint need against a target with no points in Reading People? One success is the natural minimum.
 \item Do you round up or down when halving an odd pool?
 \end{itemize}
 \end{draftnote}
@@ -76,15 +80,16 @@ A small picture of two attackers and one defender, showing the DCs on both sides
 These change the attacker’s DC.
 
 
-\begin{rulestable}{L{0.605}L{0.395}}{\textbf{Situation} & \textbf{DC}}
-Close range & No change \\
-Medium range & +1 \\
-Long range & +2 \\
-Extreme range (some weapons only) & +3 \\
+\begin{smalltable}{L{0.624}L{0.376}}{\textbf{Situation} & \textbf{DC}}
+Melee & +2 \\
+Close range & -1 \\
+Medium range & 0 \\
+Long range & +1 \\
+Extreme range (some weapons only) & +2 \\
 Target behind cover & +1 for each level of cover \\
 Target moved on its last turn & +1 (ranged attacks) \\
 Aim: spend a half action first & −1 on your next ranged attack \\
-\end{rulestable}
+\end{smalltable}
 
 \begin{rulenote}{From the drafts}
 Making a \textbf{ranged attack against a target in melee} has +2 DC.
@@ -96,14 +101,21 @@ On the website this line reads “Melee vs Short Range target: +2 DC (negated by
 
 \end{draftnote}
 
+\end{multicols}
+\needspace{9\baselineskip}
 \section{Defending yourself}
 
-\begin{rulestable}{L{0.163}L{0.088}L{0.230}L{0.342}L{0.178}}{\textbf{Reaction} & \textbf{Cost} & \textbf{Roll} & \textbf{What it does} & \textbf{Combines with}}
+\begin{rulestable}{L{0.176}L{0.121}L{0.239}L{0.330}L{0.134}}{\textbf{Reaction} & \textbf{Cost} & \textbf{Roll} & \textbf{What it does} & \textbf{Combines with}}
 \textbf{Dodge} & 0.5 AP & Agility + Art of Dodge & Removes one success per success rolled & Nothing \\
-\textbf{Block} & 0.5 AP & None against weapons. Fortitude + Art of Shield against spells & Raises the attacker’s DC by your block value, or reduces spell damage & Brace, Strengthen Psyche \\
+\textbf{Block} & 0.5 AP & None against weapons. Fortitude + Art of Shield against spells & Raises the attacker’s DC by your block value, or reduces spell damage & Brace \\
 \textbf{Brace} & 0 AP & Fortitude & Removes one success per success rolled & Block \\
-\textbf{Strengthen Psyche} & 0.5 AP & Resolve + Focus & Removes one mental wound success per success rolled & Block \\
+\textbf{Strengthen Psyche} & 0.5 AP & Composure or Resolve, + Focus & Removes one mental wound success per success rolled & Nothing \\
+\textbf{Situational reaction} & Usually 0.5 AP & An attribute + skill that fits the moment & Removes one success per success rolled, against a spell or effect & Nothing \\
 \end{rulestable}
+\begin{multicols}{2}
+
+Dodge and Brace are the standard answers, and one or the other applies to almost everything that can hurt your body. For the rest, see \emph{Other ways out}.
+
 
 \subsection{Dodge (0.5 AP)}
 
@@ -128,8 +140,8 @@ Roll Fortitude and reduce the damage by your successes. This is your default ans
 
 \begin{itemize}
 \item You can Brace a number of times per turn equal to your points in Art of Brace.
-\item You cannot Brace against something you dodged.
-\item You cannot Brace while unaware or restrained.
+\item You cannot Brace against something you dodged, or met with a situational reaction.
+\item You cannot Brace while restrained, or while unaware unless you have the Attentive feature.
 
 \end{itemize}
 \begin{draftnote}{question}{Question: Brace}
@@ -141,8 +153,43 @@ Roll Fortitude and reduce the damage by your successes. This is your default ans
 
 \subsection{Strengthen Psyche (0.5 AP)}
 
-This is the mind’s counterpart to Brace. Roll Resolve + Focus and reduce the mental wound successes you take. It works against mental, psychic, and fear effects, where physical toughness does nothing. You cannot use it on something you dodged, or while unaware, restrained, or otherwise unable to focus.
+This is the mind’s counterpart to Brace. Roll Composure + Focus or Resolve + Focus, whichever you prefer, and reduce the mental wound successes you take. Composure lets the horror wash past you. Resolve stares it down. It works against mental, psychic, and fear effects, where physical toughness does nothing. It stands alone and cannot be combined with any other reaction. You cannot use it on something you dodged, or while restrained, unaware (unless you have the Attentive feature), or otherwise unable to focus.
 
+
+\subsection{Other ways out (usually 0.5 AP)}
+
+Sometimes a spell or effect can be escaped in a way that suits your character better than footwork or endurance. Tell the GM what you do and which attribute and skill you want to roll. If the GM agrees that it could work, roll it and remove one success for each success you get, just like a Dodge.
+
+
+\begin{itemize}
+\item \textbf{It has to fit the moment.} The same trick will not work against everything.
+\item \textbf{It usually costs a reaction}, half an action from your next turn. The GM can change the cost.
+\item \textbf{It cannot be combined with Brace}, or any other reaction.
+
+\end{itemize}
+So for each spell or effect, choose one: Dodge, use a situational reaction, or Brace.
+
+
+\begin{smalltable}{L{0.346}L{0.412}L{0.242}}{\textbf{What is happening} & \textbf{What you could do} & \textbf{Roll}}
+A wave of force rolls toward you & Plant your feet and heave a table over in front of you & Strength + Athletics \\
+The ceiling comes down & Spot the one place where the beams will hold & Wits + Awareness \\
+A gout of fire fills the road & Turn your horse and ride clear & Agility + Riding \\
+\end{smalltable}
+
+Mental, psychic, and fear effects are the exception. Only Strengthen Psyche works against those.
+
+
+\begin{example}
+\textbf{Example.} A spell hurls a slab of rock at John. He is too slow to Dodge, and could Brace for free. Instead he says, “I catch it on my shoulder and shove it aside.” The GM agrees and asks for Strength + Athletics. John gets 3 successes and removes 3 from the damage. His next turn is half an action shorter, and he cannot Brace against the rest.
+
+\end{example}
+
+\begin{draftnote}{question}{Question: situational reactions}
+\begin{itemize}
+\item The cost is set to 0.5 AP, the same as a Dodge. Is that right, or should it be a full action?
+\item They work against spells and effects only. Should they also work against weapon attacks?
+\end{itemize}
+\end{draftnote}
 
 \subsection{Defensive Stance (all AP)}
 
@@ -161,3 +208,4 @@ The most important example in the book, and worth a full page. Two characters ag
 \end{draftnote}
 
 
+\end{multicols}

@@ -1,4 +1,4 @@
-% The Codex: main file. Compile with XeLaTeX, or run: python3 build.py
+% The Source: main file. Compile with XeLaTeX, or run: python3 build.py
 % Page size: a4paper, a5paper, letterpaper. Text size: 9pt, 10pt, 11pt.
 \documentclass[a4paper,10pt,twoside,openany]{memoir}
 \usepackage{codex}
@@ -8,13 +8,15 @@
 \ifdefined\printversion
   \commentson{draftnote}
   \renewenvironment{rulenote}[1]{}{\par}
+\else
+  \tintpaper   % cream background on screen; the print version stays white
 \fi
 
 \makeindex
 \begin{document}
 \frontmatter
 \input{chapters/00-title}
-\tableofcontents*
+\bookcontents
 \mainmatter
 \input{chapters/all}
 \backmatter

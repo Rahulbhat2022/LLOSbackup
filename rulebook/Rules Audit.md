@@ -1,5 +1,5 @@
 ---
-title: The Codex - Rules Audit
+title: The Source - Rules Audit
 status: companion to working draft 1
 ---
 
@@ -30,10 +30,10 @@ Your changes to chapters 1–5 settled these entries. They are kept below for re
 | **C15** | Block is a reaction. Any weapon stops melee attacks, and only shields stop ranged attacks |
 | **C17** | One Dodge covers one attack |
 | **C20** | Dodge and Block are declared before the to-hit roll |
-| **M6, M7** | 2d10 + Agility for initiative. You cannot owe more than your next turn's AP |
+| **M6, M7** | 2d10 + Agility or Wits for initiative. An enemy wins ties. Surprise gives each hidden character one readied attack or spell, and unaware enemies cannot react (M30). You cannot owe more than your next turn's AP |
 | **M10, M11** | Damage and defense at DC 6. Cover levels 1 to 3 and full |
 
-**Partly settled:** M5 (costs are set, but not PP per session), M9 (one helper, but dice or successes?), M28 (four conditions defined), M31 (Hide needs cover level 1).
+**Partly settled:** M5 (costs are set, but not PP per session), M9 (settled: one helper, extra dice), M28 (four conditions defined), M31 (Hide needs cover level 1 and makes enemies Distracted, the blind attack DC is open).
 
 **Riposte** was removed from the reactions, so L4 and other entries that mention it are out of date.
 
