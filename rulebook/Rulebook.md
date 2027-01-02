@@ -317,13 +317,6 @@ The last column of each table is a less obvious attribute to pair with the skill
 | **Reading People** | Sensing lies, moods, and intentions.                                    | Intellect, to notice that the story does not add up. |
 | **Awareness**      | Noticing what is around you: a sound, a smell, a shape in the branches. | Intellect, to see what is missing from the room.     |
 
-> [!question] Question: the skill list is a proposal
-> - **Renamed:** Acrobatics → Tumbling, Stealth → Sneaking, Sleight of Hand → Light Fingers, Arcana → Source Lore, History → Chronicles, Nature → Wildcraft, Religion → Rites, Investigation → Scrutiny, Persuasion → Sway, Deception → Guile, Intimidation → Menace, Insight → Reading People, Perception → Awareness.
-> - **Kept:** Athletics, Toughness, Brawling, Focus, Animal Kin.
-> - **New:** Riding, Handiwork, Monster Lore, Tracking, Wound Care, Haggling, Showmanship (replaces Performance, which Feint already used), Street Sense.
-> - **Wound Care** is the natural roll for treating wounds without magic (see M14).
-> - **Awareness** is listed as social. If it should be mental, Distracted, Dazed, and Stunned will make it harder.
-> - Reactions and spells name fixed pairs, such as Fortitude + Toughness. Can a player swap the attribute there too?
 
 ### Custom skills
 
@@ -341,15 +334,15 @@ The arts below are open to everyone. Others can be made for a specific character
 
 Every weapon family is its own art. Investing in an art reflects years spent mastering its weight, reach, and rhythm.
 
-| Art | Weapons | Description |
-|---|---|---|
-| **Art of Daggers** | Dagger, Parrying Cloak / Dagger | Fast, concealable blades built for opportunistic strikes and off-hand work. |
-| **Art of Swords** | Rapier, Longsword, Greatsword | Balanced, versatile blades that reward technique over raw force. |
-| **Art of Spears & Polearms** | Spear, Glaive, Halberd | Reach weapons that control distance and threaten before an enemy can close. |
-| **Art of Hammers & Axes** | Great Hammer, Greataxe | Heavy, momentum-driven weapons that trade finesse for devastating force. |
-| **Art of Bows** | Shortbow, Longbow, Composite Bow, War Bow | Drawn ranged weapons favoring sustained accuracy over raw stopping power. |
-| **Art of Crossbows** | Light Crossbow, Heavy Crossbow, Hand Crossbow | Mechanical ranged weapons: slower to reload, but consistent and often armor-piercing. |
-| **Art of Slings & Thrown** | Sling, Dart | Simple, inexpensive ranged options any adventurer can pick up and use effectively. |
+| Art                          | Weapons                                       | Description                                                                           |
+| ---------------------------- | --------------------------------------------- | ------------------------------------------------------------------------------------- |
+| **Art of Daggers**           | Dagger, stiletto dagger, rondell dagger       | Fast, concealable blades built for opportunistic strikes and off-hand work.           |
+| **Art of Swords**            | Rapier, Longsword, Greatsword                 | Balanced, versatile blades that reward technique over raw force.                      |
+| **Art of Spears & Polearms** | Spear, Glaive, Halberd                        | Reach weapons that control distance and threaten before an enemy can close.           |
+| **Art of Hammers & Axes**    | Great Hammer, Greataxe                        | Heavy, momentum-driven weapons that trade finesse for devastating force.              |
+| **Art of Bows**              | Shortbow, Longbow, Composite Bow, War Bow     | Drawn ranged weapons favoring sustained accuracy over raw stopping power.             |
+| **Art of Crossbows**         | Light Crossbow, Heavy Crossbow, Hand Crossbow | Mechanical ranged weapons: slower to reload, but consistent and often armor-piercing. |
+| **Art of Slings & Thrown**   | Sling, Dart                                   | Simple, inexpensive ranged options any adventurer can pick up and use effectively.    |
 
 ### Defensive and utility arts
 
@@ -447,10 +440,6 @@ Until then, the enemy is **unaware**. An unaware creature **cannot take reaction
 >
 > Victor waits for a clearer line. He keeps his spell ready and stays out of the initiative order. When he casts it a few moments later, the creature is wide awake. It is no longer unaware, and it can react. Now Victor rolls initiative too.
 
-> [!question] Question: features
-> - What are features like Attentive called? They work like the feats or merits of other games. Ideas: **Knacks**, **Edges**, **Marks**, **Threads**, **Scars**, **Instincts**.
-> - Does Attentive only allow reactions while unaware, or does it do more?
-> - If you wait, do you join the order in the same round or the next one?
 
 ## Action points
 
@@ -499,15 +488,12 @@ To hide, roll **Agility + Sneaking** and remember your total. While you are hidd
 
 **Finding you.** Searching is an active check, so it costs an action. The enemy rolls Wits + Awareness and must beat your total. On a tie, you stay hidden.
 
-**Attacking blindly.** An enemy that only guesses where you are can swing or shoot at that spot with **+3 DC**, on top of the +1 for being Distracted. If it guesses the wrong spot, it misses.
+**Staying hidden**. You stay hidden as long as the enemy does not succeed against your roll to stay hidden, or when you no longer have cover, or when you attack or cast a spell. 
 
-> **Example.** Jack slips behind a fallen trunk and rolls 3 successes to hide. The creature spends an action to search and also gets 3. That is a tie, so it does not find him. It lashes out at the trunk anyway. Its DC is normally 6, but now it is 6 + 3 + 1 = 10.
 
-> [!question] Question: hiding
-> - **+3 DC** for blind attacks is a suggestion. It matches heavy darkness, and together with Distracted it brings a normal attack to DC 10.
-> - The two rolls are taken from the contested check example in chapter 2. Confirm them.
-> - What ends hiding, apart from being found? The natural answer is leaving cover, attacking, or casting a spell.
-> - Is the enemy Distracted against everyone, or only against you? As written, your allies benefit too.
+> **Example.** Jack slips behind a fallen trunk and rolls 4 successes to hide. The creature spends an action to search and also gets 3. It does not find him. The creature spends another action trying to find him, and this time rolls 4 successes. This is a tie. We defer to the opposed rolls rules where the primary creature attempting to hide is Jack. Thus in this tie the creature wins and Jack is found. 
+
+
 
 ## Reactions
 
@@ -565,17 +551,15 @@ Damage rolls and defensive rolls are made at **DC 6**. Very few things change th
 
 ## Ways to attack
 
-| Attack | AP | Effect |
-|---|---|---|
-| **Normal attack** | 1 | One attack against a target within range. |
-| **Slight attack** | 0.5 | A quicker attack made with half as many dice to hit. Damage dice stay the same. |
-| **Heavy attack** | 1.5 | Ignores the DC increase from weapon block. If the weapon already ignores it (heavy weapons), gain +2 weapon dice instead. Light weapons cannot make Heavy attacks. |
-| **Precision attack** | 1.5 | An enemy who dodges this attack has +1 DC on the Dodge. Heavy weapons cannot make Precision attacks. |
-| **Feint** | 0.5 | A false attack that does no harm. Roll the weapon's attribute + Showmanship. You need successes equal to the target's points in Reading People. If you succeed, the target cannot take a reaction against your next attack. |
+| Attack               | AP  | Effect                                                                                                                                                                                                                                                      |
+| -------------------- | --- | ----------------------------------------------------------------------------------------------------------------------------------------------------------------------------------------------------------------------------------------------------------- |
+| **Normal attack**    | 1   | One attack against a target within range.                                                                                                                                                                                                                   |
+| **Slight attack**    | 0.5 | A quicker attack made with half as many dice to hit(round down). Damage dice stay the same.                                                                                                                                                                 |
+| **Heavy attack**     | 1.5 | Ignores the DC increase from weapon block. If the weapon already ignores it (heavy weapons), gain +2 weapon dice instead. Light weapons cannot make Heavy attacks.                                                                                          |
+| **Precision attack** | 1.5 | An enemy who dodges this attack has +1 DC on the Dodge. Heavy weapons cannot make Precision attacks.                                                                                                                                                        |
+| **Feint**            | 0.5 | A false attack that does no harm. Roll the weapon's attribute + Showmanship. You need successes equal to the target's points in Reading People (minimum of 1). If you succeed, the target cannot take the block or dodge reaction against your next attack. |
 
-> [!question] Question: Feint and Slight attack
-> - What does a Feint need against a target with no points in Reading People? One success is the natural minimum.
-> - Do you round up or down when halving an odd pool?
+
 
 > [!todo] Flavor: what each attack looks like
 > One vivid line for each attack type, so players can describe what they do.
@@ -609,13 +593,8 @@ These change the attacker's DC.
 | Target moved on its last turn     | +1 (ranged attacks)           |
 | Aim: spend a half action first    | −1 on your next ranged attack |
 
-> [!info] From the drafts
-> Making a **ranged attack against a target in melee** has +2 DC.
 
-> [!warning] Conflict C5: ranged attacks into melee
-> On the website this line reads "Melee vs Short Range target: +2 DC (negated by shield)", which seems to have been merged with another rule.
-
-## Defending yourself
+# Defending yourself
 
 | Reaction | Cost | Roll | What it does | Combines with |
 |---|---|---|---|---|
@@ -643,24 +622,21 @@ You cannot Block while restrained, and you must be able to perceive the attack.
 
 Roll Fortitude and reduce the damage by your successes. This is your default answer to physical and elemental harm: free, but weaker than getting out of the way.
 
-- You can Brace a number of times per turn equal to your points in Art of Brace.
+- You can Brace a number of times per round equal to your points in Art of Brace(resets at the start of you turn).
 - You cannot Brace against something you dodged, or met with a situational reaction.
 - You cannot Brace while restrained, or while unaware unless you have the Attentive feature.
 
-> [!question] Question: Brace
-> - Does "per turn" mean once per round, until your next turn starts? Otherwise the uses return on every creature's turn.
-> - Brace rolls Fortitude alone. Is that intended, with the art only setting the number of uses?
 
 ### Strengthen Psyche (0.5 AP)
 
 This is the mind's counterpart to Brace. Roll Composure + Focus or Resolve + Focus, whichever you prefer, and reduce the mental wound successes you take. Composure lets the horror wash past you. Resolve stares it down. It works against mental, psychic, and fear effects, where physical toughness does nothing. It stands alone and cannot be combined with any other reaction. You cannot use it on something you dodged, or while restrained, unaware (unless you have the Attentive feature), or otherwise unable to focus.
 
-### Other ways out (usually 0.5 AP)
+### Other ways out (usually 1 AP)
 
 Sometimes a spell or effect can be escaped in a way that suits your character better than footwork or endurance. Tell the GM what you do and which attribute and skill you want to roll. If the GM agrees that it could work, roll it and remove one success for each success you get, just like a Dodge.
 
 - **It has to fit the moment.** The same trick will not work against everything.
-- **It usually costs a reaction**, half an action from your next turn. The GM can change the cost.
+- **It usually costs a reaction**,  an action from your next turn. The GM can change the cost.
 - **It cannot be combined with Brace**, or any other reaction.
 
 So for each spell or effect, choose one: Dodge, use a situational reaction, or Brace.
@@ -675,9 +651,6 @@ Mental, psychic, and fear effects are the exception. Only Strengthen Psyche work
 
 > **Example.** A spell hurls a slab of rock at John. He is too slow to Dodge, and could Brace for free. Instead he says, "I catch it on my shoulder and shove it aside." The GM agrees and asks for Strength + Athletics. John gets 3 successes and removes 3 from the damage. His next turn is half an action shorter, and he cannot Brace against the rest.
 
-> [!question] Question: situational reactions
-> - The cost is set to 0.5 AP, the same as a Dodge. Is that right, or should it be a full action?
-> - They work against spells and effects only. Should they also work against weapon attacks?
 
 ### Defensive Stance (all AP)
 
